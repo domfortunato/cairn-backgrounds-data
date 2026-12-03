@@ -1,0 +1,35 @@
+name: Report a problem with a record
+description: Something in a background or table differs from its source, or its credit is wrong.
+title: "Correction: "
+labels: [correction]
+body:
+  - type: markdown
+    attributes:
+      value: >-
+        Records are transcribed word for word, typos included, so please compare with the
+        source itself. If you can, say exactly what the source prints.
+  - type: input
+    id: record
+    attributes:
+      label: Record
+      description: kind/source/id, filled in when you use the link on the site.
+    validations:
+      required: true
+  - type: input
+    id: path
+    attributes:
+      label: File
+  - type: input
+    id: page
+    attributes:
+      label: Page on the site
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong, and what the source prints
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where in the source (page number or URL)

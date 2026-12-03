@@ -1,0 +1,123 @@
+{
+  "$schema": "https://raw.githubusercontent.com/domfortunato/cairn-backgrounds-data/main/schema/background-2e.schema.json",
+  "id": "elf",
+  "name": "Elf",
+  "source": "backgrounds-for-cairn",
+  "description": "Long have you lived in the safety of the elven woods, but now you have ventured into the lands beyond. You see the beauty in all of nature, and are a champion of life itself.",
+  "names": [
+    "Erewan",
+    "Alleria",
+    "Eridan",
+    "Elora",
+    "Glorfangdon",
+    "Tanis",
+    "Doriath",
+    "Larian",
+    "Osian",
+    "Mallawar"
+  ],
+  "startingGold": "3d6",
+  "startingGear": [
+    {
+      "name": "Elven Rations",
+      "uses": 6
+    },
+    {
+      "name": "Torch",
+      "uses": 3
+    },
+    {
+      "name": "Gambeson",
+      "armor": 1
+    },
+    {
+      "name": "Beautiful Headband",
+      "petty": true
+    },
+    {
+      "name": "Bow",
+      "damage": "d6",
+      "bulky": true
+    },
+    {
+      "name": "Feather light sword",
+      "damage": "d8"
+    }
+  ],
+  "tables": [
+    {
+      "question": "What changed you in a previous age of the world?",
+      "die": "d6",
+      "options": [
+        {
+          "description": "You fought against beasts of flame and shadow. You can sense a demonic presence regardless of its form."
+        },
+        {
+          "description": "You were trapped at the top of a wizard's tower. You have no fear of heights and can easily sleep anywhere."
+        },
+        {
+          "description": "You were tricked into helping forge an evil relic. You can sense cursed objects by placing your hand near them."
+        },
+        {
+          "description": "You lived for centuries with a family of werebears. You can speak the language of bears and know their ancient customs."
+        },
+        {
+          "description": "You became a student of the celestial wonders. By spending three nights observing and talking to the stars you can reveal a new Omen."
+        },
+        {
+          "description": "You were betrayed by the ancestor of one of the other characters. You have a mystical bond to the betrayers descendants and can sense when they are in danger."
+        }
+      ]
+    },
+    {
+      "question": "What do you see with your elf eyes?",
+      "die": "d6",
+      "options": [
+        {
+          "description": "You can see clearly in starlight as if it were day."
+        },
+        {
+          "description": "You can see footprints or animal tracks and know who made them and when."
+        },
+        {
+          "description": "You can see the deception in a swindler’s eyes."
+        },
+        {
+          "description": "You can see through the rain, even in a thunderstorm."
+        },
+        {
+          "description": "If you look at an object for long enough, you can see in your mind's eye who last held it."
+        },
+        {
+          "description": "You can see the natural life span of creatures younger than you."
+        }
+      ]
+    }
+  ],
+  "keywords": [
+    "classic-class",
+    "non-human",
+    "wilderness"
+  ],
+  "license": {
+    "id": "CC-BY-SA-4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "attribution": {
+    "title": "Elf",
+    "work": "Backgrounds for Cairn",
+    "authors": [
+      "Gordon McCormick"
+    ],
+    "copyright": "© Gordon McCormick",
+    "sourceUrl": "https://magisterical.itch.io/backgrounds-for-cairn",
+    "support": [
+      {
+        "label": "itch.io: Backgrounds for Cairn (pay what you want)",
+        "url": "https://magisterical.itch.io/backgrounds-for-cairn"
+      }
+    ],
+    "changes": "Transcribed from the PDF into structured data. Items, their stats, bonus gold and companions are recorded as fields; text formatting is not kept. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+    "text": "\"Elf\" from Backgrounds for Cairn by Gordon McCormick (https://magisterical.itch.io/backgrounds-for-cairn), licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Adapted into structured data."
+  }
+}

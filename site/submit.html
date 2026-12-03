@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Submit a background · Cairn Backgrounds Data</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <h1><a href="index.html">Cairn Backgrounds Data</a></h1>
+    <span class="meta">Submit or correct a background</span>
+    <nav>
+      <a href="index.html">Browse</a>
+      <a href="submit.html">Submit</a>
+      <a id="repo-link" href="#">GitHub</a>
+    </nav>
+  </header>
+  <main>
+    <div class="notice">
+      <p><strong>Transcribe, never rewrite.</strong> Copy every word from the source exactly as printed, typos included.
+        Do not paraphrase, tidy or have an AI write anything. Paste items one per line as the book prints them,
+        e.g. <code>Taser (d6, non-lethal)</code>, <code>Gloves (petty)</code>, <code>Leather rucksack (+4 slots)</code>.</p>
+      <p>Only sources already in the database are listed. For a new one, <a id="new-source" href="#">suggest the source</a> first:
+        it must be published under CC BY-SA 4.0 or CC BY 4.0.</p>
+      <p>Submitting opens GitHub (you need a free account), which turns your entry into a pull request for review.</p>
+    </div>
+    <div id="edit-note"></div>
+    <div class="form-grid" style="margin-top:16px">
+      <form id="form" autocomplete="off"></form>
+      <div class="sticky">
+        <h2 class="ui" style="font-size:1rem;margin:0 0 6px">Preview</h2>
+        <div id="problems" class="problems"></div>
+        <pre id="preview" aria-live="polite"></pre>
+        <div class="toolbar">
+          <button class="primary" id="open-pr" type="button">Open a pull request on GitHub</button>
+          <button id="copy" type="button">Copy YAML</button>
+          <button id="reset" type="button">Start over</button>
+        </div>
+        <p id="status" class="meta" role="status"></p>
+      </div>
+    </div>
+  </main>
+  <script type="module" src="submit.js"></script>
+</body>
+</html>

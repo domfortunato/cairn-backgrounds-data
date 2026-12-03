@@ -1,0 +1,122 @@
+id: marchguard
+name: Marchguard
+source: cairn-2e
+description: Bound by blood Oath to patrol the border and protect the realm. Once sworn, the Oath
+  cannot be broken. The Guard always finds their own.
+names:
+  - Gann
+  - Light
+  - Saoirse
+  - Frost
+  - Thorn
+  - Reed
+  - Dirk
+  - Ragnar
+  - Brie
+  - Aasim
+startingGold: 3d6
+startingGear:
+  - name: Rations
+    uses: 3
+  - name: Lantern
+  - name: Oil Can
+    uses: 6
+  - name: Long Sword
+    damage: d10
+    bulky: true
+  - name: Boiled Leather
+    armor: 1
+tables:
+  - question: Why did you take the Oath?
+    die: d6
+    options:
+      - description: Your family has a long tradition of serving, and you were trained from an early age on
+          how to survive in the wild. When taking the Supply action, your yield increases by one
+          step (e.g. 1d4 > 1d6).
+      - description: As a convict, the Oath was simply a means of avoiding punishment. Take a set of
+          **Lockpicks** and the **Key** (_petty_) to a safehouse.
+        items:
+          - name: Lockpicks
+          - name: Safehouse Key
+            petty: true
+      - description: Noble-born, you joined to escape family trouble. Take a **Goosefelt Tarp** (fits two)
+          that you stole before leaving home.
+        items:
+          - name: Goosefelt Tarp
+      - description: When your family lost everything, you took the Oath to avoid becoming a burden. Take
+          extra **Rations** (3 uses) and a brace of **Throwing Knives** (d6).
+        items:
+          - name: Rations
+            uses: 3
+          - name: Throwing Knives
+            damage: d6
+      - description: Your life was saved by a member of the **Marchguard**, and you were inspired to join
+          their ranks. Take a **Snare Trap** and a **Sketchbook** filled with detailed drawings.
+        items:
+          - name: Snare Trap
+          - name: Sketchbook
+      - description: You were in a dark place and decided that your life needed a little direction. You're
+          still not so sure it was the right choice. Take an **Oilskin Coat** and **Mapping Paper**.
+        items:
+          - name: Oilskin Coat
+          - name: Mapping Paper
+  - question: What do you carry as proof of your Oath?
+    die: d6
+    options:
+      - description: "**Impressive Pin**: A metal badge of honor from the Guard. It can open doors but
+          leaves a trail. _Petty_."
+        items:
+          - name: Impressive Pin
+            petty: true
+      - description: "**Oath Compass**: Points not towards North, but instead to the nearest member of the
+          Guard. It also lets you know when they're getting close."
+        items:
+          - name: Oath Compass
+      - description: "**Pullstones**: Two jet-black stones. When separated, the stones will always roll
+          toward one another."
+        items:
+          - name: Pullstones
+      - description: "**Fireflask**: Highly alcoholic, yet strangely delicious. When thrown, it creates a
+          wall of flames 10ft high that burns out after a few minutes. 1 use."
+        items:
+          - name: Fireflask
+            uses: 1
+      - description: "**Pain Band**: Touch an injured creature to transfer their wounds to you. (Exchange
+          their lost STR with your own.) **Recharge**: Wear the ring while in perfect health. You
+          will lose 1 STR, permanently. _Petty_."
+        items:
+          - name: Pain Band
+            petty: true
+            uses: 1
+      - description: "**Poacher's Woe**: Strongly-scented arrows (3 uses). The scent is powerful enough to
+          track with ease."
+        items:
+          - name: Poacher's Woe
+            uses: 3
+keywords:
+  - authority
+  - martial
+license:
+  id: CC-BY-SA-4.0
+  url: https://creativecommons.org/licenses/by-sa/4.0/
+attribution:
+  title: Marchguard
+  work: Cairn Second Edition
+  authors:
+    - Yochai Gal
+  copyright: © Yochai Gal
+  sourceUrl: https://cairnrpg.com/second-edition/backgrounds/marchguard/
+  support:
+    - label: "Cairn Store: Player's Guide, Second Edition"
+      url: https://store.cairnrpg.com/products/cairn-players-guide-second-edition
+    - label: "Cairn Store: Warden's Guide, Second Edition"
+      url: https://store.cairnrpg.com/products/cairn-wardens-guide-second-edition
+    - label: Print copies and PDFs (all stores)
+      url: https://cairnrpg.com/second-edition/print-copies/
+  changes: Transcribed from the cairnrpg.com text into structured data. Items, their stats, bonus gold
+    and companions are recorded as fields; three-column tables are joined into one description per
+    option; links are removed. Wording is unchanged. Keywords are editorial additions by the
+    database maintainers, not part of the source.
+  text: '"Marchguard" from Cairn Second Edition by Yochai Gal
+    (https://cairnrpg.com/second-edition/backgrounds/marchguard/), licensed CC BY-SA 4.0
+    (https://creativecommons.org/licenses/by-sa/4.0/). Adapted into structured data.'

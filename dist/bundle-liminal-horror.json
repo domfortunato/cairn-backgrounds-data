@@ -1,0 +1,3293 @@
+{
+  "$schema": "https://raw.githubusercontent.com/domfortunato/cairn-backgrounds-data/main/schema/bundle.schema.json",
+  "schemaVersion": "1.0.0",
+  "version": "1.0.0",
+  "kind": "liminal-horror",
+  "license": {
+    "id": "CC-BY-SA-4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "sources": {
+    "liminal-horror-legacy": {
+      "id": "liminal-horror-legacy",
+      "title": "Liminal Horror Legacy Edition",
+      "kind": "liminal-horror",
+      "authors": [
+        "Goblin Archives"
+      ],
+      "url": "https://liminalhorrorrpg.com/srdv1/",
+      "support": [
+        {
+          "label": "itch.io: Goblin Archives",
+          "url": "https://goblinarchives.itch.io/"
+        },
+        {
+          "label": "itch.io: Liminal Horror Deluxe Edition",
+          "url": "https://goblinarchives.itch.io/liminal-horror-deluxe-edition"
+        }
+      ],
+      "copyright": "Goblin Archives (the Legacy Edition prints no copyright notice for its text)",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "attribution": "Liminal Horror Legacy Edition by Goblin Archives, licensed CC BY-SA 4.0 (https://liminalhorrorrpg.com/srdv1/).",
+      "changes": "Transcribed from the Legacy Edition PDF into structured data. The Background table (names only) becomes one roll table. Text formatting is not kept. Wording is unchanged.",
+      "firstParty": false,
+      "basedOn": [
+        "Cairn by Yochai Gal"
+      ],
+      "excluded": "The cover illustration (© 2021 Zach Hazard Vaupen) is not covered by the text licence and is not included. No art is included.",
+      "notes": "The Legacy Edition's acknowledgments say \"Text is licensed CC-BY-SA 4.0\" and \"Writing, layout, and design by Goblin Archives\". This database is an independent project, not affiliated with Goblin Archives LLC."
+    },
+    "liminal-horror-srd-3": {
+      "id": "liminal-horror-srd-3",
+      "title": "Liminal Horror System Reference Document v3.0",
+      "kind": "liminal-horror",
+      "authors": [
+        "Goblin Archives",
+        "Josh Domanski",
+        "Zach Hazard Vaupen",
+        "Jarrett Crader"
+      ],
+      "url": "https://liminalhorrorrpg.com/srd-one-page/",
+      "support": [
+        {
+          "label": "itch.io: Liminal Horror Deluxe Edition",
+          "url": "https://goblinarchives.itch.io/liminal-horror-deluxe-edition"
+        },
+        {
+          "label": "itch.io: Goblin Archives",
+          "url": "https://goblinarchives.itch.io/"
+        },
+        {
+          "label": "Space Penguin: Liminal Horror print copies",
+          "url": "https://spacepenguin.ink/collections/liminal-horror"
+        }
+      ],
+      "copyright": "Liminal Horror is copyright by Goblin Archives LLC.",
+      "license": {
+        "id": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": "Liminal Horror System Reference Document v3.0 by the Liminal Horror Dev Team (Goblin Archives, Josh Domanski, Zach Hazard Vaupen, Jarrett Crader), licensed CC BY 4.0 (https://liminalhorrorrpg.com/srd-one-page/).",
+      "changes": "Transcribed from the SRD v3.0 PDF into structured data. Each numbered background, archetype and funnel background becomes one record; items and their stats are recorded as fields, and what an archetype's Take: line grants that is not an item is kept word for word in grants. Text formatting is not kept. Wording is unchanged.",
+      "firstParty": false,
+      "basedOn": [
+        "Cairn by Yochai Gal"
+      ],
+      "excluded": "The art of Liminal Horror is not covered by the text licence and is not included. Text of the Liminal Horror Deluxe Edition itself is copyrighted and is not included; only the SRD v3.0 text is.",
+      "notes": "The SRD prints its own credit as \"SRD assembled by Goblin Archives from work written and created by the Liminal Horror Dev Team (Goblin Archives, Josh Domanski, Zach Hazard Vaupen, Jarrett Crader)\" and states \"we decided to release the SRD v3.0 (mechanics and lore text) under a CC-BY 4.0\". These records rely on that CC BY 4.0 licence; they are not published under the Liminal Horror Third Party License. This database is an independent project, not affiliated with Goblin Archives LLC."
+    }
+  },
+  "keywords": {
+    "groups": [
+      {
+        "id": "role",
+        "label": "Role",
+        "description": "What the character did for a living, or how they get by."
+      },
+      {
+        "id": "milieu",
+        "label": "Milieu",
+        "description": "Where the character comes from or works."
+      },
+      {
+        "id": "theme",
+        "label": "Theme",
+        "description": "A thread that runs through the background."
+      }
+    ],
+    "keywords": [
+      {
+        "id": "animal-handler",
+        "label": "Animal handler",
+        "group": "role",
+        "description": "Works with, keeps or rides animals."
+      },
+      {
+        "id": "artisan",
+        "label": "Artisan",
+        "group": "role",
+        "description": "Makes or mends things by hand, as a craft or trade."
+      },
+      {
+        "id": "athletic",
+        "label": "Athletic",
+        "group": "role",
+        "description": "Trained in a sport or physical pursuit."
+      },
+      {
+        "id": "authority",
+        "label": "Authority",
+        "group": "role",
+        "description": "Enforces laws, oaths or order, or holds an official post."
+      },
+      {
+        "id": "creative",
+        "label": "Creative",
+        "group": "role",
+        "description": "Makes art, writing, music or other creative work."
+      },
+      {
+        "id": "entertainer",
+        "label": "Entertainer",
+        "group": "role",
+        "description": "Performs for an audience, with music, song, tricks or spectacle."
+      },
+      {
+        "id": "first-responder",
+        "label": "First responder",
+        "group": "role",
+        "description": "Answers emergencies: paramedics, firefighters."
+      },
+      {
+        "id": "healer",
+        "label": "Healer",
+        "group": "role",
+        "description": "Tends wounds, sickness or poison."
+      },
+      {
+        "id": "hunter",
+        "label": "Hunter",
+        "group": "role",
+        "description": "Tracks, traps or hunts prey, beasts or people."
+      },
+      {
+        "id": "investigator",
+        "label": "Investigator",
+        "group": "role",
+        "description": "Looks into crimes, mysteries or the missing."
+      },
+      {
+        "id": "labourer",
+        "label": "Labourer",
+        "group": "role",
+        "description": "Does hard manual work."
+      },
+      {
+        "id": "martial",
+        "label": "Martial",
+        "group": "role",
+        "description": "Trained to fight; soldiers, guards and duelists."
+      },
+      {
+        "id": "merchant",
+        "label": "Merchant",
+        "group": "role",
+        "description": "Buys, sells or keeps a house of trade."
+      },
+      {
+        "id": "professional",
+        "label": "Professional",
+        "group": "role",
+        "description": "Works in an office or a licensed profession."
+      },
+      {
+        "id": "religious",
+        "label": "Religious",
+        "group": "role",
+        "description": "Serves a faith, god, cult or holy order."
+      },
+      {
+        "id": "rogue",
+        "label": "Rogue",
+        "group": "role",
+        "description": "Lives by stealth, deceit or crime."
+      },
+      {
+        "id": "scholar",
+        "label": "Scholar",
+        "group": "role",
+        "description": "Reads, writes, records or studies."
+      },
+      {
+        "id": "service-worker",
+        "label": "Service worker",
+        "group": "role",
+        "description": "Serves customers in retail, food, delivery or hospitality."
+      },
+      {
+        "id": "spellcaster",
+        "label": "Spellcaster",
+        "group": "role",
+        "description": "Starts with a spellbook or scroll, or the text makes casting magic central."
+      },
+      {
+        "id": "wayfarer",
+        "label": "Wayfarer",
+        "group": "role",
+        "description": "Travels for a living, or has no fixed home."
+      },
+      {
+        "id": "online",
+        "label": "Online",
+        "group": "milieu",
+        "description": "The internet: followings, posts, streams and podcasts."
+      },
+      {
+        "id": "rural",
+        "label": "Rural",
+        "group": "milieu",
+        "description": "Farms, fields and villages."
+      },
+      {
+        "id": "underground",
+        "label": "Underground",
+        "group": "milieu",
+        "description": "Caves, mines and the deep earth."
+      },
+      {
+        "id": "urban",
+        "label": "Urban",
+        "group": "milieu",
+        "description": "Towns and cities."
+      },
+      {
+        "id": "waterborne",
+        "label": "Waterborne",
+        "group": "milieu",
+        "description": "Rivers, lakes and the sea."
+      },
+      {
+        "id": "wilderness",
+        "label": "Wilderness",
+        "group": "milieu",
+        "description": "Forests, wilds and untamed land."
+      },
+      {
+        "id": "alchemy",
+        "label": "Alchemy",
+        "group": "theme",
+        "description": "Potions, chemicals, poisons or explosives."
+      },
+      {
+        "id": "classic-class",
+        "label": "Classic class",
+        "group": "theme",
+        "description": "Adapts a classic fantasy class or race (Basic/Expert D&D)."
+      },
+      {
+        "id": "death",
+        "label": "Death",
+        "group": "theme",
+        "description": "Deals with the dead, or with killing."
+      },
+      {
+        "id": "non-human",
+        "label": "Non-human",
+        "group": "theme",
+        "description": "The character is not human (dwarf, elf, halfling)."
+      },
+      {
+        "id": "otherworldly",
+        "label": "Otherworldly",
+        "group": "theme",
+        "description": "Touched by the fae, the Unseen or somewhere else."
+      },
+      {
+        "id": "survivor",
+        "label": "Survivor",
+        "group": "theme",
+        "description": "Has already met the horror, and lives with what it cost."
+      }
+    ]
+  },
+  "backgrounds": [
+    {
+      "id": "actor",
+      "name": "Actor",
+      "source": "liminal-horror-srd-3",
+      "type": "background",
+      "roll": 16,
+      "items": [
+        {
+          "name": "Audition binder"
+        },
+        {
+          "name": "portable charging brick"
+        },
+        {
+          "name": "spare cosmetic supplies"
+        },
+        {
+          "name": "change of clothes"
+        }
+      ],
+      "keywords": [
+        "entertainer"
+      ],
+      "license": {
+        "id": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "title": "Actor",
+        "work": "Liminal Horror System Reference Document v3.0",
+        "authors": [
+          "Goblin Archives",
+          "Josh Domanski",
+          "Zach Hazard Vaupen",
+          "Jarrett Crader"
+        ],
+        "copyright": "Liminal Horror is copyright by Goblin Archives LLC.",
+        "sourceUrl": "https://liminalhorrorrpg.com/srd-one-page/",
+        "support": [
+          {
+            "label": "itch.io: Liminal Horror Deluxe Edition",
+            "url": "https://goblinarchives.itch.io/liminal-horror-deluxe-edition"
+          },
+          {
+            "label": "itch.io: Goblin Archives",
+            "url": "https://goblinarchives.itch.io/"
+          },
+          {
+            "label": "Space Penguin: Liminal Horror print copies",
+            "url": "https://spacepenguin.ink/collections/liminal-horror"
+          }
+        ],
+        "changes": "Transcribed from the SRD v3.0 PDF into structured data. Each numbered background, archetype and funnel background becomes one record; items and their stats are recorded as fields, and what an archetype's Take: line grants that is not an item is kept word for word in grants. Text formatting is not kept. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Actor\" from Liminal Horror System Reference Document v3.0 by Goblin Archives, Josh Domanski, Zach Hazard Vaupen and Jarrett Crader (https://liminalhorrorrpg.com/srd-one-page/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "administrative-assistant",
+      "name": "Administrative Assistant",
+      "source": "liminal-horror-srd-3",
+      "type": "background",
+      "roll": 15,
+      "items": [
+        {
+          "name": "Extensive contacts"
+        },
+        {
+          "name": "corporate credit card"
+        },
+        {
+          "name": "expandable briefcase"
+        },
+        {
+          "name": "taser",
+          "damage": "d6",
+          "tags": [
+            "non-lethal"
+          ]
+        }
+      ],
+      "keywords": [
+        "professional"
+      ],
+      "license": {
+        "id": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "title": "Administrative Assistant",
+        "work": "Liminal Horror System Reference Document v3.0",
+        "authors": [
+          "Goblin Archives",
+          "Josh Domanski",
+          "Zach Hazard Vaupen",
+          "Jarrett Crader"
+        ],
+        "copyright": "Liminal Horror is copyright by Goblin Archives LLC.",
+        "sourceUrl": "https://liminalhorrorrpg.com/srd-one-page/",
+        "support": [
+          {
+            "label": "itch.io: Liminal Horror Deluxe Edition",
+            "url": "https://goblinarchives.itch.io/liminal-horror-deluxe-edition"
+          },
+          {
+            "label": "itch.io: Goblin Archives",
+            "url": "https://goblinarchives.itch.io/"
+          },
+          {
+            "label": "Space Penguin: Liminal Horror print copies",
+            "url": "https://spacepenguin.ink/collections/liminal-horror"
+          }
+        ],
+        "changes": "Transcribed from the SRD v3.0 PDF into structured data. Each numbered background, archetype and funnel background becomes one record; items and their stats are recorded as fields, and what an archetype's Take: line grants that is not an item is kept word for word in grants. Text formatting is not kept. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Administrative Assistant\" from Liminal Horror System Reference Document v3.0 by Goblin Archives, Josh Domanski, Zach Hazard Vaupen and Jarrett Crader (https://liminalhorrorrpg.com/srd-one-page/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "anonymous-author",
+      "name": "Anonymous Author",
+      "source": "liminal-horror-srd-3",
+      "type": "archetype",
+      "roll": 12,
+      "description": "Waiting tables pays the bills, but true joy comes from your cat, your “cozy” hobbies, and the following you’ve amassed as a prolific fanfiction author under a secretive pseudonym.",
+      "items": [
+        {
+          "name": "Tablet computer"
+        },
+        {
+          "name": "mirrorless camera"
+        },
+        {
+          "name": "knitting needles"
+        },
+        {
+          "name": "yarn"
+        }
+      ],
+      "keywords": [
+        "creative",
+        "online",
+        "service-worker"
+      ],
+      "license": {
+        "id": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "title": "Anonymous Author",
+        "work": "Liminal Horror System Reference Document v3.0",
+        "authors": [
+          "Goblin Archives",
+          "Josh Domanski",
+          "Zach Hazard Vaupen",
+          "Jarrett Crader"
+        ],
+        "copyright": "Liminal Horror is copyright by Goblin Archives LLC.",
+        "sourceUrl": "https://liminalhorrorrpg.com/srd-one-page/",
+        "support": [
+          {
+            "label": "itch.io: Liminal Horror Deluxe Edition",
+            "url": "https://goblinarchives.itch.io/liminal-horror-deluxe-edition"
+          },
+          {
+            "label": "itch.io: Goblin Archives",
+            "url": "https://goblinarchives.itch.io/"
+          },
+          {
+            "label": "Space Penguin: Liminal Horror print copies",
+            "url": "https://spacepenguin.ink/collections/liminal-horror"
+          }
+        ],
+        "changes": "Transcribed from the SRD v3.0 PDF into structured data. Each numbered background, archetype and funnel background becomes one record; items and their stats are recorded as fields, and what an archetype's Take: line grants that is not an item is kept word for word in grants. Text formatting is not kept. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Anonymous Author\" from Liminal Horror System Reference Document v3.0 by Goblin Archives, Josh Domanski, Zach Hazard Vaupen and Jarrett Crader (https://liminalhorrorrpg.com/srd-one-page/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "artist",
+      "name": "Artist",
+      "source": "liminal-horror-srd-3",
+      "type": "background",
+      "roll": 7,
+      "items": [
+        {
+          "name": "Artistic tool of choice"
+        },
+        {
+          "name": "notebook"
+        },
+        {
+          "name": "camera"
+        },
+        {
+          "name": "small but passionate fan base"
+        }
+      ],
+      "keywords": [
+        "creative"
+      ],
+      "license": {
+        "id": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "title": "Artist",
+        "work": "Liminal Horror System Reference Document v3.0",
+        "authors": [
+          "Goblin Archives",
+          "Josh Domanski",
+          "Zach Hazard Vaupen",
+          "Jarrett Crader"
+        ],
+        "copyright": "Liminal Horror is copyright by Goblin Archives LLC.",
+        "sourceUrl": "https://liminalhorrorrpg.com/srd-one-page/",
+        "support": [
+          {
+            "label": "itch.io: Liminal Horror Deluxe Edition",
+            "url": "https://goblinarchives.itch.io/liminal-horror-deluxe-edition"
+          },
+          {
+            "label": "itch.io: Goblin Archives",
+            "url": "https://goblinarchives.itch.io/"
+          },
+          {
+            "label": "Space Penguin: Liminal Horror print copies",
+            "url": "https://spacepenguin.ink/collections/liminal-horror"
+          }
+        ],
+        "changes": "Transcribed from the SRD v3.0 PDF into structured data. Each numbered background, archetype and funnel background becomes one record; items and their stats are recorded as fields, and what an archetype's Take: line grants that is not an item is kept word for word in grants. Text formatting is not kept. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Artist\" from Liminal Horror System Reference Document v3.0 by Goblin Archives, Josh Domanski, Zach Hazard Vaupen and Jarrett Crader (https://liminalhorrorrpg.com/srd-one-page/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "athlete",
+      "name": "Athlete",
+      "source": "liminal-horror-srd-3",
+      "type": "background",
+      "roll": 8,
+      "items": [
+        {
+          "name": "Equipment from sport of choice"
+        },
+        {
+          "name": "sweatband"
+        },
+        {
+          "name": "powdered sports drink"
+        }
+      ],
+      "keywords": [
+        "athletic"
+      ],
+      "license": {
+        "id": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "title": "Athlete",
+        "work": "Liminal Horror System Reference Document v3.0",
+        "authors": [
+          "Goblin Archives",
+          "Josh Domanski",
+          "Zach Hazard Vaupen",
+          "Jarrett Crader"
+        ],
+        "copyright": "Liminal Horror is copyright by Goblin Archives LLC.",
+        "sourceUrl": "https://liminalhorrorrpg.com/srd-one-page/",
+        "support": [
+          {
+            "label": "itch.io: Liminal Horror Deluxe Edition",
+            "url": "https://goblinarchives.itch.io/liminal-horror-deluxe-edition"
+          },
+          {
+            "label": "itch.io: Goblin Archives",
+            "url": "https://goblinarchives.itch.io/"
+          },
+          {
+            "label": "Space Penguin: Liminal Horror print copies",
+            "url": "https://spacepenguin.ink/collections/liminal-horror"
+          }
+        ],
+        "changes": "Transcribed from the SRD v3.0 PDF into structured data. Each numbered background, archetype and funnel background becomes one record; items and their stats are recorded as fields, and what an archetype's Take: line grants that is not an item is kept word for word in grants. Text formatting is not kept. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Athlete\" from Liminal Horror System Reference Document v3.0 by Goblin Archives, Josh Domanski, Zach Hazard Vaupen and Jarrett Crader (https://liminalhorrorrpg.com/srd-one-page/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "bartender",
+      "name": "Bartender",
+      "source": "liminal-horror-srd-3",
+      "type": "background",
+      "roll": 13,
+      "items": [
+        {
+          "name": "Barknife",
+          "damage": "d6"
+        },
+        {
+          "name": "bottle of liquor"
+        },
+        {
+          "name": "cigarettes"
+        },
+        {
+          "name": "confiscated fake IDs"
+        }
+      ],
+      "keywords": [
+        "service-worker"
+      ],
+      "license": {
+        "id": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "title": "Bartender",
+        "work": "Liminal Horror System Reference Document v3.0",
+        "authors": [
+          "Goblin Archives",
+          "Josh Domanski",
+          "Zach Hazard Vaupen",
+          "Jarrett Crader"
+        ],
+        "copyright": "Liminal Horror is copyright by Goblin Archives LLC.",
+        "sourceUrl": "https://liminalhorrorrpg.com/srd-one-page/",
+        "support": [
+          {
+            "label": "itch.io: Liminal Horror Deluxe Edition",
+            "url": "https://goblinarchives.itch.io/liminal-horror-deluxe-edition"
+          },
+          {
+            "label": "itch.io: Goblin Archives",
+            "url": "https://goblinarchives.itch.io/"
+          },
+          {
+            "label": "Space Penguin: Liminal Horror print copies",
+            "url": "https://spacepenguin.ink/collections/liminal-horror"
+          }
+        ],
+        "changes": "Transcribed from the SRD v3.0 PDF into structured data. Each numbered background, archetype and funnel background becomes one record; items and their stats are recorded as fields, and what an archetype's Take: line grants that is not an item is kept word for word in grants. Text formatting is not kept. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Bartender\" from Liminal Horror System Reference Document v3.0 by Goblin Archives, Josh Domanski, Zach Hazard Vaupen and Jarrett Crader (https://liminalhorrorrpg.com/srd-one-page/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "bewitched",
+      "name": "Bewitched",
+      "source": "liminal-horror-srd-3",
+      "type": "archetype",
+      "roll": 7,
+      "description": "You found an ancient leather book in an unusual place. You’ve only managed to translate a small fraction of its indecipherable text and diagrams, but it’s opened your eyes to a whole new world.",
+      "items": [
+        {
+          "name": "Leather bound tome"
+        }
+      ],
+      "grants": [
+        "two Rituals"
+      ],
+      "keywords": [
+        "scholar",
+        "spellcaster"
+      ],
+      "license": {
+        "id": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "title": "Bewitched",
+        "work": "Liminal Horror System Reference Document v3.0",
+        "authors": [
+          "Goblin Archives",
+          "Josh Domanski",
+          "Zach Hazard Vaupen",
+          "Jarrett Crader"
+        ],
+        "copyright": "Liminal Horror is copyright by Goblin Archives LLC.",
+        "sourceUrl": "https://liminalhorrorrpg.com/srd-one-page/",
+        "support": [
+          {
+            "label": "itch.io: Liminal Horror Deluxe Edition",
+            "url": "https://goblinarchives.itch.io/liminal-horror-deluxe-edition"
+          },
+          {
+            "label": "itch.io: Goblin Archives",
+            "url": "https://goblinarchives.itch.io/"
+          },
+          {
+            "label": "Space Penguin: Liminal Horror print copies",
+            "url": "https://spacepenguin.ink/collections/liminal-horror"
+          }
+        ],
+        "changes": "Transcribed from the SRD v3.0 PDF into structured data. Each numbered background, archetype and funnel background becomes one record; items and their stats are recorded as fields, and what an archetype's Take: line grants that is not an item is kept word for word in grants. Text formatting is not kept. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Bewitched\" from Liminal Horror System Reference Document v3.0 by Goblin Archives, Josh Domanski, Zach Hazard Vaupen and Jarrett Crader (https://liminalhorrorrpg.com/srd-one-page/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "bicycle-courier",
+      "name": "Bicycle Courier",
+      "source": "liminal-horror-srd-3",
+      "type": "background",
+      "roll": 12,
+      "items": [
+        {
+          "name": "Bike"
+        },
+        {
+          "name": "helmet",
+          "armor": 1
+        },
+        {
+          "name": "messenger bag"
+        },
+        {
+          "name": "unopened package"
+        },
+        {
+          "name": "multitool"
+        }
+      ],
+      "keywords": [
+        "urban",
+        "wayfarer"
+      ],
+      "license": {
+        "id": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "title": "Bicycle Courier",
+        "work": "Liminal Horror System Reference Document v3.0",
+        "authors": [
+          "Goblin Archives",
+          "Josh Domanski",
+          "Zach Hazard Vaupen",
+          "Jarrett Crader"
+        ],
+        "copyright": "Liminal Horror is copyright by Goblin Archives LLC.",
+        "sourceUrl": "https://liminalhorrorrpg.com/srd-one-page/",
+        "support": [
+          {
+            "label": "itch.io: Liminal Horror Deluxe Edition",
+            "url": "https://goblinarchives.itch.io/liminal-horror-deluxe-edition"
+          },
+          {
+            "label": "itch.io: Goblin Archives",
+            "url": "https://goblinarchives.itch.io/"
+          },
+          {
+            "label": "Space Penguin: Liminal Horror print copies",
+            "url": "https://spacepenguin.ink/collections/liminal-horror"
+          }
+        ],
+        "changes": "Transcribed from the SRD v3.0 PDF into structured data. Each numbered background, archetype and funnel background becomes one record; items and their stats are recorded as fields, and what an archetype's Take: line grants that is not an item is kept word for word in grants. Text formatting is not kept. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Bicycle Courier\" from Liminal Horror System Reference Document v3.0 by Goblin Archives, Josh Domanski, Zach Hazard Vaupen and Jarrett Crader (https://liminalhorrorrpg.com/srd-one-page/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "bookworm",
+      "name": "Bookworm",
+      "source": "liminal-horror-srd-3",
+      "type": "archetype",
+      "roll": 10,
+      "description": "Socializing isn’t your strong suit, as you’ve never really been able to “get” people. Books, however, are something you deeply connect with.",
+      "items": [
+        {
+          "name": "Library card"
+        },
+        {
+          "name": "book strap w/ 3 books of choice"
+        },
+        {
+          "name": "stationery set"
+        },
+        {
+          "name": "booklight"
+        }
+      ],
+      "keywords": [
+        "scholar"
+      ],
+      "license": {
+        "id": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "title": "Bookworm",
+        "work": "Liminal Horror System Reference Document v3.0",
+        "authors": [
+          "Goblin Archives",
+          "Josh Domanski",
+          "Zach Hazard Vaupen",
+          "Jarrett Crader"
+        ],
+        "copyright": "Liminal Horror is copyright by Goblin Archives LLC.",
+        "sourceUrl": "https://liminalhorrorrpg.com/srd-one-page/",
+        "support": [
+          {
+            "label": "itch.io: Liminal Horror Deluxe Edition",
+            "url": "https://goblinarchives.itch.io/liminal-horror-deluxe-edition"
+          },
+          {
+            "label": "itch.io: Goblin Archives",
+            "url": "https://goblinarchives.itch.io/"
+          },
+          {
+            "label": "Space Penguin: Liminal Horror print copies",
+            "url": "https://spacepenguin.ink/collections/liminal-horror"
+          }
+        ],
+        "changes": "Transcribed from the SRD v3.0 PDF into structured data. Each numbered background, archetype and funnel background becomes one record; items and their stats are recorded as fields, and what an archetype's Take: line grants that is not an item is kept word for word in grants. Text formatting is not kept. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Bookworm\" from Liminal Horror System Reference Document v3.0 by Goblin Archives, Josh Domanski, Zach Hazard Vaupen and Jarrett Crader (https://liminalhorrorrpg.com/srd-one-page/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "bus-driver",
+      "name": "Bus Driver",
+      "source": "liminal-horror-srd-3",
+      "type": "background",
+      "roll": 2,
+      "items": [
+        {
+          "name": "Lunchbox"
+        },
+        {
+          "name": "comprehensive road map"
+        },
+        {
+          "name": "taser",
+          "damage": "d6",
+          "tags": [
+            "non-lethal"
+          ]
+        }
+      ],
+      "keywords": [
+        "wayfarer"
+      ],
+      "license": {
+        "id": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "title": "Bus Driver",
+        "work": "Liminal Horror System Reference Document v3.0",
+        "authors": [
+          "Goblin Archives",
+          "Josh Domanski",
+          "Zach Hazard Vaupen",
+          "Jarrett Crader"
+        ],
+        "copyright": "Liminal Horror is copyright by Goblin Archives LLC.",
+        "sourceUrl": "https://liminalhorrorrpg.com/srd-one-page/",
+        "support": [
+          {
+            "label": "itch.io: Liminal Horror Deluxe Edition",
+            "url": "https://goblinarchives.itch.io/liminal-horror-deluxe-edition"
+          },
+          {
+            "label": "itch.io: Goblin Archives",
+            "url": "https://goblinarchives.itch.io/"
+          },
+          {
+            "label": "Space Penguin: Liminal Horror print copies",
+            "url": "https://spacepenguin.ink/collections/liminal-horror"
+          }
+        ],
+        "changes": "Transcribed from the SRD v3.0 PDF into structured data. Each numbered background, archetype and funnel background becomes one record; items and their stats are recorded as fields, and what an archetype's Take: line grants that is not an item is kept word for word in grants. Text formatting is not kept. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Bus Driver\" from Liminal Horror System Reference Document v3.0 by Goblin Archives, Josh Domanski, Zach Hazard Vaupen and Jarrett Crader (https://liminalhorrorrpg.com/srd-one-page/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "chosen-one",
+      "name": "Chosen One",
+      "source": "liminal-horror-srd-3",
+      "type": "archetype",
+      "roll": 9,
+      "description": "The Church always said you were born to do great things, but they were never clear on what that entailed. You managed to break away, putting that all behind you for a chance at a normal life.",
+      "items": [
+        {
+          "name": "Ornate amulet",
+          "stability": 1
+        },
+        {
+          "name": "ritual dagger",
+          "damage": "d6"
+        },
+        {
+          "name": "gold chalice"
+        }
+      ],
+      "keywords": [
+        "otherworldly",
+        "religious"
+      ],
+      "license": {
+        "id": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "title": "Chosen One",
+        "work": "Liminal Horror System Reference Document v3.0",
+        "authors": [
+          "Goblin Archives",
+          "Josh Domanski",
+          "Zach Hazard Vaupen",
+          "Jarrett Crader"
+        ],
+        "copyright": "Liminal Horror is copyright by Goblin Archives LLC.",
+        "sourceUrl": "https://liminalhorrorrpg.com/srd-one-page/",
+        "support": [
+          {
+            "label": "itch.io: Liminal Horror Deluxe Edition",
+            "url": "https://goblinarchives.itch.io/liminal-horror-deluxe-edition"
+          },
+          {
+            "label": "itch.io: Goblin Archives",
+            "url": "https://goblinarchives.itch.io/"
+          },
+          {
+            "label": "Space Penguin: Liminal Horror print copies",
+            "url": "https://spacepenguin.ink/collections/liminal-horror"
+          }
+        ],
+        "changes": "Transcribed from the SRD v3.0 PDF into structured data. Each numbered background, archetype and funnel background becomes one record; items and their stats are recorded as fields, and what an archetype's Take: line grants that is not an item is kept word for word in grants. Text formatting is not kept. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Chosen One\" from Liminal Horror System Reference Document v3.0 by Goblin Archives, Josh Domanski, Zach Hazard Vaupen and Jarrett Crader (https://liminalhorrorrpg.com/srd-one-page/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "class-clown",
+      "name": "Class Clown",
+      "source": "liminal-horror-srd-3",
+      "type": "archetype",
+      "roll": 8,
+      "description": "So what if you didn’t go to college with your friends? So what if you had to move back into your parents’ basement? You’re dependable and can always find a way to lighten the mood.",
+      "items": [
+        {
+          "name": "Baseball bat",
+          "damage": "d6"
+        },
+        {
+          "name": "multitool"
+        },
+        {
+          "name": "bicycle"
+        }
+      ],
+      "license": {
+        "id": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "title": "Class Clown",
+        "work": "Liminal Horror System Reference Document v3.0",
+        "authors": [
+          "Goblin Archives",
+          "Josh Domanski",
+          "Zach Hazard Vaupen",
+          "Jarrett Crader"
+        ],
+        "copyright": "Liminal Horror is copyright by Goblin Archives LLC.",
+        "sourceUrl": "https://liminalhorrorrpg.com/srd-one-page/",
+        "support": [
+          {
+            "label": "itch.io: Liminal Horror Deluxe Edition",
+            "url": "https://goblinarchives.itch.io/liminal-horror-deluxe-edition"
+          },
+          {
+            "label": "itch.io: Goblin Archives",
+            "url": "https://goblinarchives.itch.io/"
+          },
+          {
+            "label": "Space Penguin: Liminal Horror print copies",
+            "url": "https://spacepenguin.ink/collections/liminal-horror"
+          }
+        ],
+        "changes": "Transcribed from the SRD v3.0 PDF into structured data. Each numbered background, archetype and funnel background becomes one record; items and their stats are recorded as fields, and what an archetype's Take: line grants that is not an item is kept word for word in grants. Text formatting is not kept. Wording is unchanged.",
+        "text": "\"Class Clown\" from Liminal Horror System Reference Document v3.0 by Goblin Archives, Josh Domanski, Zach Hazard Vaupen and Jarrett Crader (https://liminalhorrorrpg.com/srd-one-page/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "contractor",
+      "name": "Contractor",
+      "source": "liminal-horror-srd-3",
+      "type": "background",
+      "roll": 20,
+      "items": [
+        {
+          "name": "Stocked toolbelt"
+        },
+        {
+          "name": "utility knife",
+          "damage": "d6"
+        },
+        {
+          "name": "heavy duty flashlight"
+        },
+        {
+          "name": "drill"
+        }
+      ],
+      "keywords": [
+        "artisan"
+      ],
+      "license": {
+        "id": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "title": "Contractor",
+        "work": "Liminal Horror System Reference Document v3.0",
+        "authors": [
+          "Goblin Archives",
+          "Josh Domanski",
+          "Zach Hazard Vaupen",
+          "Jarrett Crader"
+        ],
+        "copyright": "Liminal Horror is copyright by Goblin Archives LLC.",
+        "sourceUrl": "https://liminalhorrorrpg.com/srd-one-page/",
+        "support": [
+          {
+            "label": "itch.io: Liminal Horror Deluxe Edition",
+            "url": "https://goblinarchives.itch.io/liminal-horror-deluxe-edition"
+          },
+          {
+            "label": "itch.io: Goblin Archives",
+            "url": "https://goblinarchives.itch.io/"
+          },
+          {
+            "label": "Space Penguin: Liminal Horror print copies",
+            "url": "https://spacepenguin.ink/collections/liminal-horror"
+          }
+        ],
+        "changes": "Transcribed from the SRD v3.0 PDF into structured data. Each numbered background, archetype and funnel background becomes one record; items and their stats are recorded as fields, and what an archetype's Take: line grants that is not an item is kept word for word in grants. Text formatting is not kept. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Contractor\" from Liminal Horror System Reference Document v3.0 by Goblin Archives, Josh Domanski, Zach Hazard Vaupen and Jarrett Crader (https://liminalhorrorrpg.com/srd-one-page/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "emergency-medical-technician-emt",
+      "name": "Emergency Medical Technician (EMT)",
+      "source": "liminal-horror-srd-3",
+      "type": "background",
+      "roll": 5,
+      "items": [
+        {
+          "name": "Medkit"
+        },
+        {
+          "name": "trauma shears"
+        },
+        {
+          "name": "stethoscope"
+        },
+        {
+          "name": "WAG bag"
+        }
+      ],
+      "keywords": [
+        "first-responder",
+        "healer"
+      ],
+      "license": {
+        "id": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "title": "Emergency Medical Technician (EMT)",
+        "work": "Liminal Horror System Reference Document v3.0",
+        "authors": [
+          "Goblin Archives",
+          "Josh Domanski",
+          "Zach Hazard Vaupen",
+          "Jarrett Crader"
+        ],
+        "copyright": "Liminal Horror is copyright by Goblin Archives LLC.",
+        "sourceUrl": "https://liminalhorrorrpg.com/srd-one-page/",
+        "support": [
+          {
+            "label": "itch.io: Liminal Horror Deluxe Edition",
+            "url": "https://goblinarchives.itch.io/liminal-horror-deluxe-edition"
+          },
+          {
+            "label": "itch.io: Goblin Archives",
+            "url": "https://goblinarchives.itch.io/"
+          },
+          {
+            "label": "Space Penguin: Liminal Horror print copies",
+            "url": "https://spacepenguin.ink/collections/liminal-horror"
+          }
+        ],
+        "changes": "Transcribed from the SRD v3.0 PDF into structured data. Each numbered background, archetype and funnel background becomes one record; items and their stats are recorded as fields, and what an archetype's Take: line grants that is not an item is kept word for word in grants. Text formatting is not kept. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Emergency Medical Technician (EMT)\" from Liminal Horror System Reference Document v3.0 by Goblin Archives, Josh Domanski, Zach Hazard Vaupen and Jarrett Crader (https://liminalhorrorrpg.com/srd-one-page/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "engineer",
+      "name": "Engineer",
+      "source": "liminal-horror-srd-3",
+      "type": "background",
+      "roll": 17,
+      "items": [
+        {
+          "name": "Laptop w/ design software"
+        },
+        {
+          "name": "waterproof field notebook"
+        },
+        {
+          "name": "wireless router"
+        },
+        {
+          "name": "seldom used PPE"
+        }
+      ],
+      "keywords": [
+        "professional"
+      ],
+      "license": {
+        "id": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "title": "Engineer",
+        "work": "Liminal Horror System Reference Document v3.0",
+        "authors": [
+          "Goblin Archives",
+          "Josh Domanski",
+          "Zach Hazard Vaupen",
+          "Jarrett Crader"
+        ],
+        "copyright": "Liminal Horror is copyright by Goblin Archives LLC.",
+        "sourceUrl": "https://liminalhorrorrpg.com/srd-one-page/",
+        "support": [
+          {
+            "label": "itch.io: Liminal Horror Deluxe Edition",
+            "url": "https://goblinarchives.itch.io/liminal-horror-deluxe-edition"
+          },
+          {
+            "label": "itch.io: Goblin Archives",
+            "url": "https://goblinarchives.itch.io/"
+          },
+          {
+            "label": "Space Penguin: Liminal Horror print copies",
+            "url": "https://spacepenguin.ink/collections/liminal-horror"
+          }
+        ],
+        "changes": "Transcribed from the SRD v3.0 PDF into structured data. Each numbered background, archetype and funnel background becomes one record; items and their stats are recorded as fields, and what an archetype's Take: line grants that is not an item is kept word for word in grants. Text formatting is not kept. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Engineer\" from Liminal Horror System Reference Document v3.0 by Goblin Archives, Josh Domanski, Zach Hazard Vaupen and Jarrett Crader (https://liminalhorrorrpg.com/srd-one-page/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "factory-worker",
+      "name": "Factory Worker",
+      "source": "liminal-horror-srd-3",
+      "type": "background",
+      "roll": 1,
+      "items": [
+        {
+          "name": "Industrial apron",
+          "armor": 1
+        },
+        {
+          "name": "safety harness"
+        },
+        {
+          "name": "thermos"
+        }
+      ],
+      "keywords": [
+        "labourer"
+      ],
+      "license": {
+        "id": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "title": "Factory Worker",
+        "work": "Liminal Horror System Reference Document v3.0",
+        "authors": [
+          "Goblin Archives",
+          "Josh Domanski",
+          "Zach Hazard Vaupen",
+          "Jarrett Crader"
+        ],
+        "copyright": "Liminal Horror is copyright by Goblin Archives LLC.",
+        "sourceUrl": "https://liminalhorrorrpg.com/srd-one-page/",
+        "support": [
+          {
+            "label": "itch.io: Liminal Horror Deluxe Edition",
+            "url": "https://goblinarchives.itch.io/liminal-horror-deluxe-edition"
+          },
+          {
+            "label": "itch.io: Goblin Archives",
+            "url": "https://goblinarchives.itch.io/"
+          },
+          {
+            "label": "Space Penguin: Liminal Horror print copies",
+            "url": "https://spacepenguin.ink/collections/liminal-horror"
+          }
+        ],
+        "changes": "Transcribed from the SRD v3.0 PDF into structured data. Each numbered background, archetype and funnel background becomes one record; items and their stats are recorded as fields, and what an archetype's Take: line grants that is not an item is kept word for word in grants. Text formatting is not kept. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Factory Worker\" from Liminal Horror System Reference Document v3.0 by Goblin Archives, Josh Domanski, Zach Hazard Vaupen and Jarrett Crader (https://liminalhorrorrpg.com/srd-one-page/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "final-girl",
+      "name": "Final Girl",
+      "source": "liminal-horror-srd-3",
+      "type": "archetype",
+      "roll": 3,
+      "description": "By some miracle, you made it out alive when no one else did. Left with nothing but questions, returning to “normal” has been difficult and you can’t shake the feeling that the horrors aren’t done with you.",
+      "items": [
+        {
+          "name": "machete",
+          "damage": "d6"
+        },
+        {
+          "name": "bloodstained jacket"
+        }
+      ],
+      "grants": [
+        "A Fallout"
+      ],
+      "keywords": [
+        "survivor"
+      ],
+      "license": {
+        "id": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "title": "Final Girl",
+        "work": "Liminal Horror System Reference Document v3.0",
+        "authors": [
+          "Goblin Archives",
+          "Josh Domanski",
+          "Zach Hazard Vaupen",
+          "Jarrett Crader"
+        ],
+        "copyright": "Liminal Horror is copyright by Goblin Archives LLC.",
+        "sourceUrl": "https://liminalhorrorrpg.com/srd-one-page/",
+        "support": [
+          {
+            "label": "itch.io: Liminal Horror Deluxe Edition",
+            "url": "https://goblinarchives.itch.io/liminal-horror-deluxe-edition"
+          },
+          {
+            "label": "itch.io: Goblin Archives",
+            "url": "https://goblinarchives.itch.io/"
+          },
+          {
+            "label": "Space Penguin: Liminal Horror print copies",
+            "url": "https://spacepenguin.ink/collections/liminal-horror"
+          }
+        ],
+        "changes": "Transcribed from the SRD v3.0 PDF into structured data. Each numbered background, archetype and funnel background becomes one record; items and their stats are recorded as fields, and what an archetype's Take: line grants that is not an item is kept word for word in grants. Text formatting is not kept. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Final Girl\" from Liminal Horror System Reference Document v3.0 by Goblin Archives, Josh Domanski, Zach Hazard Vaupen and Jarrett Crader (https://liminalhorrorrpg.com/srd-one-page/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "funnel-actor",
+      "name": "Actor",
+      "source": "liminal-horror-srd-3",
+      "type": "funnel",
+      "roll": 1,
+      "items": [
+        {
+          "name": "Portable Charging Brick"
+        },
+        {
+          "name": "Change of Clothes"
+        }
+      ],
+      "keywords": [
+        "entertainer"
+      ],
+      "license": {
+        "id": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "title": "Actor",
+        "work": "Liminal Horror System Reference Document v3.0",
+        "authors": [
+          "Goblin Archives",
+          "Josh Domanski",
+          "Zach Hazard Vaupen",
+          "Jarrett Crader"
+        ],
+        "copyright": "Liminal Horror is copyright by Goblin Archives LLC.",
+        "sourceUrl": "https://liminalhorrorrpg.com/srd-one-page/",
+        "support": [
+          {
+            "label": "itch.io: Liminal Horror Deluxe Edition",
+            "url": "https://goblinarchives.itch.io/liminal-horror-deluxe-edition"
+          },
+          {
+            "label": "itch.io: Goblin Archives",
+            "url": "https://goblinarchives.itch.io/"
+          },
+          {
+            "label": "Space Penguin: Liminal Horror print copies",
+            "url": "https://spacepenguin.ink/collections/liminal-horror"
+          }
+        ],
+        "changes": "Transcribed from the SRD v3.0 PDF into structured data. Each numbered background, archetype and funnel background becomes one record; items and their stats are recorded as fields, and what an archetype's Take: line grants that is not an item is kept word for word in grants. Text formatting is not kept. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Actor\" from Liminal Horror System Reference Document v3.0 by Goblin Archives, Josh Domanski, Zach Hazard Vaupen and Jarrett Crader (https://liminalhorrorrpg.com/srd-one-page/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "funnel-artist",
+      "name": "Artist",
+      "source": "liminal-horror-srd-3",
+      "type": "funnel",
+      "roll": 2,
+      "items": [
+        {
+          "name": "Sketchbook"
+        },
+        {
+          "name": "Camera"
+        }
+      ],
+      "keywords": [
+        "creative"
+      ],
+      "license": {
+        "id": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "title": "Artist",
+        "work": "Liminal Horror System Reference Document v3.0",
+        "authors": [
+          "Goblin Archives",
+          "Josh Domanski",
+          "Zach Hazard Vaupen",
+          "Jarrett Crader"
+        ],
+        "copyright": "Liminal Horror is copyright by Goblin Archives LLC.",
+        "sourceUrl": "https://liminalhorrorrpg.com/srd-one-page/",
+        "support": [
+          {
+            "label": "itch.io: Liminal Horror Deluxe Edition",
+            "url": "https://goblinarchives.itch.io/liminal-horror-deluxe-edition"
+          },
+          {
+            "label": "itch.io: Goblin Archives",
+            "url": "https://goblinarchives.itch.io/"
+          },
+          {
+            "label": "Space Penguin: Liminal Horror print copies",
+            "url": "https://spacepenguin.ink/collections/liminal-horror"
+          }
+        ],
+        "changes": "Transcribed from the SRD v3.0 PDF into structured data. Each numbered background, archetype and funnel background becomes one record; items and their stats are recorded as fields, and what an archetype's Take: line grants that is not an item is kept word for word in grants. Text formatting is not kept. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Artist\" from Liminal Horror System Reference Document v3.0 by Goblin Archives, Josh Domanski, Zach Hazard Vaupen and Jarrett Crader (https://liminalhorrorrpg.com/srd-one-page/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "funnel-athlete",
+      "name": "Athlete",
+      "source": "liminal-horror-srd-3",
+      "type": "funnel",
+      "roll": 3,
+      "items": [
+        {
+          "name": "Sports Equipment"
+        },
+        {
+          "name": "Sweatband"
+        }
+      ],
+      "keywords": [
+        "athletic"
+      ],
+      "license": {
+        "id": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "title": "Athlete",
+        "work": "Liminal Horror System Reference Document v3.0",
+        "authors": [
+          "Goblin Archives",
+          "Josh Domanski",
+          "Zach Hazard Vaupen",
+          "Jarrett Crader"
+        ],
+        "copyright": "Liminal Horror is copyright by Goblin Archives LLC.",
+        "sourceUrl": "https://liminalhorrorrpg.com/srd-one-page/",
+        "support": [
+          {
+            "label": "itch.io: Liminal Horror Deluxe Edition",
+            "url": "https://goblinarchives.itch.io/liminal-horror-deluxe-edition"
+          },
+          {
+            "label": "itch.io: Goblin Archives",
+            "url": "https://goblinarchives.itch.io/"
+          },
+          {
+            "label": "Space Penguin: Liminal Horror print copies",
+            "url": "https://spacepenguin.ink/collections/liminal-horror"
+          }
+        ],
+        "changes": "Transcribed from the SRD v3.0 PDF into structured data. Each numbered background, archetype and funnel background becomes one record; items and their stats are recorded as fields, and what an archetype's Take: line grants that is not an item is kept word for word in grants. Text formatting is not kept. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Athlete\" from Liminal Horror System Reference Document v3.0 by Goblin Archives, Josh Domanski, Zach Hazard Vaupen and Jarrett Crader (https://liminalhorrorrpg.com/srd-one-page/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "funnel-author",
+      "name": "Author",
+      "source": "liminal-horror-srd-3",
+      "type": "funnel",
+      "roll": 4,
+      "items": [
+        {
+          "name": "Letter opener",
+          "damage": "d6"
+        },
+        {
+          "name": "Pack of Cigarettes w/ Lighter"
+        }
+      ],
+      "keywords": [
+        "creative"
+      ],
+      "license": {
+        "id": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "title": "Author",
+        "work": "Liminal Horror System Reference Document v3.0",
+        "authors": [
+          "Goblin Archives",
+          "Josh Domanski",
+          "Zach Hazard Vaupen",
+          "Jarrett Crader"
+        ],
+        "copyright": "Liminal Horror is copyright by Goblin Archives LLC.",
+        "sourceUrl": "https://liminalhorrorrpg.com/srd-one-page/",
+        "support": [
+          {
+            "label": "itch.io: Liminal Horror Deluxe Edition",
+            "url": "https://goblinarchives.itch.io/liminal-horror-deluxe-edition"
+          },
+          {
+            "label": "itch.io: Goblin Archives",
+            "url": "https://goblinarchives.itch.io/"
+          },
+          {
+            "label": "Space Penguin: Liminal Horror print copies",
+            "url": "https://spacepenguin.ink/collections/liminal-horror"
+          }
+        ],
+        "changes": "Transcribed from the SRD v3.0 PDF into structured data. Each numbered background, archetype and funnel background becomes one record; items and their stats are recorded as fields, and what an archetype's Take: line grants that is not an item is kept word for word in grants. Text formatting is not kept. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Author\" from Liminal Horror System Reference Document v3.0 by Goblin Archives, Josh Domanski, Zach Hazard Vaupen and Jarrett Crader (https://liminalhorrorrpg.com/srd-one-page/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "funnel-contractor",
+      "name": "Contractor",
+      "source": "liminal-horror-srd-3",
+      "type": "funnel",
+      "roll": 5,
+      "items": [
+        {
+          "name": "Stocked Toolbelt"
+        },
+        {
+          "name": "Heavy Duty Flashlight"
+        }
+      ],
+      "keywords": [
+        "artisan"
+      ],
+      "license": {
+        "id": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "title": "Contractor",
+        "work": "Liminal Horror System Reference Document v3.0",
+        "authors": [
+          "Goblin Archives",
+          "Josh Domanski",
+          "Zach Hazard Vaupen",
+          "Jarrett Crader"
+        ],
+        "copyright": "Liminal Horror is copyright by Goblin Archives LLC.",
+        "sourceUrl": "https://liminalhorrorrpg.com/srd-one-page/",
+        "support": [
+          {
+            "label": "itch.io: Liminal Horror Deluxe Edition",
+            "url": "https://goblinarchives.itch.io/liminal-horror-deluxe-edition"
+          },
+          {
+            "label": "itch.io: Goblin Archives",
+            "url": "https://goblinarchives.itch.io/"
+          },
+          {
+            "label": "Space Penguin: Liminal Horror print copies",
+            "url": "https://spacepenguin.ink/collections/liminal-horror"
+          }
+        ],
+        "changes": "Transcribed from the SRD v3.0 PDF into structured data. Each numbered background, archetype and funnel background becomes one record; items and their stats are recorded as fields, and what an archetype's Take: line grants that is not an item is kept word for word in grants. Text formatting is not kept. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Contractor\" from Liminal Horror System Reference Document v3.0 by Goblin Archives, Josh Domanski, Zach Hazard Vaupen and Jarrett Crader (https://liminalhorrorrpg.com/srd-one-page/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "funnel-cook",
+      "name": "Cook",
+      "source": "liminal-horror-srd-3",
+      "type": "funnel",
+      "roll": 6,
+      "items": [
+        {
+          "name": "Chef’s Knife",
+          "damage": "d6"
+        },
+        {
+          "name": "Leather Apron",
+          "armor": 1
+        }
+      ],
+      "keywords": [
+        "artisan",
+        "service-worker"
+      ],
+      "license": {
+        "id": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "title": "Cook",
+        "work": "Liminal Horror System Reference Document v3.0",
+        "authors": [
+          "Goblin Archives",
+          "Josh Domanski",
+          "Zach Hazard Vaupen",
+          "Jarrett Crader"
+        ],
+        "copyright": "Liminal Horror is copyright by Goblin Archives LLC.",
+        "sourceUrl": "https://liminalhorrorrpg.com/srd-one-page/",
+        "support": [
+          {
+            "label": "itch.io: Liminal Horror Deluxe Edition",
+            "url": "https://goblinarchives.itch.io/liminal-horror-deluxe-edition"
+          },
+          {
+            "label": "itch.io: Goblin Archives",
+            "url": "https://goblinarchives.itch.io/"
+          },
+          {
+            "label": "Space Penguin: Liminal Horror print copies",
+            "url": "https://spacepenguin.ink/collections/liminal-horror"
+          }
+        ],
+        "changes": "Transcribed from the SRD v3.0 PDF into structured data. Each numbered background, archetype and funnel background becomes one record; items and their stats are recorded as fields, and what an archetype's Take: line grants that is not an item is kept word for word in grants. Text formatting is not kept. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Cook\" from Liminal Horror System Reference Document v3.0 by Goblin Archives, Josh Domanski, Zach Hazard Vaupen and Jarrett Crader (https://liminalhorrorrpg.com/srd-one-page/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "funnel-criminal",
+      "name": "Criminal",
+      "source": "liminal-horror-srd-3",
+      "type": "funnel",
+      "roll": 7,
+      "items": [
+        {
+          "name": "Lockpicks"
+        },
+        {
+          "name": "Mask"
+        },
+        {
+          "name": "Gloves"
+        }
+      ],
+      "keywords": [
+        "rogue"
+      ],
+      "license": {
+        "id": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "title": "Criminal",
+        "work": "Liminal Horror System Reference Document v3.0",
+        "authors": [
+          "Goblin Archives",
+          "Josh Domanski",
+          "Zach Hazard Vaupen",
+          "Jarrett Crader"
+        ],
+        "copyright": "Liminal Horror is copyright by Goblin Archives LLC.",
+        "sourceUrl": "https://liminalhorrorrpg.com/srd-one-page/",
+        "support": [
+          {
+            "label": "itch.io: Liminal Horror Deluxe Edition",
+            "url": "https://goblinarchives.itch.io/liminal-horror-deluxe-edition"
+          },
+          {
+            "label": "itch.io: Goblin Archives",
+            "url": "https://goblinarchives.itch.io/"
+          },
+          {
+            "label": "Space Penguin: Liminal Horror print copies",
+            "url": "https://spacepenguin.ink/collections/liminal-horror"
+          }
+        ],
+        "changes": "Transcribed from the SRD v3.0 PDF into structured data. Each numbered background, archetype and funnel background becomes one record; items and their stats are recorded as fields, and what an archetype's Take: line grants that is not an item is kept word for word in grants. Text formatting is not kept. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Criminal\" from Liminal Horror System Reference Document v3.0 by Goblin Archives, Josh Domanski, Zach Hazard Vaupen and Jarrett Crader (https://liminalhorrorrpg.com/srd-one-page/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "funnel-drifter",
+      "name": "Drifter",
+      "source": "liminal-horror-srd-3",
+      "type": "funnel",
+      "roll": 8,
+      "items": [
+        {
+          "name": "Switchblade",
+          "damage": "d6"
+        },
+        {
+          "name": "Travel Stove"
+        }
+      ],
+      "keywords": [
+        "wayfarer"
+      ],
+      "license": {
+        "id": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "title": "Drifter",
+        "work": "Liminal Horror System Reference Document v3.0",
+        "authors": [
+          "Goblin Archives",
+          "Josh Domanski",
+          "Zach Hazard Vaupen",
+          "Jarrett Crader"
+        ],
+        "copyright": "Liminal Horror is copyright by Goblin Archives LLC.",
+        "sourceUrl": "https://liminalhorrorrpg.com/srd-one-page/",
+        "support": [
+          {
+            "label": "itch.io: Liminal Horror Deluxe Edition",
+            "url": "https://goblinarchives.itch.io/liminal-horror-deluxe-edition"
+          },
+          {
+            "label": "itch.io: Goblin Archives",
+            "url": "https://goblinarchives.itch.io/"
+          },
+          {
+            "label": "Space Penguin: Liminal Horror print copies",
+            "url": "https://spacepenguin.ink/collections/liminal-horror"
+          }
+        ],
+        "changes": "Transcribed from the SRD v3.0 PDF into structured data. Each numbered background, archetype and funnel background becomes one record; items and their stats are recorded as fields, and what an archetype's Take: line grants that is not an item is kept word for word in grants. Text formatting is not kept. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Drifter\" from Liminal Horror System Reference Document v3.0 by Goblin Archives, Josh Domanski, Zach Hazard Vaupen and Jarrett Crader (https://liminalhorrorrpg.com/srd-one-page/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "funnel-emt",
+      "name": "EMT",
+      "source": "liminal-horror-srd-3",
+      "type": "funnel",
+      "roll": 9,
+      "items": [
+        {
+          "name": "Trauma Shears",
+          "damage": "d6"
+        },
+        {
+          "name": "Medkit"
+        }
+      ],
+      "keywords": [
+        "first-responder",
+        "healer"
+      ],
+      "license": {
+        "id": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "title": "EMT",
+        "work": "Liminal Horror System Reference Document v3.0",
+        "authors": [
+          "Goblin Archives",
+          "Josh Domanski",
+          "Zach Hazard Vaupen",
+          "Jarrett Crader"
+        ],
+        "copyright": "Liminal Horror is copyright by Goblin Archives LLC.",
+        "sourceUrl": "https://liminalhorrorrpg.com/srd-one-page/",
+        "support": [
+          {
+            "label": "itch.io: Liminal Horror Deluxe Edition",
+            "url": "https://goblinarchives.itch.io/liminal-horror-deluxe-edition"
+          },
+          {
+            "label": "itch.io: Goblin Archives",
+            "url": "https://goblinarchives.itch.io/"
+          },
+          {
+            "label": "Space Penguin: Liminal Horror print copies",
+            "url": "https://spacepenguin.ink/collections/liminal-horror"
+          }
+        ],
+        "changes": "Transcribed from the SRD v3.0 PDF into structured data. Each numbered background, archetype and funnel background becomes one record; items and their stats are recorded as fields, and what an archetype's Take: line grants that is not an item is kept word for word in grants. Text formatting is not kept. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"EMT\" from Liminal Horror System Reference Document v3.0 by Goblin Archives, Josh Domanski, Zach Hazard Vaupen and Jarrett Crader (https://liminalhorrorrpg.com/srd-one-page/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "funnel-gig-worker",
+      "name": "Gig-worker",
+      "source": "liminal-horror-srd-3",
+      "type": "funnel",
+      "roll": 10,
+      "items": [
+        {
+          "name": "Bike"
+        },
+        {
+          "name": "Helmet",
+          "armor": 1
+        }
+      ],
+      "keywords": [
+        "service-worker",
+        "wayfarer"
+      ],
+      "license": {
+        "id": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "title": "Gig-worker",
+        "work": "Liminal Horror System Reference Document v3.0",
+        "authors": [
+          "Goblin Archives",
+          "Josh Domanski",
+          "Zach Hazard Vaupen",
+          "Jarrett Crader"
+        ],
+        "copyright": "Liminal Horror is copyright by Goblin Archives LLC.",
+        "sourceUrl": "https://liminalhorrorrpg.com/srd-one-page/",
+        "support": [
+          {
+            "label": "itch.io: Liminal Horror Deluxe Edition",
+            "url": "https://goblinarchives.itch.io/liminal-horror-deluxe-edition"
+          },
+          {
+            "label": "itch.io: Goblin Archives",
+            "url": "https://goblinarchives.itch.io/"
+          },
+          {
+            "label": "Space Penguin: Liminal Horror print copies",
+            "url": "https://spacepenguin.ink/collections/liminal-horror"
+          }
+        ],
+        "changes": "Transcribed from the SRD v3.0 PDF into structured data. Each numbered background, archetype and funnel background becomes one record; items and their stats are recorded as fields, and what an archetype's Take: line grants that is not an item is kept word for word in grants. Text formatting is not kept. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Gig-worker\" from Liminal Horror System Reference Document v3.0 by Goblin Archives, Josh Domanski, Zach Hazard Vaupen and Jarrett Crader (https://liminalhorrorrpg.com/srd-one-page/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "funnel-hospitality",
+      "name": "Hospitality",
+      "source": "liminal-horror-srd-3",
+      "type": "funnel",
+      "roll": 11,
+      "items": [
+        {
+          "name": "Mace",
+          "damage": "d6",
+          "tags": [
+            "non-lethal"
+          ]
+        },
+        {
+          "name": "Walkie Talkies"
+        }
+      ],
+      "keywords": [
+        "service-worker"
+      ],
+      "license": {
+        "id": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "title": "Hospitality",
+        "work": "Liminal Horror System Reference Document v3.0",
+        "authors": [
+          "Goblin Archives",
+          "Josh Domanski",
+          "Zach Hazard Vaupen",
+          "Jarrett Crader"
+        ],
+        "copyright": "Liminal Horror is copyright by Goblin Archives LLC.",
+        "sourceUrl": "https://liminalhorrorrpg.com/srd-one-page/",
+        "support": [
+          {
+            "label": "itch.io: Liminal Horror Deluxe Edition",
+            "url": "https://goblinarchives.itch.io/liminal-horror-deluxe-edition"
+          },
+          {
+            "label": "itch.io: Goblin Archives",
+            "url": "https://goblinarchives.itch.io/"
+          },
+          {
+            "label": "Space Penguin: Liminal Horror print copies",
+            "url": "https://spacepenguin.ink/collections/liminal-horror"
+          }
+        ],
+        "changes": "Transcribed from the SRD v3.0 PDF into structured data. Each numbered background, archetype and funnel background becomes one record; items and their stats are recorded as fields, and what an archetype's Take: line grants that is not an item is kept word for word in grants. Text formatting is not kept. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Hospitality\" from Liminal Horror System Reference Document v3.0 by Goblin Archives, Josh Domanski, Zach Hazard Vaupen and Jarrett Crader (https://liminalhorrorrpg.com/srd-one-page/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "funnel-journalist",
+      "name": "Journalist",
+      "source": "liminal-horror-srd-3",
+      "type": "funnel",
+      "roll": 12,
+      "items": [
+        {
+          "name": "Audio Recorder"
+        },
+        {
+          "name": "Camera"
+        }
+      ],
+      "keywords": [
+        "investigator"
+      ],
+      "license": {
+        "id": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "title": "Journalist",
+        "work": "Liminal Horror System Reference Document v3.0",
+        "authors": [
+          "Goblin Archives",
+          "Josh Domanski",
+          "Zach Hazard Vaupen",
+          "Jarrett Crader"
+        ],
+        "copyright": "Liminal Horror is copyright by Goblin Archives LLC.",
+        "sourceUrl": "https://liminalhorrorrpg.com/srd-one-page/",
+        "support": [
+          {
+            "label": "itch.io: Liminal Horror Deluxe Edition",
+            "url": "https://goblinarchives.itch.io/liminal-horror-deluxe-edition"
+          },
+          {
+            "label": "itch.io: Goblin Archives",
+            "url": "https://goblinarchives.itch.io/"
+          },
+          {
+            "label": "Space Penguin: Liminal Horror print copies",
+            "url": "https://spacepenguin.ink/collections/liminal-horror"
+          }
+        ],
+        "changes": "Transcribed from the SRD v3.0 PDF into structured data. Each numbered background, archetype and funnel background becomes one record; items and their stats are recorded as fields, and what an archetype's Take: line grants that is not an item is kept word for word in grants. Text formatting is not kept. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Journalist\" from Liminal Horror System Reference Document v3.0 by Goblin Archives, Josh Domanski, Zach Hazard Vaupen and Jarrett Crader (https://liminalhorrorrpg.com/srd-one-page/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "funnel-lawyer",
+      "name": "Lawyer",
+      "source": "liminal-horror-srd-3",
+      "type": "funnel",
+      "roll": 13,
+      "items": [
+        {
+          "name": "Briefcase"
+        },
+        {
+          "name": "Stack of Letterhead"
+        }
+      ],
+      "keywords": [
+        "professional"
+      ],
+      "license": {
+        "id": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "title": "Lawyer",
+        "work": "Liminal Horror System Reference Document v3.0",
+        "authors": [
+          "Goblin Archives",
+          "Josh Domanski",
+          "Zach Hazard Vaupen",
+          "Jarrett Crader"
+        ],
+        "copyright": "Liminal Horror is copyright by Goblin Archives LLC.",
+        "sourceUrl": "https://liminalhorrorrpg.com/srd-one-page/",
+        "support": [
+          {
+            "label": "itch.io: Liminal Horror Deluxe Edition",
+            "url": "https://goblinarchives.itch.io/liminal-horror-deluxe-edition"
+          },
+          {
+            "label": "itch.io: Goblin Archives",
+            "url": "https://goblinarchives.itch.io/"
+          },
+          {
+            "label": "Space Penguin: Liminal Horror print copies",
+            "url": "https://spacepenguin.ink/collections/liminal-horror"
+          }
+        ],
+        "changes": "Transcribed from the SRD v3.0 PDF into structured data. Each numbered background, archetype and funnel background becomes one record; items and their stats are recorded as fields, and what an archetype's Take: line grants that is not an item is kept word for word in grants. Text formatting is not kept. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Lawyer\" from Liminal Horror System Reference Document v3.0 by Goblin Archives, Josh Domanski, Zach Hazard Vaupen and Jarrett Crader (https://liminalhorrorrpg.com/srd-one-page/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "funnel-musician",
+      "name": "Musician",
+      "source": "liminal-horror-srd-3",
+      "type": "funnel",
+      "roll": 14,
+      "items": [
+        {
+          "name": "Instrument of Choice"
+        },
+        {
+          "name": "Portable Amp"
+        }
+      ],
+      "keywords": [
+        "entertainer"
+      ],
+      "license": {
+        "id": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "title": "Musician",
+        "work": "Liminal Horror System Reference Document v3.0",
+        "authors": [
+          "Goblin Archives",
+          "Josh Domanski",
+          "Zach Hazard Vaupen",
+          "Jarrett Crader"
+        ],
+        "copyright": "Liminal Horror is copyright by Goblin Archives LLC.",
+        "sourceUrl": "https://liminalhorrorrpg.com/srd-one-page/",
+        "support": [
+          {
+            "label": "itch.io: Liminal Horror Deluxe Edition",
+            "url": "https://goblinarchives.itch.io/liminal-horror-deluxe-edition"
+          },
+          {
+            "label": "itch.io: Goblin Archives",
+            "url": "https://goblinarchives.itch.io/"
+          },
+          {
+            "label": "Space Penguin: Liminal Horror print copies",
+            "url": "https://spacepenguin.ink/collections/liminal-horror"
+          }
+        ],
+        "changes": "Transcribed from the SRD v3.0 PDF into structured data. Each numbered background, archetype and funnel background becomes one record; items and their stats are recorded as fields, and what an archetype's Take: line grants that is not an item is kept word for word in grants. Text formatting is not kept. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Musician\" from Liminal Horror System Reference Document v3.0 by Goblin Archives, Josh Domanski, Zach Hazard Vaupen and Jarrett Crader (https://liminalhorrorrpg.com/srd-one-page/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "funnel-private-eye",
+      "name": "Private Eye",
+      "source": "liminal-horror-srd-3",
+      "type": "funnel",
+      "roll": 15,
+      "items": [
+        {
+          "name": "Old Pistol",
+          "damage": "d6"
+        },
+        {
+          "name": "Flask"
+        }
+      ],
+      "keywords": [
+        "investigator"
+      ],
+      "license": {
+        "id": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "title": "Private Eye",
+        "work": "Liminal Horror System Reference Document v3.0",
+        "authors": [
+          "Goblin Archives",
+          "Josh Domanski",
+          "Zach Hazard Vaupen",
+          "Jarrett Crader"
+        ],
+        "copyright": "Liminal Horror is copyright by Goblin Archives LLC.",
+        "sourceUrl": "https://liminalhorrorrpg.com/srd-one-page/",
+        "support": [
+          {
+            "label": "itch.io: Liminal Horror Deluxe Edition",
+            "url": "https://goblinarchives.itch.io/liminal-horror-deluxe-edition"
+          },
+          {
+            "label": "itch.io: Goblin Archives",
+            "url": "https://goblinarchives.itch.io/"
+          },
+          {
+            "label": "Space Penguin: Liminal Horror print copies",
+            "url": "https://spacepenguin.ink/collections/liminal-horror"
+          }
+        ],
+        "changes": "Transcribed from the SRD v3.0 PDF into structured data. Each numbered background, archetype and funnel background becomes one record; items and their stats are recorded as fields, and what an archetype's Take: line grants that is not an item is kept word for word in grants. Text formatting is not kept. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Private Eye\" from Liminal Horror System Reference Document v3.0 by Goblin Archives, Josh Domanski, Zach Hazard Vaupen and Jarrett Crader (https://liminalhorrorrpg.com/srd-one-page/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "funnel-skater",
+      "name": "Skater",
+      "source": "liminal-horror-srd-3",
+      "type": "funnel",
+      "roll": 16,
+      "items": [
+        {
+          "name": "Skateboard"
+        },
+        {
+          "name": "Boombox"
+        }
+      ],
+      "keywords": [
+        "athletic"
+      ],
+      "license": {
+        "id": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "title": "Skater",
+        "work": "Liminal Horror System Reference Document v3.0",
+        "authors": [
+          "Goblin Archives",
+          "Josh Domanski",
+          "Zach Hazard Vaupen",
+          "Jarrett Crader"
+        ],
+        "copyright": "Liminal Horror is copyright by Goblin Archives LLC.",
+        "sourceUrl": "https://liminalhorrorrpg.com/srd-one-page/",
+        "support": [
+          {
+            "label": "itch.io: Liminal Horror Deluxe Edition",
+            "url": "https://goblinarchives.itch.io/liminal-horror-deluxe-edition"
+          },
+          {
+            "label": "itch.io: Goblin Archives",
+            "url": "https://goblinarchives.itch.io/"
+          },
+          {
+            "label": "Space Penguin: Liminal Horror print copies",
+            "url": "https://spacepenguin.ink/collections/liminal-horror"
+          }
+        ],
+        "changes": "Transcribed from the SRD v3.0 PDF into structured data. Each numbered background, archetype and funnel background becomes one record; items and their stats are recorded as fields, and what an archetype's Take: line grants that is not an item is kept word for word in grants. Text formatting is not kept. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Skater\" from Liminal Horror System Reference Document v3.0 by Goblin Archives, Josh Domanski, Zach Hazard Vaupen and Jarrett Crader (https://liminalhorrorrpg.com/srd-one-page/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "funnel-social-work",
+      "name": "Social Work",
+      "source": "liminal-horror-srd-3",
+      "type": "funnel",
+      "roll": 17,
+      "items": [
+        {
+          "name": "Taser",
+          "damage": "d6",
+          "tags": [
+            "non-lethal"
+          ]
+        },
+        {
+          "name": "Notebook w/ pens"
+        }
+      ],
+      "keywords": [
+        "professional"
+      ],
+      "license": {
+        "id": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "title": "Social Work",
+        "work": "Liminal Horror System Reference Document v3.0",
+        "authors": [
+          "Goblin Archives",
+          "Josh Domanski",
+          "Zach Hazard Vaupen",
+          "Jarrett Crader"
+        ],
+        "copyright": "Liminal Horror is copyright by Goblin Archives LLC.",
+        "sourceUrl": "https://liminalhorrorrpg.com/srd-one-page/",
+        "support": [
+          {
+            "label": "itch.io: Liminal Horror Deluxe Edition",
+            "url": "https://goblinarchives.itch.io/liminal-horror-deluxe-edition"
+          },
+          {
+            "label": "itch.io: Goblin Archives",
+            "url": "https://goblinarchives.itch.io/"
+          },
+          {
+            "label": "Space Penguin: Liminal Horror print copies",
+            "url": "https://spacepenguin.ink/collections/liminal-horror"
+          }
+        ],
+        "changes": "Transcribed from the SRD v3.0 PDF into structured data. Each numbered background, archetype and funnel background becomes one record; items and their stats are recorded as fields, and what an archetype's Take: line grants that is not an item is kept word for word in grants. Text formatting is not kept. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Social Work\" from Liminal Horror System Reference Document v3.0 by Goblin Archives, Josh Domanski, Zach Hazard Vaupen and Jarrett Crader (https://liminalhorrorrpg.com/srd-one-page/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "funnel-store-clerk",
+      "name": "Store Clerk",
+      "source": "liminal-horror-srd-3",
+      "type": "funnel",
+      "roll": 18,
+      "items": [
+        {
+          "name": "Lighter"
+        },
+        {
+          "name": "Baseball Bat",
+          "damage": "d6"
+        }
+      ],
+      "keywords": [
+        "service-worker"
+      ],
+      "license": {
+        "id": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "title": "Store Clerk",
+        "work": "Liminal Horror System Reference Document v3.0",
+        "authors": [
+          "Goblin Archives",
+          "Josh Domanski",
+          "Zach Hazard Vaupen",
+          "Jarrett Crader"
+        ],
+        "copyright": "Liminal Horror is copyright by Goblin Archives LLC.",
+        "sourceUrl": "https://liminalhorrorrpg.com/srd-one-page/",
+        "support": [
+          {
+            "label": "itch.io: Liminal Horror Deluxe Edition",
+            "url": "https://goblinarchives.itch.io/liminal-horror-deluxe-edition"
+          },
+          {
+            "label": "itch.io: Goblin Archives",
+            "url": "https://goblinarchives.itch.io/"
+          },
+          {
+            "label": "Space Penguin: Liminal Horror print copies",
+            "url": "https://spacepenguin.ink/collections/liminal-horror"
+          }
+        ],
+        "changes": "Transcribed from the SRD v3.0 PDF into structured data. Each numbered background, archetype and funnel background becomes one record; items and their stats are recorded as fields, and what an archetype's Take: line grants that is not an item is kept word for word in grants. Text formatting is not kept. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Store Clerk\" from Liminal Horror System Reference Document v3.0 by Goblin Archives, Josh Domanski, Zach Hazard Vaupen and Jarrett Crader (https://liminalhorrorrpg.com/srd-one-page/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "funnel-therapist",
+      "name": "Therapist",
+      "source": "liminal-horror-srd-3",
+      "type": "funnel",
+      "roll": 19,
+      "items": [
+        {
+          "name": "Memo Recorder"
+        },
+        {
+          "name": "Small Revolver",
+          "damage": "d6",
+          "tags": [
+            "discreet"
+          ]
+        }
+      ],
+      "keywords": [
+        "professional"
+      ],
+      "license": {
+        "id": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "title": "Therapist",
+        "work": "Liminal Horror System Reference Document v3.0",
+        "authors": [
+          "Goblin Archives",
+          "Josh Domanski",
+          "Zach Hazard Vaupen",
+          "Jarrett Crader"
+        ],
+        "copyright": "Liminal Horror is copyright by Goblin Archives LLC.",
+        "sourceUrl": "https://liminalhorrorrpg.com/srd-one-page/",
+        "support": [
+          {
+            "label": "itch.io: Liminal Horror Deluxe Edition",
+            "url": "https://goblinarchives.itch.io/liminal-horror-deluxe-edition"
+          },
+          {
+            "label": "itch.io: Goblin Archives",
+            "url": "https://goblinarchives.itch.io/"
+          },
+          {
+            "label": "Space Penguin: Liminal Horror print copies",
+            "url": "https://spacepenguin.ink/collections/liminal-horror"
+          }
+        ],
+        "changes": "Transcribed from the SRD v3.0 PDF into structured data. Each numbered background, archetype and funnel background becomes one record; items and their stats are recorded as fields, and what an archetype's Take: line grants that is not an item is kept word for word in grants. Text formatting is not kept. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Therapist\" from Liminal Horror System Reference Document v3.0 by Goblin Archives, Josh Domanski, Zach Hazard Vaupen and Jarrett Crader (https://liminalhorrorrpg.com/srd-one-page/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "funnel-very-online",
+      "name": "Very Online",
+      "source": "liminal-horror-srd-3",
+      "type": "funnel",
+      "roll": 20,
+      "items": [
+        {
+          "name": "Laptop"
+        },
+        {
+          "name": "Online Following"
+        }
+      ],
+      "keywords": [
+        "online"
+      ],
+      "license": {
+        "id": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "title": "Very Online",
+        "work": "Liminal Horror System Reference Document v3.0",
+        "authors": [
+          "Goblin Archives",
+          "Josh Domanski",
+          "Zach Hazard Vaupen",
+          "Jarrett Crader"
+        ],
+        "copyright": "Liminal Horror is copyright by Goblin Archives LLC.",
+        "sourceUrl": "https://liminalhorrorrpg.com/srd-one-page/",
+        "support": [
+          {
+            "label": "itch.io: Liminal Horror Deluxe Edition",
+            "url": "https://goblinarchives.itch.io/liminal-horror-deluxe-edition"
+          },
+          {
+            "label": "itch.io: Goblin Archives",
+            "url": "https://goblinarchives.itch.io/"
+          },
+          {
+            "label": "Space Penguin: Liminal Horror print copies",
+            "url": "https://spacepenguin.ink/collections/liminal-horror"
+          }
+        ],
+        "changes": "Transcribed from the SRD v3.0 PDF into structured data. Each numbered background, archetype and funnel background becomes one record; items and their stats are recorded as fields, and what an archetype's Take: line grants that is not an item is kept word for word in grants. Text formatting is not kept. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Very Online\" from Liminal Horror System Reference Document v3.0 by Goblin Archives, Josh Domanski, Zach Hazard Vaupen and Jarrett Crader (https://liminalhorrorrpg.com/srd-one-page/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "garbage-collector",
+      "name": "Garbage Collector",
+      "source": "liminal-horror-srd-3",
+      "type": "background",
+      "roll": 4,
+      "items": [
+        {
+          "name": "Cut resistant gloves",
+          "armor": 1
+        },
+        {
+          "name": "hi-vis vest"
+        },
+        {
+          "name": "reach extender"
+        },
+        {
+          "name": "safety glasses"
+        }
+      ],
+      "keywords": [
+        "labourer"
+      ],
+      "license": {
+        "id": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "title": "Garbage Collector",
+        "work": "Liminal Horror System Reference Document v3.0",
+        "authors": [
+          "Goblin Archives",
+          "Josh Domanski",
+          "Zach Hazard Vaupen",
+          "Jarrett Crader"
+        ],
+        "copyright": "Liminal Horror is copyright by Goblin Archives LLC.",
+        "sourceUrl": "https://liminalhorrorrpg.com/srd-one-page/",
+        "support": [
+          {
+            "label": "itch.io: Liminal Horror Deluxe Edition",
+            "url": "https://goblinarchives.itch.io/liminal-horror-deluxe-edition"
+          },
+          {
+            "label": "itch.io: Goblin Archives",
+            "url": "https://goblinarchives.itch.io/"
+          },
+          {
+            "label": "Space Penguin: Liminal Horror print copies",
+            "url": "https://spacepenguin.ink/collections/liminal-horror"
+          }
+        ],
+        "changes": "Transcribed from the SRD v3.0 PDF into structured data. Each numbered background, archetype and funnel background becomes one record; items and their stats are recorded as fields, and what an archetype's Take: line grants that is not an item is kept word for word in grants. Text formatting is not kept. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Garbage Collector\" from Liminal Horror System Reference Document v3.0 by Goblin Archives, Josh Domanski, Zach Hazard Vaupen and Jarrett Crader (https://liminalhorrorrpg.com/srd-one-page/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "keyboard-warrior",
+      "name": "Keyboard Warrior",
+      "source": "liminal-horror-srd-3",
+      "type": "background",
+      "roll": 10,
+      "items": [
+        {
+          "name": "Laptop w/ bag"
+        },
+        {
+          "name": "online following"
+        },
+        {
+          "name": "fake credentials"
+        },
+        {
+          "name": "energy drinks"
+        }
+      ],
+      "keywords": [
+        "online"
+      ],
+      "license": {
+        "id": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "title": "Keyboard Warrior",
+        "work": "Liminal Horror System Reference Document v3.0",
+        "authors": [
+          "Goblin Archives",
+          "Josh Domanski",
+          "Zach Hazard Vaupen",
+          "Jarrett Crader"
+        ],
+        "copyright": "Liminal Horror is copyright by Goblin Archives LLC.",
+        "sourceUrl": "https://liminalhorrorrpg.com/srd-one-page/",
+        "support": [
+          {
+            "label": "itch.io: Liminal Horror Deluxe Edition",
+            "url": "https://goblinarchives.itch.io/liminal-horror-deluxe-edition"
+          },
+          {
+            "label": "itch.io: Goblin Archives",
+            "url": "https://goblinarchives.itch.io/"
+          },
+          {
+            "label": "Space Penguin: Liminal Horror print copies",
+            "url": "https://spacepenguin.ink/collections/liminal-horror"
+          }
+        ],
+        "changes": "Transcribed from the SRD v3.0 PDF into structured data. Each numbered background, archetype and funnel background becomes one record; items and their stats are recorded as fields, and what an archetype's Take: line grants that is not an item is kept word for word in grants. Text formatting is not kept. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Keyboard Warrior\" from Liminal Horror System Reference Document v3.0 by Goblin Archives, Josh Domanski, Zach Hazard Vaupen and Jarrett Crader (https://liminalhorrorrpg.com/srd-one-page/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "mechanic",
+      "name": "Mechanic",
+      "source": "liminal-horror-srd-3",
+      "type": "background",
+      "roll": 3,
+      "items": [
+        {
+          "name": "Adjustable wrench",
+          "damage": "d6"
+        },
+        {
+          "name": "portable toolbox"
+        },
+        {
+          "name": "electrical tape"
+        },
+        {
+          "name": "brake cleaner"
+        }
+      ],
+      "keywords": [
+        "artisan"
+      ],
+      "license": {
+        "id": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "title": "Mechanic",
+        "work": "Liminal Horror System Reference Document v3.0",
+        "authors": [
+          "Goblin Archives",
+          "Josh Domanski",
+          "Zach Hazard Vaupen",
+          "Jarrett Crader"
+        ],
+        "copyright": "Liminal Horror is copyright by Goblin Archives LLC.",
+        "sourceUrl": "https://liminalhorrorrpg.com/srd-one-page/",
+        "support": [
+          {
+            "label": "itch.io: Liminal Horror Deluxe Edition",
+            "url": "https://goblinarchives.itch.io/liminal-horror-deluxe-edition"
+          },
+          {
+            "label": "itch.io: Goblin Archives",
+            "url": "https://goblinarchives.itch.io/"
+          },
+          {
+            "label": "Space Penguin: Liminal Horror print copies",
+            "url": "https://spacepenguin.ink/collections/liminal-horror"
+          }
+        ],
+        "changes": "Transcribed from the SRD v3.0 PDF into structured data. Each numbered background, archetype and funnel background becomes one record; items and their stats are recorded as fields, and what an archetype's Take: line grants that is not an item is kept word for word in grants. Text formatting is not kept. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Mechanic\" from Liminal Horror System Reference Document v3.0 by Goblin Archives, Josh Domanski, Zach Hazard Vaupen and Jarrett Crader (https://liminalhorrorrpg.com/srd-one-page/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "resonance",
+      "name": "Resonance",
+      "source": "liminal-horror-srd-3",
+      "type": "archetype",
+      "roll": 6,
+      "description": "You were young when you found it, the strange object that felt like it called out to you. It’s allowed you to do impossible things, but you weren’t cautious, and now others want it too.",
+      "items": [
+        {
+          "name": "stylish leather jacket",
+          "armor": 1
+        }
+      ],
+      "grants": [
+        "A Resonant Artifact"
+      ],
+      "keywords": [
+        "otherworldly"
+      ],
+      "license": {
+        "id": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "title": "Resonance",
+        "work": "Liminal Horror System Reference Document v3.0",
+        "authors": [
+          "Goblin Archives",
+          "Josh Domanski",
+          "Zach Hazard Vaupen",
+          "Jarrett Crader"
+        ],
+        "copyright": "Liminal Horror is copyright by Goblin Archives LLC.",
+        "sourceUrl": "https://liminalhorrorrpg.com/srd-one-page/",
+        "support": [
+          {
+            "label": "itch.io: Liminal Horror Deluxe Edition",
+            "url": "https://goblinarchives.itch.io/liminal-horror-deluxe-edition"
+          },
+          {
+            "label": "itch.io: Goblin Archives",
+            "url": "https://goblinarchives.itch.io/"
+          },
+          {
+            "label": "Space Penguin: Liminal Horror print copies",
+            "url": "https://spacepenguin.ink/collections/liminal-horror"
+          }
+        ],
+        "changes": "Transcribed from the SRD v3.0 PDF into structured data. Each numbered background, archetype and funnel background becomes one record; items and their stats are recorded as fields, and what an archetype's Take: line grants that is not an item is kept word for word in grants. Text formatting is not kept. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Resonance\" from Liminal Horror System Reference Document v3.0 by Goblin Archives, Josh Domanski, Zach Hazard Vaupen and Jarrett Crader (https://liminalhorrorrpg.com/srd-one-page/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "skater",
+      "name": "Skater",
+      "source": "liminal-horror-srd-3",
+      "type": "background",
+      "roll": 9,
+      "items": [
+        {
+          "name": "Skateboard"
+        },
+        {
+          "name": "video camera"
+        },
+        {
+          "name": "bolt cutters"
+        }
+      ],
+      "keywords": [
+        "athletic"
+      ],
+      "license": {
+        "id": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "title": "Skater",
+        "work": "Liminal Horror System Reference Document v3.0",
+        "authors": [
+          "Goblin Archives",
+          "Josh Domanski",
+          "Zach Hazard Vaupen",
+          "Jarrett Crader"
+        ],
+        "copyright": "Liminal Horror is copyright by Goblin Archives LLC.",
+        "sourceUrl": "https://liminalhorrorrpg.com/srd-one-page/",
+        "support": [
+          {
+            "label": "itch.io: Liminal Horror Deluxe Edition",
+            "url": "https://goblinarchives.itch.io/liminal-horror-deluxe-edition"
+          },
+          {
+            "label": "itch.io: Goblin Archives",
+            "url": "https://goblinarchives.itch.io/"
+          },
+          {
+            "label": "Space Penguin: Liminal Horror print copies",
+            "url": "https://spacepenguin.ink/collections/liminal-horror"
+          }
+        ],
+        "changes": "Transcribed from the SRD v3.0 PDF into structured data. Each numbered background, archetype and funnel background becomes one record; items and their stats are recorded as fields, and what an archetype's Take: line grants that is not an item is kept word for word in grants. Text formatting is not kept. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Skater\" from Liminal Horror System Reference Document v3.0 by Goblin Archives, Josh Domanski, Zach Hazard Vaupen and Jarrett Crader (https://liminalhorrorrpg.com/srd-one-page/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "social-worker",
+      "name": "Social Worker",
+      "source": "liminal-horror-srd-3",
+      "type": "background",
+      "roll": 18,
+      "items": [
+        {
+          "name": "Laptop w/ bag"
+        },
+        {
+          "name": "ID badge"
+        },
+        {
+          "name": "pocket knife",
+          "damage": "d6"
+        },
+        {
+          "name": "notebook and pen"
+        }
+      ],
+      "keywords": [
+        "professional"
+      ],
+      "license": {
+        "id": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "title": "Social Worker",
+        "work": "Liminal Horror System Reference Document v3.0",
+        "authors": [
+          "Goblin Archives",
+          "Josh Domanski",
+          "Zach Hazard Vaupen",
+          "Jarrett Crader"
+        ],
+        "copyright": "Liminal Horror is copyright by Goblin Archives LLC.",
+        "sourceUrl": "https://liminalhorrorrpg.com/srd-one-page/",
+        "support": [
+          {
+            "label": "itch.io: Liminal Horror Deluxe Edition",
+            "url": "https://goblinarchives.itch.io/liminal-horror-deluxe-edition"
+          },
+          {
+            "label": "itch.io: Goblin Archives",
+            "url": "https://goblinarchives.itch.io/"
+          },
+          {
+            "label": "Space Penguin: Liminal Horror print copies",
+            "url": "https://spacepenguin.ink/collections/liminal-horror"
+          }
+        ],
+        "changes": "Transcribed from the SRD v3.0 PDF into structured data. Each numbered background, archetype and funnel background becomes one record; items and their stats are recorded as fields, and what an archetype's Take: line grants that is not an item is kept word for word in grants. Text formatting is not kept. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Social Worker\" from Liminal Horror System Reference Document v3.0 by Goblin Archives, Josh Domanski, Zach Hazard Vaupen and Jarrett Crader (https://liminalhorrorrpg.com/srd-one-page/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "store-clerk",
+      "name": "Store Clerk",
+      "source": "liminal-horror-srd-3",
+      "type": "background",
+      "roll": 6,
+      "items": [
+        {
+          "name": "Box cutter",
+          "damage": "d6"
+        },
+        {
+          "name": "walkie talkies"
+        },
+        {
+          "name": "name tag"
+        },
+        {
+          "name": "incredibly comfortable shoes"
+        }
+      ],
+      "keywords": [
+        "service-worker"
+      ],
+      "license": {
+        "id": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "title": "Store Clerk",
+        "work": "Liminal Horror System Reference Document v3.0",
+        "authors": [
+          "Goblin Archives",
+          "Josh Domanski",
+          "Zach Hazard Vaupen",
+          "Jarrett Crader"
+        ],
+        "copyright": "Liminal Horror is copyright by Goblin Archives LLC.",
+        "sourceUrl": "https://liminalhorrorrpg.com/srd-one-page/",
+        "support": [
+          {
+            "label": "itch.io: Liminal Horror Deluxe Edition",
+            "url": "https://goblinarchives.itch.io/liminal-horror-deluxe-edition"
+          },
+          {
+            "label": "itch.io: Goblin Archives",
+            "url": "https://goblinarchives.itch.io/"
+          },
+          {
+            "label": "Space Penguin: Liminal Horror print copies",
+            "url": "https://spacepenguin.ink/collections/liminal-horror"
+          }
+        ],
+        "changes": "Transcribed from the SRD v3.0 PDF into structured data. Each numbered background, archetype and funnel background becomes one record; items and their stats are recorded as fields, and what an archetype's Take: line grants that is not an item is kept word for word in grants. Text formatting is not kept. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Store Clerk\" from Liminal Horror System Reference Document v3.0 by Goblin Archives, Josh Domanski, Zach Hazard Vaupen and Jarrett Crader (https://liminalhorrorrpg.com/srd-one-page/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "tastemaker",
+      "name": "Tastemaker",
+      "source": "liminal-horror-srd-3",
+      "type": "archetype",
+      "roll": 11,
+      "description": "Your life changed after the videos you posted about your niche hobby went viral. Now it’s become a full time job, complete with the agonizing anxiety of constantly finding something new to post about to maintain your following.",
+      "items": [
+        {
+          "name": "Expensive camera"
+        },
+        {
+          "name": "portable lighting"
+        },
+        {
+          "name": "designer bag"
+        }
+      ],
+      "keywords": [
+        "creative",
+        "online"
+      ],
+      "license": {
+        "id": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "title": "Tastemaker",
+        "work": "Liminal Horror System Reference Document v3.0",
+        "authors": [
+          "Goblin Archives",
+          "Josh Domanski",
+          "Zach Hazard Vaupen",
+          "Jarrett Crader"
+        ],
+        "copyright": "Liminal Horror is copyright by Goblin Archives LLC.",
+        "sourceUrl": "https://liminalhorrorrpg.com/srd-one-page/",
+        "support": [
+          {
+            "label": "itch.io: Liminal Horror Deluxe Edition",
+            "url": "https://goblinarchives.itch.io/liminal-horror-deluxe-edition"
+          },
+          {
+            "label": "itch.io: Goblin Archives",
+            "url": "https://goblinarchives.itch.io/"
+          },
+          {
+            "label": "Space Penguin: Liminal Horror print copies",
+            "url": "https://spacepenguin.ink/collections/liminal-horror"
+          }
+        ],
+        "changes": "Transcribed from the SRD v3.0 PDF into structured data. Each numbered background, archetype and funnel background becomes one record; items and their stats are recorded as fields, and what an archetype's Take: line grants that is not an item is kept word for word in grants. Text formatting is not kept. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Tastemaker\" from Liminal Horror System Reference Document v3.0 by Goblin Archives, Josh Domanski, Zach Hazard Vaupen and Jarrett Crader (https://liminalhorrorrpg.com/srd-one-page/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "teacher",
+      "name": "Teacher",
+      "source": "liminal-horror-srd-3",
+      "type": "background",
+      "roll": 19,
+      "items": [
+        {
+          "name": "Coffee mug"
+        },
+        {
+          "name": "scissors"
+        },
+        {
+          "name": "large bag"
+        }
+      ],
+      "keywords": [
+        "scholar"
+      ],
+      "license": {
+        "id": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "title": "Teacher",
+        "work": "Liminal Horror System Reference Document v3.0",
+        "authors": [
+          "Goblin Archives",
+          "Josh Domanski",
+          "Zach Hazard Vaupen",
+          "Jarrett Crader"
+        ],
+        "copyright": "Liminal Horror is copyright by Goblin Archives LLC.",
+        "sourceUrl": "https://liminalhorrorrpg.com/srd-one-page/",
+        "support": [
+          {
+            "label": "itch.io: Liminal Horror Deluxe Edition",
+            "url": "https://goblinarchives.itch.io/liminal-horror-deluxe-edition"
+          },
+          {
+            "label": "itch.io: Goblin Archives",
+            "url": "https://goblinarchives.itch.io/"
+          },
+          {
+            "label": "Space Penguin: Liminal Horror print copies",
+            "url": "https://spacepenguin.ink/collections/liminal-horror"
+          }
+        ],
+        "changes": "Transcribed from the SRD v3.0 PDF into structured data. Each numbered background, archetype and funnel background becomes one record; items and their stats are recorded as fields, and what an archetype's Take: line grants that is not an item is kept word for word in grants. Text formatting is not kept. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Teacher\" from Liminal Horror System Reference Document v3.0 by Goblin Archives, Josh Domanski, Zach Hazard Vaupen and Jarrett Crader (https://liminalhorrorrpg.com/srd-one-page/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "therapist",
+      "name": "Therapist",
+      "source": "liminal-horror-srd-3",
+      "type": "background",
+      "roll": 14,
+      "items": [
+        {
+          "name": "Memo recorder"
+        },
+        {
+          "name": "notebook and pen"
+        },
+        {
+          "name": "business cards"
+        },
+        {
+          "name": "small revolver",
+          "damage": "d6"
+        }
+      ],
+      "keywords": [
+        "professional"
+      ],
+      "license": {
+        "id": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "title": "Therapist",
+        "work": "Liminal Horror System Reference Document v3.0",
+        "authors": [
+          "Goblin Archives",
+          "Josh Domanski",
+          "Zach Hazard Vaupen",
+          "Jarrett Crader"
+        ],
+        "copyright": "Liminal Horror is copyright by Goblin Archives LLC.",
+        "sourceUrl": "https://liminalhorrorrpg.com/srd-one-page/",
+        "support": [
+          {
+            "label": "itch.io: Liminal Horror Deluxe Edition",
+            "url": "https://goblinarchives.itch.io/liminal-horror-deluxe-edition"
+          },
+          {
+            "label": "itch.io: Goblin Archives",
+            "url": "https://goblinarchives.itch.io/"
+          },
+          {
+            "label": "Space Penguin: Liminal Horror print copies",
+            "url": "https://spacepenguin.ink/collections/liminal-horror"
+          }
+        ],
+        "changes": "Transcribed from the SRD v3.0 PDF into structured data. Each numbered background, archetype and funnel background becomes one record; items and their stats are recorded as fields, and what an archetype's Take: line grants that is not an item is kept word for word in grants. Text formatting is not kept. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Therapist\" from Liminal Horror System Reference Document v3.0 by Goblin Archives, Josh Domanski, Zach Hazard Vaupen and Jarrett Crader (https://liminalhorrorrpg.com/srd-one-page/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "too-old",
+      "name": "Too Old",
+      "source": "liminal-horror-srd-3",
+      "type": "archetype",
+      "roll": 1,
+      "description": "The fight against the horrors that lie in the shadows is never ending, and you’ve been doing this a long time. It’s time to find someone to pass the torch to.",
+      "items": [
+        {
+          "name": "Wedding ring",
+          "stability": 1
+        },
+        {
+          "name": "hidden cane sword",
+          "damage": "d8"
+        },
+        {
+          "name": "detailed journal"
+        }
+      ],
+      "keywords": [
+        "hunter",
+        "survivor"
+      ],
+      "license": {
+        "id": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "title": "Too Old",
+        "work": "Liminal Horror System Reference Document v3.0",
+        "authors": [
+          "Goblin Archives",
+          "Josh Domanski",
+          "Zach Hazard Vaupen",
+          "Jarrett Crader"
+        ],
+        "copyright": "Liminal Horror is copyright by Goblin Archives LLC.",
+        "sourceUrl": "https://liminalhorrorrpg.com/srd-one-page/",
+        "support": [
+          {
+            "label": "itch.io: Liminal Horror Deluxe Edition",
+            "url": "https://goblinarchives.itch.io/liminal-horror-deluxe-edition"
+          },
+          {
+            "label": "itch.io: Goblin Archives",
+            "url": "https://goblinarchives.itch.io/"
+          },
+          {
+            "label": "Space Penguin: Liminal Horror print copies",
+            "url": "https://spacepenguin.ink/collections/liminal-horror"
+          }
+        ],
+        "changes": "Transcribed from the SRD v3.0 PDF into structured data. Each numbered background, archetype and funnel background becomes one record; items and their stats are recorded as fields, and what an archetype's Take: line grants that is not an item is kept word for word in grants. Text formatting is not kept. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Too Old\" from Liminal Horror System Reference Document v3.0 by Goblin Archives, Josh Domanski, Zach Hazard Vaupen and Jarrett Crader (https://liminalhorrorrpg.com/srd-one-page/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "true-crime",
+      "name": "True Crime",
+      "source": "liminal-horror-srd-3",
+      "type": "archetype",
+      "roll": 2,
+      "description": "Everyone with a microphone has a podcast these days, and your metrics have taken a dive. You need a new angle, a new mystery that no one else has covered yet. That’ll get the audience back.",
+      "items": [
+        {
+          "name": "mini shotgun mic"
+        },
+        {
+          "name": "smartphone tripod"
+        },
+        {
+          "name": "LED light"
+        }
+      ],
+      "keywords": [
+        "investigator",
+        "online"
+      ],
+      "license": {
+        "id": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "title": "True Crime",
+        "work": "Liminal Horror System Reference Document v3.0",
+        "authors": [
+          "Goblin Archives",
+          "Josh Domanski",
+          "Zach Hazard Vaupen",
+          "Jarrett Crader"
+        ],
+        "copyright": "Liminal Horror is copyright by Goblin Archives LLC.",
+        "sourceUrl": "https://liminalhorrorrpg.com/srd-one-page/",
+        "support": [
+          {
+            "label": "itch.io: Liminal Horror Deluxe Edition",
+            "url": "https://goblinarchives.itch.io/liminal-horror-deluxe-edition"
+          },
+          {
+            "label": "itch.io: Goblin Archives",
+            "url": "https://goblinarchives.itch.io/"
+          },
+          {
+            "label": "Space Penguin: Liminal Horror print copies",
+            "url": "https://spacepenguin.ink/collections/liminal-horror"
+          }
+        ],
+        "changes": "Transcribed from the SRD v3.0 PDF into structured data. Each numbered background, archetype and funnel background becomes one record; items and their stats are recorded as fields, and what an archetype's Take: line grants that is not an item is kept word for word in grants. Text formatting is not kept. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"True Crime\" from Liminal Horror System Reference Document v3.0 by Goblin Archives, Josh Domanski, Zach Hazard Vaupen and Jarrett Crader (https://liminalhorrorrpg.com/srd-one-page/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "volunteer-firefighter",
+      "name": "Volunteer Firefighter",
+      "source": "liminal-horror-srd-3",
+      "type": "background",
+      "roll": 11,
+      "items": [
+        {
+          "name": "Collapsible ladder",
+          "bulky": true
+        },
+        {
+          "name": "axe",
+          "damage": "d6"
+        },
+        {
+          "name": "fire extinguisher"
+        },
+        {
+          "name": "flashlight"
+        }
+      ],
+      "keywords": [
+        "first-responder"
+      ],
+      "license": {
+        "id": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "title": "Volunteer Firefighter",
+        "work": "Liminal Horror System Reference Document v3.0",
+        "authors": [
+          "Goblin Archives",
+          "Josh Domanski",
+          "Zach Hazard Vaupen",
+          "Jarrett Crader"
+        ],
+        "copyright": "Liminal Horror is copyright by Goblin Archives LLC.",
+        "sourceUrl": "https://liminalhorrorrpg.com/srd-one-page/",
+        "support": [
+          {
+            "label": "itch.io: Liminal Horror Deluxe Edition",
+            "url": "https://goblinarchives.itch.io/liminal-horror-deluxe-edition"
+          },
+          {
+            "label": "itch.io: Goblin Archives",
+            "url": "https://goblinarchives.itch.io/"
+          },
+          {
+            "label": "Space Penguin: Liminal Horror print copies",
+            "url": "https://spacepenguin.ink/collections/liminal-horror"
+          }
+        ],
+        "changes": "Transcribed from the SRD v3.0 PDF into structured data. Each numbered background, archetype and funnel background becomes one record; items and their stats are recorded as fields, and what an archetype's Take: line grants that is not an item is kept word for word in grants. Text formatting is not kept. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Volunteer Firefighter\" from Liminal Horror System Reference Document v3.0 by Goblin Archives, Josh Domanski, Zach Hazard Vaupen and Jarrett Crader (https://liminalhorrorrpg.com/srd-one-page/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "without-a-trace",
+      "name": "Without a Trace",
+      "source": "liminal-horror-srd-3",
+      "type": "archetype",
+      "roll": 5,
+      "description": "They’re gone. You’ve been searching, but no one seems to know anything. However, they weren’t the only ones to disappear under mysterious circumstances and you may have found a lead.",
+      "items": [
+        {
+          "name": "File of evidence"
+        },
+        {
+          "name": "handgun",
+          "damage": "d6"
+        },
+        {
+          "name": "deteriorated video message from that night"
+        }
+      ],
+      "keywords": [
+        "investigator",
+        "survivor"
+      ],
+      "license": {
+        "id": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "title": "Without a Trace",
+        "work": "Liminal Horror System Reference Document v3.0",
+        "authors": [
+          "Goblin Archives",
+          "Josh Domanski",
+          "Zach Hazard Vaupen",
+          "Jarrett Crader"
+        ],
+        "copyright": "Liminal Horror is copyright by Goblin Archives LLC.",
+        "sourceUrl": "https://liminalhorrorrpg.com/srd-one-page/",
+        "support": [
+          {
+            "label": "itch.io: Liminal Horror Deluxe Edition",
+            "url": "https://goblinarchives.itch.io/liminal-horror-deluxe-edition"
+          },
+          {
+            "label": "itch.io: Goblin Archives",
+            "url": "https://goblinarchives.itch.io/"
+          },
+          {
+            "label": "Space Penguin: Liminal Horror print copies",
+            "url": "https://spacepenguin.ink/collections/liminal-horror"
+          }
+        ],
+        "changes": "Transcribed from the SRD v3.0 PDF into structured data. Each numbered background, archetype and funnel background becomes one record; items and their stats are recorded as fields, and what an archetype's Take: line grants that is not an item is kept word for word in grants. Text formatting is not kept. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Without a Trace\" from Liminal Horror System Reference Document v3.0 by Goblin Archives, Josh Domanski, Zach Hazard Vaupen and Jarrett Crader (https://liminalhorrorrpg.com/srd-one-page/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "writers-retreat",
+      "name": "Writers Retreat",
+      "source": "liminal-horror-srd-3",
+      "type": "archetype",
+      "roll": 4,
+      "description": "It’s been far too long since you put anything on your editor’s desk. Despite the awards and now waning notoriety, the words just don’t flow like they used to. Maybe some time away from routine will get the creative juices flowing.",
+      "items": [
+        {
+          "name": "E-paper tablet"
+        },
+        {
+          "name": "whittlin’ jackknife",
+          "damage": "d6"
+        },
+        {
+          "name": "writing award"
+        },
+        {
+          "name": "bottle of liquor"
+        }
+      ],
+      "keywords": [
+        "creative"
+      ],
+      "license": {
+        "id": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "title": "Writers Retreat",
+        "work": "Liminal Horror System Reference Document v3.0",
+        "authors": [
+          "Goblin Archives",
+          "Josh Domanski",
+          "Zach Hazard Vaupen",
+          "Jarrett Crader"
+        ],
+        "copyright": "Liminal Horror is copyright by Goblin Archives LLC.",
+        "sourceUrl": "https://liminalhorrorrpg.com/srd-one-page/",
+        "support": [
+          {
+            "label": "itch.io: Liminal Horror Deluxe Edition",
+            "url": "https://goblinarchives.itch.io/liminal-horror-deluxe-edition"
+          },
+          {
+            "label": "itch.io: Goblin Archives",
+            "url": "https://goblinarchives.itch.io/"
+          },
+          {
+            "label": "Space Penguin: Liminal Horror print copies",
+            "url": "https://spacepenguin.ink/collections/liminal-horror"
+          }
+        ],
+        "changes": "Transcribed from the SRD v3.0 PDF into structured data. Each numbered background, archetype and funnel background becomes one record; items and their stats are recorded as fields, and what an archetype's Take: line grants that is not an item is kept word for word in grants. Text formatting is not kept. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Writers Retreat\" from Liminal Horror System Reference Document v3.0 by Goblin Archives, Josh Domanski, Zach Hazard Vaupen and Jarrett Crader (https://liminalhorrorrpg.com/srd-one-page/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Adapted into structured data."
+      }
+    }
+  ],
+  "tables": [
+    {
+      "id": "legacy-background",
+      "name": "Background",
+      "source": "liminal-horror-legacy",
+      "die": "d20",
+      "results": [
+        {
+          "range": [
+            1,
+            1
+          ],
+          "text": "Journalist"
+        },
+        {
+          "range": [
+            2,
+            2
+          ],
+          "text": "Store Clerk"
+        },
+        {
+          "range": [
+            3,
+            3
+          ],
+          "text": "Private Investigator"
+        },
+        {
+          "range": [
+            4,
+            4
+          ],
+          "text": "Cleric (ex?)"
+        },
+        {
+          "range": [
+            5,
+            5
+          ],
+          "text": "Medic"
+        },
+        {
+          "range": [
+            6,
+            6
+          ],
+          "text": "Academic"
+        },
+        {
+          "range": [
+            7,
+            7
+          ],
+          "text": "Artist"
+        },
+        {
+          "range": [
+            8,
+            8
+          ],
+          "text": "Athlete"
+        },
+        {
+          "range": [
+            9,
+            9
+          ],
+          "text": "Criminal"
+        },
+        {
+          "range": [
+            10,
+            10
+          ],
+          "text": "Food Service"
+        },
+        {
+          "range": [
+            11,
+            11
+          ],
+          "text": "Old Money"
+        },
+        {
+          "range": [
+            12,
+            12
+          ],
+          "text": "Author"
+        },
+        {
+          "range": [
+            13,
+            13
+          ],
+          "text": "Skater"
+        },
+        {
+          "range": [
+            14,
+            14
+          ],
+          "text": "Very Online"
+        },
+        {
+          "range": [
+            15,
+            15
+          ],
+          "text": "Lawyer"
+        },
+        {
+          "range": [
+            16,
+            16
+          ],
+          "text": "Gig-Worker"
+        },
+        {
+          "range": [
+            17,
+            17
+          ],
+          "text": "Trades"
+        },
+        {
+          "range": [
+            18,
+            18
+          ],
+          "text": "Social Work"
+        },
+        {
+          "range": [
+            19,
+            19
+          ],
+          "text": "Finance"
+        },
+        {
+          "range": [
+            20,
+            20
+          ],
+          "text": "Hospitality"
+        }
+      ],
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "attribution": {
+        "title": "Background",
+        "work": "Liminal Horror Legacy Edition",
+        "authors": [
+          "Goblin Archives"
+        ],
+        "copyright": "Goblin Archives (the Legacy Edition prints no copyright notice for its text)",
+        "sourceUrl": "https://liminalhorrorrpg.com/srdv1/",
+        "support": [
+          {
+            "label": "itch.io: Goblin Archives",
+            "url": "https://goblinarchives.itch.io/"
+          },
+          {
+            "label": "itch.io: Liminal Horror Deluxe Edition",
+            "url": "https://goblinarchives.itch.io/liminal-horror-deluxe-edition"
+          }
+        ],
+        "changes": "Transcribed from the Legacy Edition PDF into structured data. The Background table (names only) becomes one roll table. Text formatting is not kept. Wording is unchanged.",
+        "text": "\"Background\" from Liminal Horror Legacy Edition by Goblin Archives (https://liminalhorrorrpg.com/srdv1/), licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Adapted into structured data."
+      }
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "$schema": "https://raw.githubusercontent.com/domfortunato/cairn-backgrounds-data/main/schema/background-2e.schema.json",
+  "id": "dwarf",
+  "name": "Dwarf",
+  "source": "backgrounds-for-cairn",
+  "description": "You hail from underneath the mountains, and have traveled to the surface realm far from your clan. You know the rocks as true friends, have a keen eye for battle, and know the songs of old.",
+  "names": [
+    "Thorvald",
+    "Flint",
+    "Denwarf",
+    "Grumski",
+    "Brigga",
+    "Fumblik",
+    "Thanegeld",
+    "Durin",
+    "Kilta",
+    "Norrbag"
+  ],
+  "startingGold": "3d6",
+  "startingGear": [
+    {
+      "name": "Rations",
+      "uses": 3
+    },
+    {
+      "name": "Torch",
+      "uses": 3
+    },
+    {
+      "name": "Brigandine",
+      "armor": 1,
+      "bulky": true
+    },
+    {
+      "name": "Well used Pewter Tankard"
+    },
+    {
+      "name": "Beard Comb",
+      "petty": true
+    },
+    {
+      "name": "Wooden Harp"
+    }
+  ],
+  "tables": [
+    {
+      "question": "What is special about your Axe (d8)?",
+      "die": "d6",
+      "options": [
+        {
+          "description": "It glows a pale blue in the presence of Goblins.",
+          "items": [
+            {
+              "name": "Axe",
+              "damage": "d8"
+            }
+          ]
+        },
+        {
+          "description": "It is a Giant Slayer (Enhanced damage against all types of Giants).",
+          "items": [
+            {
+              "name": "Axe",
+              "damage": "d8"
+            }
+          ]
+        },
+        {
+          "description": "It was forged with silver-ice (always stays at room temperature regardless of surroundings).",
+          "items": [
+            {
+              "name": "Axe",
+              "damage": "d8"
+            }
+          ]
+        },
+        {
+          "description": "It was bonded to you at birth (you never lose its grip).",
+          "items": [
+            {
+              "name": "Axe",
+              "damage": "d8"
+            }
+          ]
+        },
+        {
+          "description": "It contains an ancient spirit who whispers advice to you. They have your best interests at heart.",
+          "items": [
+            {
+              "name": "Axe",
+              "damage": "d8"
+            }
+          ]
+        },
+        {
+          "description": "It's not an axe, it's a Warhammer (d10, bulky) of the outcast clan.",
+          "items": [
+            {
+              "name": "Warhammer",
+              "damage": "d10",
+              "bulky": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question": "What heirloom did you bring from your clan?",
+      "die": "d6",
+      "options": [
+        {
+          "description": "A Tapping Hammer (petty).",
+          "items": [
+            {
+              "name": "Tapping Hammer",
+              "petty": true
+            }
+          ]
+        },
+        {
+          "description": "An expensive Gem (petty).",
+          "items": [
+            {
+              "name": "Gem",
+              "petty": true
+            }
+          ]
+        },
+        {
+          "description": "A Pressed Flower (petty) from a hill dwarf.",
+          "items": [
+            {
+              "name": "Pressed Flower",
+              "petty": true
+            }
+          ]
+        },
+        {
+          "description": "War Bagpipes.",
+          "items": [
+            {
+              "name": "War Bagpipes"
+            }
+          ]
+        },
+        {
+          "description": "A Silver Dagger (d6 damage).",
+          "items": [
+            {
+              "name": "Silver Dagger",
+              "damage": "d6"
+            }
+          ]
+        },
+        {
+          "description": "A collection of colorful Beard Ties.",
+          "items": [
+            {
+              "name": "Beard Ties"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "keywords": [
+    "classic-class",
+    "non-human",
+    "underground"
+  ],
+  "license": {
+    "id": "CC-BY-SA-4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "attribution": {
+    "title": "Dwarf",
+    "work": "Backgrounds for Cairn",
+    "authors": [
+      "Gordon McCormick"
+    ],
+    "copyright": "© Gordon McCormick",
+    "sourceUrl": "https://magisterical.itch.io/backgrounds-for-cairn",
+    "support": [
+      {
+        "label": "itch.io: Backgrounds for Cairn (pay what you want)",
+        "url": "https://magisterical.itch.io/backgrounds-for-cairn"
+      }
+    ],
+    "changes": "Transcribed from the PDF into structured data. Items, their stats, bonus gold and companions are recorded as fields; text formatting is not kept. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+    "text": "\"Dwarf\" from Backgrounds for Cairn by Gordon McCormick (https://magisterical.itch.io/backgrounds-for-cairn), licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Adapted into structured data."
+  }
+}

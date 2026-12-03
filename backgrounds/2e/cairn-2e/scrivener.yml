@@ -1,0 +1,113 @@
+id: scrivener
+name: Scrivener
+source: cairn-2e
+description: You copy ancient texts and illuminate manuscripts, recording the voices of the clever,
+  the great, and the powerful. You will prove that the pen truly is mightier than the sword.
+names:
+  - Lazlo
+  - Stilo
+  - Akshara
+  - Pisa
+  - Ji-Yun
+  - Kalamos
+  - Hugo
+  - Shui
+  - Kalam
+  - Julius
+startingGold: 3d6
+startingGear:
+  - name: Rations
+    uses: 3
+  - name: Torch
+    uses: 3
+  - name: Quill & Ink
+  - name: Blank Book
+  - name: Awl
+    damage: d6
+  - name: Badge
+    petty: true
+tables:
+  - question: What work did you keep for yourself?
+    die: d6
+    options:
+      - description: "**The Wild Tongue**. A bundle of leather-bound scrolls. A seminal work, cataloging the
+          hidden languages of beasts and how to understand them."
+        items:
+          - name: The Wild Tongue
+      - description: "**The Silent Symphony**. Bound in fluorescent wrap. Very rare, it chronicles the
+          subtle signs used by those employing invisibility magic."
+        items:
+          - name: The Silent Symphony
+      - description: "**A Treatise on the Abyss**. A nondescript black book. An in-depth, largely
+          theoretical text describing the **Roots**, as well as information about the location of a
+          nearby **Gate**."
+        items:
+          - name: A Treatise on the Abyss
+      - description: "**The Star Waltz**. A comet-shaped clasp bound in a fine leather cover. Detailed
+          astronomical charts, celestial movements, and stellar festivals. Highly valued (100gp) for
+          its usefulness to travelers."
+        items:
+          - name: The Star Waltz
+      - description: "**The Cathedral and the Canopy**. Large-leaf binding over vellum. Nominally a
+          children's storybook, the margins detail information about traveling, eating, and sleeping
+          in the cloud forests."
+        items:
+          - name: The Cathedral and the Canopy
+      - description: "**Garden of Glass**. Bound in the cover of another book. A heretical work, it
+          describes the materials, procedures, and optimal locations required to open a **Gate**."
+        items:
+          - name: Garden of Glass
+  - question: How do you transcribe sensitive information?
+    die: d6
+    options:
+      - description: "**Fib Ink**: Glows when used to write true statements but fades if used to write false
+          ones."
+        items:
+          - name: Fib Ink
+      - description: "**Cipher Stone**: A pair of sharp black stones. Each one decrypts any message written
+          by the other."
+        items:
+          - name: Cipher Stone
+      - description: "**Everquill**: A quill that writes on any surface. You still need ink. _Petty_."
+        items:
+          - name: Everquill
+            petty: true
+      - description: "**Whisper Vial**: Whisper a message into the vial, and it will play it back to whoever
+          opens it next."
+        items:
+          - name: Whisper Vial
+      - description: "**Sanguine Lens**: Extracts blood from a target without their knowledge. A stolen drop
+          placed on the eye reveals memories from the past day."
+        items:
+          - name: Sanguine Lens
+      - description: "**Echo Leaf**: A blank parchment. Whomever unfurls it sees their actions of the day
+          slowly revealed in a tight scrawl. _Petty_."
+        items:
+          - name: Echo Leaf
+            petty: true
+keywords:
+  - scholar
+license:
+  id: CC-BY-SA-4.0
+  url: https://creativecommons.org/licenses/by-sa/4.0/
+attribution:
+  title: Scrivener
+  work: Cairn Second Edition
+  authors:
+    - Yochai Gal
+  copyright: © Yochai Gal
+  sourceUrl: https://cairnrpg.com/second-edition/backgrounds/scrivener/
+  support:
+    - label: "Cairn Store: Player's Guide, Second Edition"
+      url: https://store.cairnrpg.com/products/cairn-players-guide-second-edition
+    - label: "Cairn Store: Warden's Guide, Second Edition"
+      url: https://store.cairnrpg.com/products/cairn-wardens-guide-second-edition
+    - label: Print copies and PDFs (all stores)
+      url: https://cairnrpg.com/second-edition/print-copies/
+  changes: Transcribed from the cairnrpg.com text into structured data. Items, their stats, bonus gold
+    and companions are recorded as fields; three-column tables are joined into one description per
+    option; links are removed. Wording is unchanged. Keywords are editorial additions by the
+    database maintainers, not part of the source.
+  text: '"Scrivener" from Cairn Second Edition by Yochai Gal
+    (https://cairnrpg.com/second-edition/backgrounds/scrivener/), licensed CC BY-SA 4.0
+    (https://creativecommons.org/licenses/by-sa/4.0/). Adapted into structured data.'

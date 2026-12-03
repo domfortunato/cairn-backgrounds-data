@@ -1,0 +1,144 @@
+# The controlled vocabulary of editorial keywords (schema/keywords.schema.json).
+#
+# Keywords help people find backgrounds. They are chosen by the database maintainers and
+# are NOT part of any source text; records that carry them say so in attribution.changes.
+# Add a keyword by pull request, with a one-line description of when to use it.
+groups:
+  - id: role
+    label: Role
+    description: What the character did for a living, or how they get by.
+  - id: milieu
+    label: Milieu
+    description: Where the character comes from or works.
+  - id: theme
+    label: Theme
+    description: A thread that runs through the background.
+keywords:
+  - id: animal-handler
+    label: Animal handler
+    group: role
+    description: Works with, keeps or rides animals.
+  - id: artisan
+    label: Artisan
+    group: role
+    description: Makes or mends things by hand, as a craft or trade.
+  - id: athletic
+    label: Athletic
+    group: role
+    description: Trained in a sport or physical pursuit.
+  - id: authority
+    label: Authority
+    group: role
+    description: Enforces laws, oaths or order, or holds an official post.
+  - id: creative
+    label: Creative
+    group: role
+    description: Makes art, writing, music or other creative work.
+  - id: entertainer
+    label: Entertainer
+    group: role
+    description: Performs for an audience, with music, song, tricks or spectacle.
+  - id: first-responder
+    label: First responder
+    group: role
+    description: "Answers emergencies: paramedics, firefighters."
+  - id: healer
+    label: Healer
+    group: role
+    description: Tends wounds, sickness or poison.
+  - id: hunter
+    label: Hunter
+    group: role
+    description: Tracks, traps or hunts prey, beasts or people.
+  - id: investigator
+    label: Investigator
+    group: role
+    description: Looks into crimes, mysteries or the missing.
+  - id: labourer
+    label: Labourer
+    group: role
+    description: Does hard manual work.
+  - id: martial
+    label: Martial
+    group: role
+    description: Trained to fight; soldiers, guards and duelists.
+  - id: merchant
+    label: Merchant
+    group: role
+    description: Buys, sells or keeps a house of trade.
+  - id: professional
+    label: Professional
+    group: role
+    description: Works in an office or a licensed profession.
+  - id: religious
+    label: Religious
+    group: role
+    description: Serves a faith, god, cult or holy order.
+  - id: rogue
+    label: Rogue
+    group: role
+    description: Lives by stealth, deceit or crime.
+  - id: scholar
+    label: Scholar
+    group: role
+    description: Reads, writes, records or studies.
+  - id: service-worker
+    label: Service worker
+    group: role
+    description: Serves customers in retail, food, delivery or hospitality.
+  - id: spellcaster
+    label: Spellcaster
+    group: role
+    description: Starts with a spellbook or scroll, or the text makes casting magic central.
+  - id: wayfarer
+    label: Wayfarer
+    group: role
+    description: Travels for a living, or has no fixed home.
+  - id: online
+    label: Online
+    group: milieu
+    description: "The internet: followings, posts, streams and podcasts."
+  - id: rural
+    label: Rural
+    group: milieu
+    description: Farms, fields and villages.
+  - id: underground
+    label: Underground
+    group: milieu
+    description: Caves, mines and the deep earth.
+  - id: urban
+    label: Urban
+    group: milieu
+    description: Towns and cities.
+  - id: waterborne
+    label: Waterborne
+    group: milieu
+    description: Rivers, lakes and the sea.
+  - id: wilderness
+    label: Wilderness
+    group: milieu
+    description: Forests, wilds and untamed land.
+  - id: alchemy
+    label: Alchemy
+    group: theme
+    description: Potions, chemicals, poisons or explosives.
+  - id: classic-class
+    label: Classic class
+    group: theme
+    description: Adapts a classic fantasy class or race (Basic/Expert D&D).
+  - id: death
+    label: Death
+    group: theme
+    description: Deals with the dead, or with killing.
+  - id: non-human
+    label: Non-human
+    group: theme
+    description: The character is not human (dwarf, elf, halfling).
+  - id: otherworldly
+    label: Otherworldly
+    group: theme
+    description: Touched by the fae, the Unseen or somewhere else.
+  - id: survivor
+    label: Survivor
+    group: theme
+    description: Has already met the horror, and lives with what it cost.

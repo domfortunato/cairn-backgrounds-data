@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/domfortunato/cairn-backgrounds-data/main/schema/background-liminal-horror.schema.json",
+  "title": "Liminal Horror background",
+  "description": "A Liminal Horror background (a profession and its starting items), archetype (an expanded background: a paragraph of history and a Take: line) or funnel background (the abbreviated list for funnel characters).",
+  "type": "object",
+  "required": ["id", "name", "source", "type", "items", "license", "attribution"],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "$ref": "common.schema.json#/$defs/slug" },
+    "name": { "$ref": "common.schema.json#/$defs/text" },
+    "source": { "$ref": "common.schema.json#/$defs/slug", "description": "id of a file in sources/." },
+    "type": { "enum": ["background", "archetype", "funnel"], "description": "Which list it comes from. Each list is numbered on its own." },
+    "roll": { "type": "integer", "minimum": 1, "description": "The number it is printed under in its list (its result when rolling on that list)." },
+    "description": { "$ref": "common.schema.json#/$defs/text", "description": "An archetype's paragraph, as printed." },
+    "items": { "type": "array", "minItems": 1, "items": { "$ref": "common.schema.json#/$defs/item" }, "description": "Starting items, in printed order." },
+    "grants": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/text" }, "description": "What a Take: line grants that is not an item, word for word (e.g. \"A Fallout\", \"two Rituals\")." },
+    "keywords": { "$ref": "common.schema.json#/$defs/keywords" },
+    "license": { "$ref": "common.schema.json#/$defs/license" },
+    "attribution": { "$ref": "common.schema.json#/$defs/attribution" }
+  }
+}

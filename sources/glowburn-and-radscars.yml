@@ -1,0 +1,30 @@
+id: glowburn-and-radscars
+title: Glowburn and Radscars
+kind: glowburn-and-radscars
+authors:
+  - Darren Campbell
+url: https://bread-wiz.itch.io/glowburn-and-radscars
+support:
+  - label: "itch.io: Glowburn and Radscars"
+    url: https://bread-wiz.itch.io/glowburn-and-radscars
+  - label: "itch.io: bread-wiz (adventures and more)"
+    url: https://bread-wiz.itch.io/
+copyright: Darren Campbell (the book prints no copyright notice)
+license:
+  id: CC-BY-SA-4.0
+  url: https://creativecommons.org/licenses/by-sa/4.0/
+attribution: Glowburn and Radscars by Darren Campbell, licensed CC BY-SA 4.0 (https://bread-wiz.itch.io/glowburn-and-radscars).
+changes: >-
+  Transcribed from the image-only "no art edition v3" PDF by OCR (Tesseract) and
+  proofread against the page images, into structured data. Each birth augur and archetype
+  becomes one record, and each archetype's appearance list a roll table; items and their
+  stats are recorded as fields. Text formatting is not kept. Wording is unchanged.
+firstParty: false
+basedOn:
+  - Spellburn and Battlescars by Matheus and Luis
+  - Cairn by Yochai Gal
+  - Mutant Crawl Classics by Jim Wampler
+excluded: No art is included.
+notes: >-
+  The book says "Text and Layout by Darren Campbell" and "The full text is licensed under
+  CC-BY-SA 4.0" (page 2 of the no art edition v3).

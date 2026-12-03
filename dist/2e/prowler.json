@@ -1,0 +1,201 @@
+{
+  "$schema": "https://raw.githubusercontent.com/domfortunato/cairn-backgrounds-data/main/schema/background-2e.schema.json",
+  "id": "prowler",
+  "name": "Prowler",
+  "source": "cairn-2e",
+  "description": "You are a specter in the night, a fleeting shadow that slips by its prey, unseen. Each kill is a test of cunning and animal determination, a contest between life and death. You know that one day you will lose. You look forward to it.",
+  "names": [
+    "Winda",
+    "Brielle",
+    "Theron",
+    "Chayse",
+    "Nuja",
+    "Dev",
+    "Raven",
+    "Arawan",
+    "Sable",
+    "Baruani"
+  ],
+  "startingGold": "3d6",
+  "startingGear": [
+    {
+      "name": "Rations",
+      "uses": 3
+    },
+    {
+      "name": "Torch",
+      "uses": 3
+    },
+    {
+      "name": "Tarp"
+    },
+    {
+      "name": "Boiled Leather",
+      "armor": 1
+    },
+    {
+      "name": "Short Sword",
+      "damage": "d6"
+    },
+    {
+      "name": "Spring-Loaded trap",
+      "tags": [
+        "4 STR damage"
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "question": "What did you last hunt?",
+      "die": "d6",
+      "options": [
+        {
+          "description": "A _mock firefly_, baiting water carriers with its glowing lure. Take an **Alchemical Limb** (d8, _petty_ when worn) to replace the one it tore off and an **Oil Can** (6 uses). The limb is immune to heat and poison. Needs to be oiled daily.",
+          "items": [
+            {
+              "name": "Alchemical Limb",
+              "damage": "d8"
+            },
+            {
+              "name": "Oil Can",
+              "uses": 6
+            }
+          ]
+        },
+        {
+          "description": "An _ice nettle_, trapping and draining sheep. You lost your commission when the fungus you introduced killed half the flock. Take a **Rime Seed** (1 use). It freezes any body of water, no matter the size. Don't eat it.",
+          "items": [
+            {
+              "name": "Rime Seed",
+              "uses": 1
+            }
+          ]
+        },
+        {
+          "description": "A _silver marsh crawler_ that killed someone close to you. You now carry its **Tooth** (_petty_) on a chain around your neck as a warning to others of its kind. _The tooth hums softly when something is stalking you_.",
+          "items": [
+            {
+              "name": "Tooth",
+              "petty": true
+            }
+          ]
+        },
+        {
+          "description": "A malicious _forest spirit_ that poisoned a homestead. You saved a **Heartseed** from the roots of a dying tree. (Plant it to create a new forest.) Also, take **Iron Bracers** (+1 Armor, _bulky_).",
+          "items": [
+            {
+              "name": "Heartseed"
+            },
+            {
+              "name": "Iron Bracers",
+              "armor": 1,
+              "bulky": true
+            }
+          ]
+        },
+        {
+          "description": "A _hollow wolf_ that had been frightening travelers. You took pity on the half-starved creature and nursed it back to health. Now it is loyal to you unto death. It is also a great tunneler. 5 HP, 11 STR, 13 DEX, 8 WIL, teeth (d6)."
+        },
+        {
+          "description": "An _azure warbler_. The gametes attract a sizeable profit, if properly extracted. You succeeded but left its nest to the wolves. Take a **Paring Knife** (d6), **an extra 20gp**, and a pang of regret.",
+          "bonusGold": 20,
+          "items": [
+            {
+              "name": "Paring Knife",
+              "damage": "d6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question": "What tool is always in your pack?",
+      "die": "d6",
+      "options": [
+        {
+          "description": "**Fermented Spirits**: Keeps you warm at the best of times and as an explosive at the worst. 3 Uses.",
+          "items": [
+            {
+              "name": "Fermented Spirits",
+              "uses": 3
+            }
+          ]
+        },
+        {
+          "description": "**Trail Shaker**: A noisy instrument that reveals nearby trails, even when deeply hidden.",
+          "items": [
+            {
+              "name": "Trail Shaker"
+            }
+          ]
+        },
+        {
+          "description": "**Drowse Balm**: A wax bar. If boiled in water, the steam acts as a soporific agent.",
+          "items": [
+            {
+              "name": "Drowse Balm"
+            }
+          ]
+        },
+        {
+          "description": "**Spike and Cord**: For traversing difficult terrain or for creating makeshift traps and structures.",
+          "items": [
+            {
+              "name": "Spike and Cord"
+            }
+          ]
+        },
+        {
+          "description": "**Iron Rattle**: A noisemaker for distracting or scaring your quarry. Sounds convincingly like a snake.",
+          "items": [
+            {
+              "name": "Iron Rattle"
+            }
+          ]
+        },
+        {
+          "description": "**Hardening Glue**: Makes any flat material (cloth, leather, sand) as hard as stone. Expensive (20gp a bottle, 3 uses).",
+          "items": [
+            {
+              "name": "Hardening Glue",
+              "uses": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "keywords": [
+    "hunter",
+    "wilderness"
+  ],
+  "license": {
+    "id": "CC-BY-SA-4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "attribution": {
+    "title": "Prowler",
+    "work": "Cairn Second Edition",
+    "authors": [
+      "Yochai Gal"
+    ],
+    "copyright": "© Yochai Gal",
+    "sourceUrl": "https://cairnrpg.com/second-edition/backgrounds/prowler/",
+    "support": [
+      {
+        "label": "Cairn Store: Player's Guide, Second Edition",
+        "url": "https://store.cairnrpg.com/products/cairn-players-guide-second-edition"
+      },
+      {
+        "label": "Cairn Store: Warden's Guide, Second Edition",
+        "url": "https://store.cairnrpg.com/products/cairn-wardens-guide-second-edition"
+      },
+      {
+        "label": "Print copies and PDFs (all stores)",
+        "url": "https://cairnrpg.com/second-edition/print-copies/"
+      }
+    ],
+    "changes": "Transcribed from the cairnrpg.com text into structured data. Items, their stats, bonus gold and companions are recorded as fields; three-column tables are joined into one description per option; links are removed. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+    "text": "\"Prowler\" from Cairn Second Edition by Yochai Gal (https://cairnrpg.com/second-edition/backgrounds/prowler/), licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Adapted into structured data."
+  }
+}

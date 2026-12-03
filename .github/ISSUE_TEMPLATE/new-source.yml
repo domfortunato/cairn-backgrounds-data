@@ -1,0 +1,33 @@
+name: Suggest a source
+description: Point us at CC BY-SA 4.0 or CC BY 4.0 backgrounds for Cairn, or a game built on it, that should be in the database.
+title: "Source: "
+labels: [new source]
+body:
+  - type: input
+    id: title
+    attributes:
+      label: Publication title and author
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Where it is published (URL)
+    validations:
+      required: true
+  - type: input
+    id: license
+    attributes:
+      label: Where it states CC BY-SA 4.0 or CC BY 4.0
+      description: A page number, URL or file. Content under any other licence cannot be included.
+    validations:
+      required: true
+  - type: input
+    id: support
+    attributes:
+      label: Where to buy or support the author
+  - type: dropdown
+    id: format
+    attributes:
+      label: Format
+      options: ["2e (description, names, gear, roll tables)", "Barebones (d100 row, three items)", "Not sure"]

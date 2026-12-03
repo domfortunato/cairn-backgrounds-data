@@ -1,0 +1,91 @@
+{
+  "$schema": "https://raw.githubusercontent.com/domfortunato/cairn-backgrounds-data/main/schema/table.schema.json",
+  "id": "barebones-weapons",
+  "name": "Weapons",
+  "source": "cairn-barebones",
+  "die": "d6",
+  "results": [
+    {
+      "range": [
+        1,
+        1
+      ],
+      "text": "Dagger, Cudgel, Sickle, Staff, etc. (d6 damage)"
+    },
+    {
+      "range": [
+        2,
+        2
+      ],
+      "text": "Spear, Sword, Mace, Axe, Flail, etc. (d8 damage)"
+    },
+    {
+      "range": [
+        3,
+        3
+      ],
+      "text": "Halberd, War Hammer, Long Sword, etc. (d10 damage, _bulky_)"
+    },
+    {
+      "range": [
+        4,
+        4
+      ],
+      "item": {
+        "name": "Sling",
+        "damage": "d6"
+      }
+    },
+    {
+      "range": [
+        5,
+        5
+      ],
+      "item": {
+        "name": "Bow",
+        "damage": "d6",
+        "bulky": true
+      }
+    },
+    {
+      "range": [
+        6,
+        6
+      ],
+      "item": {
+        "name": "Crossbow",
+        "damage": "d8",
+        "bulky": true
+      }
+    }
+  ],
+  "license": {
+    "id": "CC-BY-SA-4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "attribution": {
+    "title": "Weapons",
+    "work": "Cairn Barebones Edition",
+    "authors": [
+      "Yochai Gal"
+    ],
+    "copyright": "© Yochai Gal",
+    "sourceUrl": "https://cairnrpg.com/barebones/rules/barebones-character-creation/",
+    "support": [
+      {
+        "label": "Cairn Store: Cairn Barebones Edition",
+        "url": "https://store.cairnrpg.com/products/cairn-barebones-edition"
+      },
+      {
+        "label": "DriveThruRPG: Cairn Barebones Edition",
+        "url": "https://www.drivethrurpg.com/en/product/554951/cairn-barebones-edition"
+      },
+      {
+        "label": "Print copies (all stores)",
+        "url": "https://cairnrpg.com/barebones/print/"
+      }
+    ],
+    "changes": "Transcribed from the cairnrpg.com Barebones character-creation text into structured data. Each table row becomes one record; items and their stats are recorded as fields; links are removed. Wording is unchanged.",
+    "text": "\"Weapons\" from Cairn Barebones Edition by Yochai Gal (https://cairnrpg.com/barebones/rules/barebones-character-creation/), licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Adapted into structured data."
+  }
+}

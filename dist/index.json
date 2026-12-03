@@ -1,0 +1,2092 @@
+{
+  "schemaVersion": "1.0.0",
+  "version": "1.0.0",
+  "counts": {
+    "2e": 27,
+    "barebones": 100,
+    "liminal-horror": 52,
+    "glowburn-and-radscars": 0,
+    "tables": 4
+  },
+  "kinds": {
+    "2e": {
+      "label": "Cairn 2e",
+      "game": "Cairn Second Edition",
+      "schema": "https://raw.githubusercontent.com/domfortunato/cairn-backgrounds-data/main/schema/background-2e.schema.json"
+    },
+    "barebones": {
+      "label": "Cairn Barebones",
+      "game": "Cairn Barebones Edition",
+      "rollDie": "d100",
+      "schema": "https://raw.githubusercontent.com/domfortunato/cairn-backgrounds-data/main/schema/background-barebones.schema.json"
+    },
+    "liminal-horror": {
+      "label": "Liminal Horror",
+      "game": "Liminal Horror",
+      "schema": "https://raw.githubusercontent.com/domfortunato/cairn-backgrounds-data/main/schema/background-liminal-horror.schema.json"
+    },
+    "glowburn-and-radscars": {
+      "label": "Glowburn and Radscars",
+      "game": "Glowburn and Radscars",
+      "rollDie": "d4",
+      "schema": "https://raw.githubusercontent.com/domfortunato/cairn-backgrounds-data/main/schema/background-glowburn-and-radscars.schema.json"
+    }
+  },
+  "sources": {
+    "backgrounds-for-cairn": {
+      "title": "Backgrounds for Cairn",
+      "kind": "2e",
+      "authors": [
+        "Gordon McCormick"
+      ],
+      "url": "https://magisterical.itch.io/backgrounds-for-cairn",
+      "support": [
+        {
+          "label": "itch.io: Backgrounds for Cairn (pay what you want)",
+          "url": "https://magisterical.itch.io/backgrounds-for-cairn"
+        }
+      ],
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "attribution": "Backgrounds for Cairn by Gordon McCormick, licensed CC BY-SA 4.0 (https://magisterical.itch.io/backgrounds-for-cairn)."
+    },
+    "cairn-2e": {
+      "title": "Cairn Second Edition",
+      "kind": "2e",
+      "authors": [
+        "Yochai Gal"
+      ],
+      "url": "https://cairnrpg.com/second-edition/",
+      "support": [
+        {
+          "label": "Cairn Store: Player's Guide, Second Edition",
+          "url": "https://store.cairnrpg.com/products/cairn-players-guide-second-edition"
+        },
+        {
+          "label": "Cairn Store: Warden's Guide, Second Edition",
+          "url": "https://store.cairnrpg.com/products/cairn-wardens-guide-second-edition"
+        },
+        {
+          "label": "Print copies and PDFs (all stores)",
+          "url": "https://cairnrpg.com/second-edition/print-copies/"
+        }
+      ],
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "attribution": "Cairn Second Edition by Yochai Gal, licensed CC BY-SA 4.0 (https://cairnrpg.com)."
+    },
+    "cairn-barebones": {
+      "title": "Cairn Barebones Edition",
+      "kind": "barebones",
+      "authors": [
+        "Yochai Gal"
+      ],
+      "url": "https://cairnrpg.com/barebones/",
+      "support": [
+        {
+          "label": "Cairn Store: Cairn Barebones Edition",
+          "url": "https://store.cairnrpg.com/products/cairn-barebones-edition"
+        },
+        {
+          "label": "DriveThruRPG: Cairn Barebones Edition",
+          "url": "https://www.drivethrurpg.com/en/product/554951/cairn-barebones-edition"
+        },
+        {
+          "label": "Print copies (all stores)",
+          "url": "https://cairnrpg.com/barebones/print/"
+        }
+      ],
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "attribution": "Cairn Barebones Edition by Yochai Gal, licensed CC BY-SA 4.0 (https://cairnrpg.com/barebones/)."
+    },
+    "glowburn-and-radscars": {
+      "title": "Glowburn and Radscars",
+      "kind": "glowburn-and-radscars",
+      "authors": [
+        "Darren Campbell"
+      ],
+      "url": "https://bread-wiz.itch.io/glowburn-and-radscars",
+      "support": [
+        {
+          "label": "itch.io: Glowburn and Radscars",
+          "url": "https://bread-wiz.itch.io/glowburn-and-radscars"
+        },
+        {
+          "label": "itch.io: bread-wiz (adventures and more)",
+          "url": "https://bread-wiz.itch.io/"
+        }
+      ],
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "attribution": "Glowburn and Radscars by Darren Campbell, licensed CC BY-SA 4.0 (https://bread-wiz.itch.io/glowburn-and-radscars)."
+    },
+    "liminal-horror-legacy": {
+      "title": "Liminal Horror Legacy Edition",
+      "kind": "liminal-horror",
+      "authors": [
+        "Goblin Archives"
+      ],
+      "url": "https://liminalhorrorrpg.com/srdv1/",
+      "support": [
+        {
+          "label": "itch.io: Goblin Archives",
+          "url": "https://goblinarchives.itch.io/"
+        },
+        {
+          "label": "itch.io: Liminal Horror Deluxe Edition",
+          "url": "https://goblinarchives.itch.io/liminal-horror-deluxe-edition"
+        }
+      ],
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "attribution": "Liminal Horror Legacy Edition by Goblin Archives, licensed CC BY-SA 4.0 (https://liminalhorrorrpg.com/srdv1/)."
+    },
+    "liminal-horror-srd-3": {
+      "title": "Liminal Horror System Reference Document v3.0",
+      "kind": "liminal-horror",
+      "authors": [
+        "Goblin Archives",
+        "Josh Domanski",
+        "Zach Hazard Vaupen",
+        "Jarrett Crader"
+      ],
+      "url": "https://liminalhorrorrpg.com/srd-one-page/",
+      "support": [
+        {
+          "label": "itch.io: Liminal Horror Deluxe Edition",
+          "url": "https://goblinarchives.itch.io/liminal-horror-deluxe-edition"
+        },
+        {
+          "label": "itch.io: Goblin Archives",
+          "url": "https://goblinarchives.itch.io/"
+        },
+        {
+          "label": "Space Penguin: Liminal Horror print copies",
+          "url": "https://spacepenguin.ink/collections/liminal-horror"
+        }
+      ],
+      "license": {
+        "id": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": "Liminal Horror System Reference Document v3.0 by the Liminal Horror Dev Team (Goblin Archives, Josh Domanski, Zach Hazard Vaupen, Jarrett Crader), licensed CC BY 4.0 (https://liminalhorrorrpg.com/srd-one-page/)."
+    }
+  },
+  "records": [
+    {
+      "kind": "2e",
+      "id": "aurifex",
+      "name": "Aurifex",
+      "source": "cairn-2e",
+      "keywords": [
+        "alchemy",
+        "artisan"
+      ],
+      "path": "2e/aurifex.json"
+    },
+    {
+      "kind": "2e",
+      "id": "barber-surgeon",
+      "name": "Barber-Surgeon",
+      "source": "cairn-2e",
+      "keywords": [
+        "healer"
+      ],
+      "path": "2e/barber-surgeon.json"
+    },
+    {
+      "kind": "2e",
+      "id": "beast-handler",
+      "name": "Beast Handler",
+      "source": "cairn-2e",
+      "keywords": [
+        "animal-handler",
+        "wilderness"
+      ],
+      "path": "2e/beast-handler.json"
+    },
+    {
+      "kind": "2e",
+      "id": "bonekeeper",
+      "name": "Bonekeeper",
+      "source": "cairn-2e",
+      "keywords": [
+        "death",
+        "religious"
+      ],
+      "path": "2e/bonekeeper.json"
+    },
+    {
+      "kind": "2e",
+      "id": "cleric",
+      "name": "Cleric",
+      "source": "backgrounds-for-cairn",
+      "keywords": [
+        "classic-class",
+        "religious"
+      ],
+      "path": "2e/cleric.json"
+    },
+    {
+      "kind": "2e",
+      "id": "cutpurse",
+      "name": "Cutpurse",
+      "source": "cairn-2e",
+      "keywords": [
+        "rogue",
+        "urban"
+      ],
+      "path": "2e/cutpurse.json"
+    },
+    {
+      "kind": "2e",
+      "id": "dwarf",
+      "name": "Dwarf",
+      "source": "backgrounds-for-cairn",
+      "keywords": [
+        "classic-class",
+        "non-human",
+        "underground"
+      ],
+      "path": "2e/dwarf.json"
+    },
+    {
+      "kind": "2e",
+      "id": "elf",
+      "name": "Elf",
+      "source": "backgrounds-for-cairn",
+      "keywords": [
+        "classic-class",
+        "non-human",
+        "wilderness"
+      ],
+      "path": "2e/elf.json"
+    },
+    {
+      "kind": "2e",
+      "id": "fieldwarden",
+      "name": "Fieldwarden",
+      "source": "cairn-2e",
+      "keywords": [
+        "martial",
+        "rural"
+      ],
+      "path": "2e/fieldwarden.json"
+    },
+    {
+      "kind": "2e",
+      "id": "fighter",
+      "name": "Fighter",
+      "source": "backgrounds-for-cairn",
+      "keywords": [
+        "classic-class",
+        "martial"
+      ],
+      "path": "2e/fighter.json"
+    },
+    {
+      "kind": "2e",
+      "id": "fletchwind",
+      "name": "Fletchwind",
+      "source": "cairn-2e",
+      "keywords": [
+        "hunter",
+        "martial"
+      ],
+      "path": "2e/fletchwind.json"
+    },
+    {
+      "kind": "2e",
+      "id": "foundling",
+      "name": "Foundling",
+      "source": "cairn-2e",
+      "keywords": [
+        "otherworldly"
+      ],
+      "path": "2e/foundling.json"
+    },
+    {
+      "kind": "2e",
+      "id": "fungal-forager",
+      "name": "Fungal Forager",
+      "source": "cairn-2e",
+      "keywords": [
+        "underground"
+      ],
+      "path": "2e/fungal-forager.json"
+    },
+    {
+      "kind": "2e",
+      "id": "greenwise",
+      "name": "Greenwise",
+      "source": "cairn-2e",
+      "keywords": [
+        "scholar",
+        "wilderness"
+      ],
+      "path": "2e/greenwise.json"
+    },
+    {
+      "kind": "2e",
+      "id": "half-witch",
+      "name": "Half Witch",
+      "source": "cairn-2e",
+      "keywords": [
+        "otherworldly",
+        "spellcaster"
+      ],
+      "path": "2e/half-witch.json"
+    },
+    {
+      "kind": "2e",
+      "id": "halfling",
+      "name": "Halfling",
+      "source": "backgrounds-for-cairn",
+      "keywords": [
+        "classic-class",
+        "non-human"
+      ],
+      "path": "2e/halfling.json"
+    },
+    {
+      "kind": "2e",
+      "id": "hexenbane",
+      "name": "Hexenbane",
+      "source": "cairn-2e",
+      "keywords": [
+        "martial",
+        "religious"
+      ],
+      "path": "2e/hexenbane.json"
+    },
+    {
+      "kind": "2e",
+      "id": "jongleur",
+      "name": "Jongleur",
+      "source": "cairn-2e",
+      "keywords": [
+        "entertainer"
+      ],
+      "path": "2e/jongleur.json"
+    },
+    {
+      "kind": "2e",
+      "id": "kettlewright",
+      "name": "Kettlewright",
+      "source": "cairn-2e",
+      "keywords": [
+        "artisan"
+      ],
+      "path": "2e/kettlewright.json"
+    },
+    {
+      "kind": "2e",
+      "id": "magic-user",
+      "name": "Magic-User",
+      "source": "backgrounds-for-cairn",
+      "keywords": [
+        "classic-class",
+        "scholar",
+        "spellcaster"
+      ],
+      "path": "2e/magic-user.json"
+    },
+    {
+      "kind": "2e",
+      "id": "marchguard",
+      "name": "Marchguard",
+      "source": "cairn-2e",
+      "keywords": [
+        "authority",
+        "martial"
+      ],
+      "path": "2e/marchguard.json"
+    },
+    {
+      "kind": "2e",
+      "id": "mountebank",
+      "name": "Mountebank",
+      "source": "cairn-2e",
+      "keywords": [
+        "entertainer",
+        "rogue"
+      ],
+      "path": "2e/mountebank.json"
+    },
+    {
+      "kind": "2e",
+      "id": "outrider",
+      "name": "Outrider",
+      "source": "cairn-2e",
+      "keywords": [
+        "animal-handler",
+        "martial",
+        "wayfarer"
+      ],
+      "path": "2e/outrider.json"
+    },
+    {
+      "kind": "2e",
+      "id": "prowler",
+      "name": "Prowler",
+      "source": "cairn-2e",
+      "keywords": [
+        "hunter",
+        "wilderness"
+      ],
+      "path": "2e/prowler.json"
+    },
+    {
+      "kind": "2e",
+      "id": "rill-runner",
+      "name": "Rill Runner",
+      "source": "cairn-2e",
+      "keywords": [
+        "entertainer",
+        "waterborne",
+        "wayfarer"
+      ],
+      "path": "2e/rill-runner.json"
+    },
+    {
+      "kind": "2e",
+      "id": "scrivener",
+      "name": "Scrivener",
+      "source": "cairn-2e",
+      "keywords": [
+        "scholar"
+      ],
+      "path": "2e/scrivener.json"
+    },
+    {
+      "kind": "2e",
+      "id": "thief",
+      "name": "Thief",
+      "source": "backgrounds-for-cairn",
+      "keywords": [
+        "classic-class",
+        "rogue"
+      ],
+      "path": "2e/thief.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "acolyte",
+      "name": "Acolyte",
+      "source": "cairn-barebones",
+      "keywords": [
+        "religious",
+        "spellcaster"
+      ],
+      "path": "barebones/acolyte.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "acrobat",
+      "name": "Acrobat",
+      "source": "cairn-barebones",
+      "keywords": [
+        "entertainer"
+      ],
+      "path": "barebones/acrobat.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "alchemist",
+      "name": "Alchemist",
+      "source": "cairn-barebones",
+      "keywords": [
+        "alchemy",
+        "scholar"
+      ],
+      "path": "barebones/alchemist.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "apothecary",
+      "name": "Apothecary",
+      "source": "cairn-barebones",
+      "keywords": [
+        "alchemy",
+        "healer"
+      ],
+      "path": "barebones/apothecary.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "assassin",
+      "name": "Assassin",
+      "source": "cairn-barebones",
+      "keywords": [
+        "death",
+        "rogue"
+      ],
+      "path": "barebones/assassin.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "astrologer",
+      "name": "Astrologer",
+      "source": "cairn-barebones",
+      "keywords": [
+        "scholar"
+      ],
+      "path": "barebones/astrologer.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "baker",
+      "name": "Baker",
+      "source": "cairn-barebones",
+      "keywords": [
+        "artisan"
+      ],
+      "path": "barebones/baker.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "barber-surgeon",
+      "name": "Barber-Surgeon",
+      "source": "cairn-barebones",
+      "keywords": [
+        "healer"
+      ],
+      "path": "barebones/barber-surgeon.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "barkeep",
+      "name": "Barkeep",
+      "source": "cairn-barebones",
+      "keywords": [
+        "merchant",
+        "urban"
+      ],
+      "path": "barebones/barkeep.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "beadle",
+      "name": "Beadle",
+      "source": "cairn-barebones",
+      "keywords": [
+        "authority"
+      ],
+      "path": "barebones/beadle.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "beekeeper",
+      "name": "Beekeeper",
+      "source": "cairn-barebones",
+      "keywords": [
+        "animal-handler",
+        "rural"
+      ],
+      "path": "barebones/beekeeper.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "bell-ringer",
+      "name": "Bell Ringer",
+      "source": "cairn-barebones",
+      "keywords": [
+        "labourer"
+      ],
+      "path": "barebones/bell-ringer.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "bird-keeper",
+      "name": "Bird Keeper",
+      "source": "cairn-barebones",
+      "keywords": [
+        "animal-handler"
+      ],
+      "path": "barebones/bird-keeper.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "blacksmith",
+      "name": "Blacksmith",
+      "source": "cairn-barebones",
+      "keywords": [
+        "artisan"
+      ],
+      "path": "barebones/blacksmith.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "bookbinder",
+      "name": "Bookbinder",
+      "source": "cairn-barebones",
+      "keywords": [
+        "artisan"
+      ],
+      "path": "barebones/bookbinder.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "bounty-hunter",
+      "name": "Bounty Hunter",
+      "source": "cairn-barebones",
+      "keywords": [
+        "hunter",
+        "martial"
+      ],
+      "path": "barebones/bounty-hunter.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "butcher",
+      "name": "Butcher",
+      "source": "cairn-barebones",
+      "keywords": [
+        "artisan"
+      ],
+      "path": "barebones/butcher.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "carpenter",
+      "name": "Carpenter",
+      "source": "cairn-barebones",
+      "keywords": [
+        "artisan"
+      ],
+      "path": "barebones/carpenter.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "cartographer",
+      "name": "Cartographer",
+      "source": "cairn-barebones",
+      "keywords": [
+        "scholar",
+        "wayfarer"
+      ],
+      "path": "barebones/cartographer.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "cartwright",
+      "name": "Cartwright",
+      "source": "cairn-barebones",
+      "keywords": [
+        "artisan"
+      ],
+      "path": "barebones/cartwright.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "chandler",
+      "name": "Chandler",
+      "source": "cairn-barebones",
+      "keywords": [
+        "artisan"
+      ],
+      "path": "barebones/chandler.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "charlatan",
+      "name": "Charlatan",
+      "source": "cairn-barebones",
+      "keywords": [
+        "entertainer",
+        "rogue"
+      ],
+      "path": "barebones/charlatan.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "chimney-sweep",
+      "name": "Chimney Sweep",
+      "source": "cairn-barebones",
+      "keywords": [
+        "labourer",
+        "urban"
+      ],
+      "path": "barebones/chimney-sweep.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "clockmaker",
+      "name": "Clockmaker",
+      "source": "cairn-barebones",
+      "keywords": [
+        "artisan"
+      ],
+      "path": "barebones/clockmaker.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "cobbler",
+      "name": "Cobbler",
+      "source": "cairn-barebones",
+      "keywords": [
+        "artisan"
+      ],
+      "path": "barebones/cobbler.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "cook",
+      "name": "Cook",
+      "source": "cairn-barebones",
+      "keywords": [
+        "artisan"
+      ],
+      "path": "barebones/cook.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "cooper",
+      "name": "Cooper",
+      "source": "cairn-barebones",
+      "keywords": [
+        "artisan"
+      ],
+      "path": "barebones/cooper.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "courier",
+      "name": "Courier",
+      "source": "cairn-barebones",
+      "keywords": [
+        "wayfarer"
+      ],
+      "path": "barebones/courier.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "crypt-custodian",
+      "name": "Crypt Custodian",
+      "source": "cairn-barebones",
+      "keywords": [
+        "death",
+        "religious"
+      ],
+      "path": "barebones/crypt-custodian.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "cultist",
+      "name": "Cultist",
+      "source": "cairn-barebones",
+      "keywords": [
+        "religious",
+        "spellcaster"
+      ],
+      "path": "barebones/cultist.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "demolitionist",
+      "name": "Demolitionist",
+      "source": "cairn-barebones",
+      "keywords": [
+        "alchemy",
+        "labourer"
+      ],
+      "path": "barebones/demolitionist.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "dowser",
+      "name": "Dowser",
+      "source": "cairn-barebones",
+      "keywords": [
+        "rural"
+      ],
+      "path": "barebones/dowser.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "duelist",
+      "name": "Duelist",
+      "source": "cairn-barebones",
+      "keywords": [
+        "martial"
+      ],
+      "path": "barebones/duelist.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "entertainer",
+      "name": "Entertainer",
+      "source": "cairn-barebones",
+      "keywords": [
+        "entertainer"
+      ],
+      "path": "barebones/entertainer.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "executioner",
+      "name": "Executioner",
+      "source": "cairn-barebones",
+      "keywords": [
+        "authority",
+        "death"
+      ],
+      "path": "barebones/executioner.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "falconer",
+      "name": "Falconer",
+      "source": "cairn-barebones",
+      "keywords": [
+        "animal-handler",
+        "hunter"
+      ],
+      "path": "barebones/falconer.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "farmer",
+      "name": "Farmer",
+      "source": "cairn-barebones",
+      "keywords": [
+        "labourer",
+        "rural"
+      ],
+      "path": "barebones/farmer.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "fence",
+      "name": "Fence",
+      "source": "cairn-barebones",
+      "keywords": [
+        "merchant",
+        "rogue"
+      ],
+      "path": "barebones/fence.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "fisher",
+      "name": "Fisher",
+      "source": "cairn-barebones",
+      "keywords": [
+        "labourer",
+        "waterborne"
+      ],
+      "path": "barebones/fisher.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "fletcher",
+      "name": "Fletcher",
+      "source": "cairn-barebones",
+      "keywords": [
+        "artisan"
+      ],
+      "path": "barebones/fletcher.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "gambler",
+      "name": "Gambler",
+      "source": "cairn-barebones",
+      "keywords": [
+        "rogue"
+      ],
+      "path": "barebones/gambler.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "gardener",
+      "name": "Gardener",
+      "source": "cairn-barebones",
+      "keywords": [
+        "labourer",
+        "rural"
+      ],
+      "path": "barebones/gardener.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "glassblower",
+      "name": "Glassblower",
+      "source": "cairn-barebones",
+      "keywords": [
+        "artisan"
+      ],
+      "path": "barebones/glassblower.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "gong-farmer",
+      "name": "Gong Farmer",
+      "source": "cairn-barebones",
+      "keywords": [
+        "labourer",
+        "urban"
+      ],
+      "path": "barebones/gong-farmer.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "gravedigger",
+      "name": "Gravedigger",
+      "source": "cairn-barebones",
+      "keywords": [
+        "death",
+        "labourer"
+      ],
+      "path": "barebones/gravedigger.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "guard",
+      "name": "Guard",
+      "source": "cairn-barebones",
+      "keywords": [
+        "authority",
+        "martial"
+      ],
+      "path": "barebones/guard.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "herald",
+      "name": "Herald",
+      "source": "cairn-barebones",
+      "keywords": [
+        "authority"
+      ],
+      "path": "barebones/herald.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "herbalist",
+      "name": "Herbalist",
+      "source": "cairn-barebones",
+      "keywords": [
+        "healer",
+        "wilderness"
+      ],
+      "path": "barebones/herbalist.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "hermit",
+      "name": "Hermit",
+      "source": "cairn-barebones",
+      "keywords": [
+        "wilderness"
+      ],
+      "path": "barebones/hermit.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "highway-robber",
+      "name": "Highway Robber",
+      "source": "cairn-barebones",
+      "keywords": [
+        "rogue",
+        "wayfarer"
+      ],
+      "path": "barebones/highway-robber.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "hunter",
+      "name": "Hunter",
+      "source": "cairn-barebones",
+      "keywords": [
+        "hunter",
+        "wilderness"
+      ],
+      "path": "barebones/hunter.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "illusionist",
+      "name": "Illusionist",
+      "source": "cairn-barebones",
+      "keywords": [
+        "entertainer"
+      ],
+      "path": "barebones/illusionist.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "innkeeper",
+      "name": "Innkeeper",
+      "source": "cairn-barebones",
+      "keywords": [
+        "merchant"
+      ],
+      "path": "barebones/innkeeper.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "jailer",
+      "name": "Jailer",
+      "source": "cairn-barebones",
+      "keywords": [
+        "authority"
+      ],
+      "path": "barebones/jailer.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "jester",
+      "name": "Jester",
+      "source": "cairn-barebones",
+      "keywords": [
+        "entertainer"
+      ],
+      "path": "barebones/jester.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "jeweler",
+      "name": "Jeweler",
+      "source": "cairn-barebones",
+      "keywords": [
+        "artisan"
+      ],
+      "path": "barebones/jeweler.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "knight",
+      "name": "Knight",
+      "source": "cairn-barebones",
+      "keywords": [
+        "martial"
+      ],
+      "path": "barebones/knight.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "lamplighter",
+      "name": "Lamplighter",
+      "source": "cairn-barebones",
+      "keywords": [
+        "labourer",
+        "urban"
+      ],
+      "path": "barebones/lamplighter.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "leech-collector",
+      "name": "Leech Collector",
+      "source": "cairn-barebones",
+      "keywords": [
+        "labourer"
+      ],
+      "path": "barebones/leech-collector.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "librarian",
+      "name": "Librarian",
+      "source": "cairn-barebones",
+      "keywords": [
+        "scholar",
+        "spellcaster"
+      ],
+      "path": "barebones/librarian.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "locksmith",
+      "name": "Locksmith",
+      "source": "cairn-barebones",
+      "keywords": [
+        "artisan",
+        "urban"
+      ],
+      "path": "barebones/locksmith.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "lumberjack",
+      "name": "Lumberjack",
+      "source": "cairn-barebones",
+      "keywords": [
+        "labourer",
+        "wilderness"
+      ],
+      "path": "barebones/lumberjack.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "mason",
+      "name": "Mason",
+      "source": "cairn-barebones",
+      "keywords": [
+        "artisan"
+      ],
+      "path": "barebones/mason.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "merchant",
+      "name": "Merchant",
+      "source": "cairn-barebones",
+      "keywords": [
+        "merchant"
+      ],
+      "path": "barebones/merchant.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "miller",
+      "name": "Miller",
+      "source": "cairn-barebones",
+      "keywords": [
+        "labourer",
+        "rural"
+      ],
+      "path": "barebones/miller.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "miner",
+      "name": "Miner",
+      "source": "cairn-barebones",
+      "keywords": [
+        "labourer",
+        "underground"
+      ],
+      "path": "barebones/miner.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "monk",
+      "name": "Monk",
+      "source": "cairn-barebones",
+      "keywords": [
+        "religious"
+      ],
+      "path": "barebones/monk.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "musician",
+      "name": "Musician",
+      "source": "cairn-barebones",
+      "keywords": [
+        "entertainer"
+      ],
+      "path": "barebones/musician.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "naturalist",
+      "name": "Naturalist",
+      "source": "cairn-barebones",
+      "keywords": [
+        "scholar",
+        "wilderness"
+      ],
+      "path": "barebones/naturalist.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "navigator",
+      "name": "Navigator",
+      "source": "cairn-barebones",
+      "keywords": [
+        "waterborne",
+        "wayfarer"
+      ],
+      "path": "barebones/navigator.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "oil-collector",
+      "name": "Oil Collector",
+      "source": "cairn-barebones",
+      "keywords": [
+        "labourer"
+      ],
+      "path": "barebones/oil-collector.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "painter",
+      "name": "Painter",
+      "source": "cairn-barebones",
+      "keywords": [
+        "artisan"
+      ],
+      "path": "barebones/painter.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "peddler",
+      "name": "Peddler",
+      "source": "cairn-barebones",
+      "keywords": [
+        "merchant",
+        "wayfarer"
+      ],
+      "path": "barebones/peddler.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "philosopher",
+      "name": "Philosopher",
+      "source": "cairn-barebones",
+      "keywords": [
+        "scholar"
+      ],
+      "path": "barebones/philosopher.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "physician",
+      "name": "Physician",
+      "source": "cairn-barebones",
+      "keywords": [
+        "healer"
+      ],
+      "path": "barebones/physician.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "pilgrim",
+      "name": "Pilgrim",
+      "source": "cairn-barebones",
+      "keywords": [
+        "religious",
+        "wayfarer"
+      ],
+      "path": "barebones/pilgrim.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "potter",
+      "name": "Potter",
+      "source": "cairn-barebones",
+      "keywords": [
+        "artisan"
+      ],
+      "path": "barebones/potter.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "priest",
+      "name": "Priest",
+      "source": "cairn-barebones",
+      "keywords": [
+        "religious"
+      ],
+      "path": "barebones/priest.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "prospector",
+      "name": "Prospector",
+      "source": "cairn-barebones",
+      "keywords": [
+        "underground",
+        "wilderness"
+      ],
+      "path": "barebones/prospector.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "rat-catcher",
+      "name": "Rat Catcher",
+      "source": "cairn-barebones",
+      "keywords": [
+        "labourer",
+        "urban"
+      ],
+      "path": "barebones/rat-catcher.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "sailor",
+      "name": "Sailor",
+      "source": "cairn-barebones",
+      "keywords": [
+        "waterborne",
+        "wayfarer"
+      ],
+      "path": "barebones/sailor.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "scribe",
+      "name": "Scribe",
+      "source": "cairn-barebones",
+      "keywords": [
+        "scholar"
+      ],
+      "path": "barebones/scribe.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "shepherd",
+      "name": "Shepherd",
+      "source": "cairn-barebones",
+      "keywords": [
+        "animal-handler",
+        "rural"
+      ],
+      "path": "barebones/shepherd.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "smuggler",
+      "name": "Smuggler",
+      "source": "cairn-barebones",
+      "keywords": [
+        "rogue"
+      ],
+      "path": "barebones/smuggler.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "soldier",
+      "name": "Soldier",
+      "source": "cairn-barebones",
+      "keywords": [
+        "martial"
+      ],
+      "path": "barebones/soldier.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "spy",
+      "name": "Spy",
+      "source": "cairn-barebones",
+      "keywords": [
+        "rogue"
+      ],
+      "path": "barebones/spy.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "stablehand",
+      "name": "Stablehand",
+      "source": "cairn-barebones",
+      "keywords": [
+        "animal-handler",
+        "labourer"
+      ],
+      "path": "barebones/stablehand.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "street-preacher",
+      "name": "Street Preacher",
+      "source": "cairn-barebones",
+      "keywords": [
+        "religious",
+        "spellcaster",
+        "urban"
+      ],
+      "path": "barebones/street-preacher.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "tailor",
+      "name": "Tailor",
+      "source": "cairn-barebones",
+      "keywords": [
+        "artisan"
+      ],
+      "path": "barebones/tailor.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "tanner",
+      "name": "Tanner",
+      "source": "cairn-barebones",
+      "keywords": [
+        "artisan"
+      ],
+      "path": "barebones/tanner.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "tax-collector",
+      "name": "Tax Collector",
+      "source": "cairn-barebones",
+      "keywords": [
+        "authority"
+      ],
+      "path": "barebones/tax-collector.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "thief",
+      "name": "Thief",
+      "source": "cairn-barebones",
+      "keywords": [
+        "rogue",
+        "urban"
+      ],
+      "path": "barebones/thief.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "tinker",
+      "name": "Tinker",
+      "source": "cairn-barebones",
+      "keywords": [
+        "artisan",
+        "wayfarer"
+      ],
+      "path": "barebones/tinker.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "toll-keeper",
+      "name": "Toll Keeper",
+      "source": "cairn-barebones",
+      "keywords": [
+        "authority"
+      ],
+      "path": "barebones/toll-keeper.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "toymaker",
+      "name": "Toymaker",
+      "source": "cairn-barebones",
+      "keywords": [
+        "artisan"
+      ],
+      "path": "barebones/toymaker.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "vagabond",
+      "name": "Vagabond",
+      "source": "cairn-barebones",
+      "keywords": [
+        "wayfarer"
+      ],
+      "path": "barebones/vagabond.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "vintner",
+      "name": "Vintner",
+      "source": "cairn-barebones",
+      "keywords": [
+        "artisan",
+        "rural"
+      ],
+      "path": "barebones/vintner.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "weaver",
+      "name": "Weaver",
+      "source": "cairn-barebones",
+      "keywords": [
+        "artisan"
+      ],
+      "path": "barebones/weaver.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "witch",
+      "name": "Witch",
+      "source": "cairn-barebones",
+      "keywords": [
+        "spellcaster"
+      ],
+      "path": "barebones/witch.json"
+    },
+    {
+      "kind": "barebones",
+      "id": "witchfinder",
+      "name": "Witchfinder",
+      "source": "cairn-barebones",
+      "keywords": [
+        "hunter",
+        "spellcaster"
+      ],
+      "path": "barebones/witchfinder.json"
+    },
+    {
+      "kind": "liminal-horror",
+      "id": "actor",
+      "name": "Actor",
+      "source": "liminal-horror-srd-3",
+      "keywords": [
+        "entertainer"
+      ],
+      "path": "liminal-horror/actor.json"
+    },
+    {
+      "kind": "liminal-horror",
+      "id": "administrative-assistant",
+      "name": "Administrative Assistant",
+      "source": "liminal-horror-srd-3",
+      "keywords": [
+        "professional"
+      ],
+      "path": "liminal-horror/administrative-assistant.json"
+    },
+    {
+      "kind": "liminal-horror",
+      "id": "anonymous-author",
+      "name": "Anonymous Author",
+      "source": "liminal-horror-srd-3",
+      "keywords": [
+        "creative",
+        "online",
+        "service-worker"
+      ],
+      "path": "liminal-horror/anonymous-author.json"
+    },
+    {
+      "kind": "liminal-horror",
+      "id": "artist",
+      "name": "Artist",
+      "source": "liminal-horror-srd-3",
+      "keywords": [
+        "creative"
+      ],
+      "path": "liminal-horror/artist.json"
+    },
+    {
+      "kind": "liminal-horror",
+      "id": "athlete",
+      "name": "Athlete",
+      "source": "liminal-horror-srd-3",
+      "keywords": [
+        "athletic"
+      ],
+      "path": "liminal-horror/athlete.json"
+    },
+    {
+      "kind": "liminal-horror",
+      "id": "bartender",
+      "name": "Bartender",
+      "source": "liminal-horror-srd-3",
+      "keywords": [
+        "service-worker"
+      ],
+      "path": "liminal-horror/bartender.json"
+    },
+    {
+      "kind": "liminal-horror",
+      "id": "bewitched",
+      "name": "Bewitched",
+      "source": "liminal-horror-srd-3",
+      "keywords": [
+        "scholar",
+        "spellcaster"
+      ],
+      "path": "liminal-horror/bewitched.json"
+    },
+    {
+      "kind": "liminal-horror",
+      "id": "bicycle-courier",
+      "name": "Bicycle Courier",
+      "source": "liminal-horror-srd-3",
+      "keywords": [
+        "urban",
+        "wayfarer"
+      ],
+      "path": "liminal-horror/bicycle-courier.json"
+    },
+    {
+      "kind": "liminal-horror",
+      "id": "bookworm",
+      "name": "Bookworm",
+      "source": "liminal-horror-srd-3",
+      "keywords": [
+        "scholar"
+      ],
+      "path": "liminal-horror/bookworm.json"
+    },
+    {
+      "kind": "liminal-horror",
+      "id": "bus-driver",
+      "name": "Bus Driver",
+      "source": "liminal-horror-srd-3",
+      "keywords": [
+        "wayfarer"
+      ],
+      "path": "liminal-horror/bus-driver.json"
+    },
+    {
+      "kind": "liminal-horror",
+      "id": "chosen-one",
+      "name": "Chosen One",
+      "source": "liminal-horror-srd-3",
+      "keywords": [
+        "otherworldly",
+        "religious"
+      ],
+      "path": "liminal-horror/chosen-one.json"
+    },
+    {
+      "kind": "liminal-horror",
+      "id": "class-clown",
+      "name": "Class Clown",
+      "source": "liminal-horror-srd-3",
+      "path": "liminal-horror/class-clown.json"
+    },
+    {
+      "kind": "liminal-horror",
+      "id": "contractor",
+      "name": "Contractor",
+      "source": "liminal-horror-srd-3",
+      "keywords": [
+        "artisan"
+      ],
+      "path": "liminal-horror/contractor.json"
+    },
+    {
+      "kind": "liminal-horror",
+      "id": "emergency-medical-technician-emt",
+      "name": "Emergency Medical Technician (EMT)",
+      "source": "liminal-horror-srd-3",
+      "keywords": [
+        "first-responder",
+        "healer"
+      ],
+      "path": "liminal-horror/emergency-medical-technician-emt.json"
+    },
+    {
+      "kind": "liminal-horror",
+      "id": "engineer",
+      "name": "Engineer",
+      "source": "liminal-horror-srd-3",
+      "keywords": [
+        "professional"
+      ],
+      "path": "liminal-horror/engineer.json"
+    },
+    {
+      "kind": "liminal-horror",
+      "id": "factory-worker",
+      "name": "Factory Worker",
+      "source": "liminal-horror-srd-3",
+      "keywords": [
+        "labourer"
+      ],
+      "path": "liminal-horror/factory-worker.json"
+    },
+    {
+      "kind": "liminal-horror",
+      "id": "final-girl",
+      "name": "Final Girl",
+      "source": "liminal-horror-srd-3",
+      "keywords": [
+        "survivor"
+      ],
+      "path": "liminal-horror/final-girl.json"
+    },
+    {
+      "kind": "liminal-horror",
+      "id": "funnel-actor",
+      "name": "Actor",
+      "source": "liminal-horror-srd-3",
+      "keywords": [
+        "entertainer"
+      ],
+      "path": "liminal-horror/funnel-actor.json"
+    },
+    {
+      "kind": "liminal-horror",
+      "id": "funnel-artist",
+      "name": "Artist",
+      "source": "liminal-horror-srd-3",
+      "keywords": [
+        "creative"
+      ],
+      "path": "liminal-horror/funnel-artist.json"
+    },
+    {
+      "kind": "liminal-horror",
+      "id": "funnel-athlete",
+      "name": "Athlete",
+      "source": "liminal-horror-srd-3",
+      "keywords": [
+        "athletic"
+      ],
+      "path": "liminal-horror/funnel-athlete.json"
+    },
+    {
+      "kind": "liminal-horror",
+      "id": "funnel-author",
+      "name": "Author",
+      "source": "liminal-horror-srd-3",
+      "keywords": [
+        "creative"
+      ],
+      "path": "liminal-horror/funnel-author.json"
+    },
+    {
+      "kind": "liminal-horror",
+      "id": "funnel-contractor",
+      "name": "Contractor",
+      "source": "liminal-horror-srd-3",
+      "keywords": [
+        "artisan"
+      ],
+      "path": "liminal-horror/funnel-contractor.json"
+    },
+    {
+      "kind": "liminal-horror",
+      "id": "funnel-cook",
+      "name": "Cook",
+      "source": "liminal-horror-srd-3",
+      "keywords": [
+        "artisan",
+        "service-worker"
+      ],
+      "path": "liminal-horror/funnel-cook.json"
+    },
+    {
+      "kind": "liminal-horror",
+      "id": "funnel-criminal",
+      "name": "Criminal",
+      "source": "liminal-horror-srd-3",
+      "keywords": [
+        "rogue"
+      ],
+      "path": "liminal-horror/funnel-criminal.json"
+    },
+    {
+      "kind": "liminal-horror",
+      "id": "funnel-drifter",
+      "name": "Drifter",
+      "source": "liminal-horror-srd-3",
+      "keywords": [
+        "wayfarer"
+      ],
+      "path": "liminal-horror/funnel-drifter.json"
+    },
+    {
+      "kind": "liminal-horror",
+      "id": "funnel-emt",
+      "name": "EMT",
+      "source": "liminal-horror-srd-3",
+      "keywords": [
+        "first-responder",
+        "healer"
+      ],
+      "path": "liminal-horror/funnel-emt.json"
+    },
+    {
+      "kind": "liminal-horror",
+      "id": "funnel-gig-worker",
+      "name": "Gig-worker",
+      "source": "liminal-horror-srd-3",
+      "keywords": [
+        "service-worker",
+        "wayfarer"
+      ],
+      "path": "liminal-horror/funnel-gig-worker.json"
+    },
+    {
+      "kind": "liminal-horror",
+      "id": "funnel-hospitality",
+      "name": "Hospitality",
+      "source": "liminal-horror-srd-3",
+      "keywords": [
+        "service-worker"
+      ],
+      "path": "liminal-horror/funnel-hospitality.json"
+    },
+    {
+      "kind": "liminal-horror",
+      "id": "funnel-journalist",
+      "name": "Journalist",
+      "source": "liminal-horror-srd-3",
+      "keywords": [
+        "investigator"
+      ],
+      "path": "liminal-horror/funnel-journalist.json"
+    },
+    {
+      "kind": "liminal-horror",
+      "id": "funnel-lawyer",
+      "name": "Lawyer",
+      "source": "liminal-horror-srd-3",
+      "keywords": [
+        "professional"
+      ],
+      "path": "liminal-horror/funnel-lawyer.json"
+    },
+    {
+      "kind": "liminal-horror",
+      "id": "funnel-musician",
+      "name": "Musician",
+      "source": "liminal-horror-srd-3",
+      "keywords": [
+        "entertainer"
+      ],
+      "path": "liminal-horror/funnel-musician.json"
+    },
+    {
+      "kind": "liminal-horror",
+      "id": "funnel-private-eye",
+      "name": "Private Eye",
+      "source": "liminal-horror-srd-3",
+      "keywords": [
+        "investigator"
+      ],
+      "path": "liminal-horror/funnel-private-eye.json"
+    },
+    {
+      "kind": "liminal-horror",
+      "id": "funnel-skater",
+      "name": "Skater",
+      "source": "liminal-horror-srd-3",
+      "keywords": [
+        "athletic"
+      ],
+      "path": "liminal-horror/funnel-skater.json"
+    },
+    {
+      "kind": "liminal-horror",
+      "id": "funnel-social-work",
+      "name": "Social Work",
+      "source": "liminal-horror-srd-3",
+      "keywords": [
+        "professional"
+      ],
+      "path": "liminal-horror/funnel-social-work.json"
+    },
+    {
+      "kind": "liminal-horror",
+      "id": "funnel-store-clerk",
+      "name": "Store Clerk",
+      "source": "liminal-horror-srd-3",
+      "keywords": [
+        "service-worker"
+      ],
+      "path": "liminal-horror/funnel-store-clerk.json"
+    },
+    {
+      "kind": "liminal-horror",
+      "id": "funnel-therapist",
+      "name": "Therapist",
+      "source": "liminal-horror-srd-3",
+      "keywords": [
+        "professional"
+      ],
+      "path": "liminal-horror/funnel-therapist.json"
+    },
+    {
+      "kind": "liminal-horror",
+      "id": "funnel-very-online",
+      "name": "Very Online",
+      "source": "liminal-horror-srd-3",
+      "keywords": [
+        "online"
+      ],
+      "path": "liminal-horror/funnel-very-online.json"
+    },
+    {
+      "kind": "liminal-horror",
+      "id": "garbage-collector",
+      "name": "Garbage Collector",
+      "source": "liminal-horror-srd-3",
+      "keywords": [
+        "labourer"
+      ],
+      "path": "liminal-horror/garbage-collector.json"
+    },
+    {
+      "kind": "liminal-horror",
+      "id": "keyboard-warrior",
+      "name": "Keyboard Warrior",
+      "source": "liminal-horror-srd-3",
+      "keywords": [
+        "online"
+      ],
+      "path": "liminal-horror/keyboard-warrior.json"
+    },
+    {
+      "kind": "liminal-horror",
+      "id": "mechanic",
+      "name": "Mechanic",
+      "source": "liminal-horror-srd-3",
+      "keywords": [
+        "artisan"
+      ],
+      "path": "liminal-horror/mechanic.json"
+    },
+    {
+      "kind": "liminal-horror",
+      "id": "resonance",
+      "name": "Resonance",
+      "source": "liminal-horror-srd-3",
+      "keywords": [
+        "otherworldly"
+      ],
+      "path": "liminal-horror/resonance.json"
+    },
+    {
+      "kind": "liminal-horror",
+      "id": "skater",
+      "name": "Skater",
+      "source": "liminal-horror-srd-3",
+      "keywords": [
+        "athletic"
+      ],
+      "path": "liminal-horror/skater.json"
+    },
+    {
+      "kind": "liminal-horror",
+      "id": "social-worker",
+      "name": "Social Worker",
+      "source": "liminal-horror-srd-3",
+      "keywords": [
+        "professional"
+      ],
+      "path": "liminal-horror/social-worker.json"
+    },
+    {
+      "kind": "liminal-horror",
+      "id": "store-clerk",
+      "name": "Store Clerk",
+      "source": "liminal-horror-srd-3",
+      "keywords": [
+        "service-worker"
+      ],
+      "path": "liminal-horror/store-clerk.json"
+    },
+    {
+      "kind": "liminal-horror",
+      "id": "tastemaker",
+      "name": "Tastemaker",
+      "source": "liminal-horror-srd-3",
+      "keywords": [
+        "creative",
+        "online"
+      ],
+      "path": "liminal-horror/tastemaker.json"
+    },
+    {
+      "kind": "liminal-horror",
+      "id": "teacher",
+      "name": "Teacher",
+      "source": "liminal-horror-srd-3",
+      "keywords": [
+        "scholar"
+      ],
+      "path": "liminal-horror/teacher.json"
+    },
+    {
+      "kind": "liminal-horror",
+      "id": "therapist",
+      "name": "Therapist",
+      "source": "liminal-horror-srd-3",
+      "keywords": [
+        "professional"
+      ],
+      "path": "liminal-horror/therapist.json"
+    },
+    {
+      "kind": "liminal-horror",
+      "id": "too-old",
+      "name": "Too Old",
+      "source": "liminal-horror-srd-3",
+      "keywords": [
+        "hunter",
+        "survivor"
+      ],
+      "path": "liminal-horror/too-old.json"
+    },
+    {
+      "kind": "liminal-horror",
+      "id": "true-crime",
+      "name": "True Crime",
+      "source": "liminal-horror-srd-3",
+      "keywords": [
+        "investigator",
+        "online"
+      ],
+      "path": "liminal-horror/true-crime.json"
+    },
+    {
+      "kind": "liminal-horror",
+      "id": "volunteer-firefighter",
+      "name": "Volunteer Firefighter",
+      "source": "liminal-horror-srd-3",
+      "keywords": [
+        "first-responder"
+      ],
+      "path": "liminal-horror/volunteer-firefighter.json"
+    },
+    {
+      "kind": "liminal-horror",
+      "id": "without-a-trace",
+      "name": "Without a Trace",
+      "source": "liminal-horror-srd-3",
+      "keywords": [
+        "investigator",
+        "survivor"
+      ],
+      "path": "liminal-horror/without-a-trace.json"
+    },
+    {
+      "kind": "liminal-horror",
+      "id": "writers-retreat",
+      "name": "Writers Retreat",
+      "source": "liminal-horror-srd-3",
+      "keywords": [
+        "creative"
+      ],
+      "path": "liminal-horror/writers-retreat.json"
+    },
+    {
+      "kind": "table",
+      "id": "barebones-additional-gear",
+      "name": "Additional Gear",
+      "source": "cairn-barebones",
+      "tableKind": "barebones",
+      "path": "tables/barebones-additional-gear.json"
+    },
+    {
+      "kind": "table",
+      "id": "barebones-armor",
+      "name": "Armor",
+      "source": "cairn-barebones",
+      "tableKind": "barebones",
+      "path": "tables/barebones-armor.json"
+    },
+    {
+      "kind": "table",
+      "id": "barebones-weapons",
+      "name": "Weapons",
+      "source": "cairn-barebones",
+      "tableKind": "barebones",
+      "path": "tables/barebones-weapons.json"
+    },
+    {
+      "kind": "table",
+      "id": "legacy-background",
+      "name": "Background",
+      "source": "liminal-horror-legacy",
+      "tableKind": "liminal-horror",
+      "path": "tables/legacy-background.json"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/domfortunato/cairn-backgrounds-data/main/schema/background-glowburn-and-radscars.schema.json",
+  "title": "Glowburn and Radscars birth augur or archetype",
+  "description": "A Glowburn and Radscars birth augur (found by the character's HP, then 1d4: a name and starting items) or archetype (a tagline, starting gear and starting abilities, with an optional appearance table).",
+  "type": "object",
+  "required": ["id", "name", "source", "type", "items", "license", "attribution"],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "$ref": "common.schema.json#/$defs/slug" },
+    "name": { "$ref": "common.schema.json#/$defs/text" },
+    "source": { "$ref": "common.schema.json#/$defs/slug", "description": "id of a file in sources/." },
+    "type": { "enum": ["birth-augur", "archetype"] },
+    "hp": { "type": "integer", "minimum": 1, "maximum": 6, "description": "Birth augur: the HP value it is listed under." },
+    "roll": { "type": "integer", "minimum": 1, "maximum": 4, "description": "Birth augur: its 1d4 result within that HP value." },
+    "description": { "$ref": "common.schema.json#/$defs/text", "description": "Archetype: the tagline, as printed." },
+    "items": { "type": "array", "minItems": 1, "items": { "$ref": "common.schema.json#/$defs/item" }, "description": "Starting items (an archetype's Starting Gear), in printed order." },
+    "containers": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/container" } },
+    "abilities": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/text" }, "description": "Archetype: the starting abilities every character of it has, word for word." },
+    "abilityChoice": {
+      "type": "object",
+      "description": "Archetype: the additional starting ability the player chooses.",
+      "required": ["instruction", "options"],
+      "additionalProperties": false,
+      "properties": {
+        "instruction": { "$ref": "common.schema.json#/$defs/text", "description": "e.g. \"Choose one additional starting ability. Gain another when ...\", as printed." },
+        "options": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["name", "text"],
+            "additionalProperties": false,
+            "properties": {
+              "name": { "$ref": "common.schema.json#/$defs/text" },
+              "text": { "$ref": "common.schema.json#/$defs/text" }
+            }
+          }
+        }
+      }
+    },
+    "appearanceTable": { "$ref": "common.schema.json#/$defs/slug", "description": "Archetype: id of the table (same source) its appearance is rolled on." },
+    "keywords": { "$ref": "common.schema.json#/$defs/keywords" },
+    "license": { "$ref": "common.schema.json#/$defs/license" },
+    "attribution": { "$ref": "common.schema.json#/$defs/attribution" }
+  },
+  "allOf": [
+    { "if": { "properties": { "type": { "const": "birth-augur" } } }, "then": { "properties": { "hp": true, "roll": true }, "required": ["hp", "roll"] } },
+    { "if": { "properties": { "type": { "const": "archetype" } } }, "then": { "properties": { "description": true }, "required": ["description"] } }
+  ]
+}

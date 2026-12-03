@@ -1,0 +1,4 @@
+node_modules/
+drafts/*
+!drafts/README.md
+_site/

@@ -1,0 +1,94 @@
+id: fighter
+name: Fighter
+source: backgrounds-for-cairn
+description: You have studied combat and know the ways of war. Many look to you for protection, and
+  you do not flinch from a fight.
+names:
+  - Thincol
+  - Caramon
+  - Allonrik
+  - Barbadossa
+  - Kitiara
+  - Sonja
+  - Darkblade
+  - Sturm
+  - Ephiny
+  - Scathach
+startingGold: 3d6
+startingGear:
+  - name: Rations
+    uses: 3
+  - name: Torch
+    uses: 3
+  - name: Chainmail
+    armor: 2
+    bulky: true
+  - name: Sword
+    damage: d8
+  - name: 10’ Pole
+    bulky: true
+  - name: Letters from home
+    petty: true
+tables:
+  - question: Which war did you fight in?
+    die: d6
+    options:
+      - description: You defended your homeland against an invading army. Take a Fancy Medal (petty).
+        items:
+          - name: Fancy Medal
+            petty: true
+      - description: You were sent to a distant land to fight against an unknown enemy. Take a Stolen
+          Trinket (petty).
+        items:
+          - name: Stolen Trinket
+            petty: true
+      - description: You fought in a battle between wizards who delved into a frozen city. Take a Fur Cloak
+          of a Winterwolf.
+        items:
+          - name: Fur Cloak of a Winterwolf
+      - description: You fought alongside Elven warriors against the sadistic serpent-people. Take an Elven
+          Rope (can be retrieved from being anchored with a small tug).
+        items:
+          - name: Elven Rope
+      - description: You fought alongside noble serpent-people against the cruel invading Elves. Take a Vial
+          of Paralyzing Poison (1 use).
+        items:
+          - name: Vial of Paralyzing Poison
+            uses: 1
+      - description: You fought in the Edition Wars under General Thaco. Take a Hacked Shield (+1 Armor, can
+          be sundered to avoid damage from an attack).
+        items:
+          - name: Hacked Shield
+            armor: 1
+  - question: What title do you hold?
+    die: d6
+    options:
+      - description: "Veteran: You fight exceptionally well in a group of your comrades."
+      - description: "Warrior: You fight exceptionally well on your own."
+      - description: "Swordsman: You never lose your grip on your sword."
+      - description: "Hero: Bards make songs of your exploits. They say you are as strong as four of your
+          enemies."
+      - description: "Swashbuckler: You are trained in disarming your opponents."
+      - description: "Myrmidon: Your loyalty is unquestionable."
+keywords:
+  - classic-class
+  - martial
+license:
+  id: CC-BY-SA-4.0
+  url: https://creativecommons.org/licenses/by-sa/4.0/
+attribution:
+  title: Fighter
+  work: Backgrounds for Cairn
+  authors:
+    - Gordon McCormick
+  copyright: © Gordon McCormick
+  sourceUrl: https://magisterical.itch.io/backgrounds-for-cairn
+  support:
+    - label: "itch.io: Backgrounds for Cairn (pay what you want)"
+      url: https://magisterical.itch.io/backgrounds-for-cairn
+  changes: Transcribed from the PDF into structured data. Items, their stats, bonus gold and
+    companions are recorded as fields; text formatting is not kept. Wording is unchanged. Keywords
+    are editorial additions by the database maintainers, not part of the source.
+  text: '"Fighter" from Backgrounds for Cairn by Gordon McCormick
+    (https://magisterical.itch.io/backgrounds-for-cairn), licensed CC BY-SA 4.0
+    (https://creativecommons.org/licenses/by-sa/4.0/). Adapted into structured data.'

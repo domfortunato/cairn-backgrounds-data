@@ -1,0 +1,50 @@
+{
+  "$schema": "https://raw.githubusercontent.com/domfortunato/cairn-backgrounds-data/main/schema/background-barebones.schema.json",
+  "id": "jeweler",
+  "name": "Jeweler",
+  "source": "cairn-barebones",
+  "roll": 56,
+  "items": [
+    {
+      "name": "Magnifying Glass"
+    },
+    {
+      "name": "Pliers"
+    },
+    {
+      "name": "Tongs"
+    }
+  ],
+  "keywords": [
+    "artisan"
+  ],
+  "license": {
+    "id": "CC-BY-SA-4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "attribution": {
+    "title": "Jeweler",
+    "work": "Cairn Barebones Edition",
+    "authors": [
+      "Yochai Gal"
+    ],
+    "copyright": "© Yochai Gal",
+    "sourceUrl": "https://cairnrpg.com/barebones/rules/barebones-character-creation/",
+    "support": [
+      {
+        "label": "Cairn Store: Cairn Barebones Edition",
+        "url": "https://store.cairnrpg.com/products/cairn-barebones-edition"
+      },
+      {
+        "label": "DriveThruRPG: Cairn Barebones Edition",
+        "url": "https://www.drivethrurpg.com/en/product/554951/cairn-barebones-edition"
+      },
+      {
+        "label": "Print copies (all stores)",
+        "url": "https://cairnrpg.com/barebones/print/"
+      }
+    ],
+    "changes": "Transcribed from the cairnrpg.com Barebones character-creation text into structured data. Each table row becomes one record; items and their stats are recorded as fields; links are removed. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+    "text": "\"Jeweler\" from Cairn Barebones Edition by Yochai Gal (https://cairnrpg.com/barebones/rules/barebones-character-creation/), licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Adapted into structured data."
+  }
+}

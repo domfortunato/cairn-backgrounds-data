@@ -1,0 +1,58 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Validate records (schema, credit, support links, keywords, table shapes)
+        run: npm run validate
+      # Pull requests from the website's form add YAML only; their contributors cannot run
+      # the build. So CI builds dist/ itself before testing, and the job below commits it
+      # on main.
+      - name: Build dist/ and ATTRIBUTION.md
+        run: npm run build
+      - name: Tests
+        run: npm test
+      - name: Site assembles
+        run: npm run build:site
+      - name: Note when dist/ was not committed
+        if: github.event_name == 'pull_request'
+        run: |
+          if [ -n "$(git status --porcelain dist ATTRIBUTION.md)" ]; then
+            echo "::notice::dist/ and ATTRIBUTION.md are rebuilt automatically after merge."
+          fi
+  rebuild-dist:
+    # After a merge, commit dist/ and ATTRIBUTION.md if they are out of date.
+    needs: check
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - name: Commit if changed
+        run: |
+          if [ -n "$(git status --porcelain dist ATTRIBUTION.md)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add dist ATTRIBUTION.md
+            git commit -m "Rebuild dist/ and ATTRIBUTION.md"
+            git push
+          fi

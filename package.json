@@ -1,0 +1,27 @@
+{
+  "name": "cairn-backgrounds-data",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Open, machine-readable database of character backgrounds for Cairn and games built on it (CC BY-SA 4.0 / CC BY 4.0).",
+  "type": "module",
+  "license": "SEE LICENSE IN LICENSE",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "validate": "node tools/validate.mjs",
+    "build": "node tools/build.mjs",
+    "check:build": "node tools/build.mjs --check",
+    "build:site": "node tools/build-site.mjs",
+    "check:verbatim": "node tools/check-verbatim.mjs",
+    "import": "node tools/import/import.mjs",
+    "seed": "node tools/seed/from-air-bladder.mjs",
+    "test": "node --test \"test/*.test.mjs\""
+  },
+  "devDependencies": {
+    "ajv": "^8.20.0",
+    "ajv-formats": "^3.0.1",
+    "pdfjs-dist": "^6.5.438",
+    "yaml": "^2.9.1"
+  }
+}

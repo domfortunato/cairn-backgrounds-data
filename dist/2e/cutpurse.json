@@ -1,0 +1,208 @@
+{
+  "$schema": "https://raw.githubusercontent.com/domfortunato/cairn-backgrounds-data/main/schema/background-2e.schema.json",
+  "id": "cutpurse",
+  "name": "Cutpurse",
+  "source": "cairn-2e",
+  "description": "You live in the grey space between those who have power and those who don’t. You find opportunity where others see only chaos. With nimble fingers, you unburden both the richest merchant and the lowliest guard.",
+  "names": [
+    "Arlo",
+    "Lyra",
+    "Eamon",
+    "Salina",
+    "Elara",
+    "Freya",
+    "Bull",
+    "Sparrow",
+    "Ivy",
+    "Silas"
+  ],
+  "startingGold": "3d6",
+  "startingGear": [
+    {
+      "name": "Rations",
+      "uses": 3
+    },
+    {
+      "name": "Torch",
+      "uses": 3
+    },
+    {
+      "name": "Twin Daggers",
+      "damage": "d6+d6",
+      "bulky": true
+    },
+    {
+      "name": "Padded Leather",
+      "armor": 1
+    },
+    {
+      "name": "Lockpicks"
+    },
+    {
+      "name": "Black Outfit",
+      "petty": true
+    }
+  ],
+  "tables": [
+    {
+      "question": "What was your last big job?",
+      "die": "d6",
+      "options": [
+        {
+          "description": "A noble's summer home. The place was full of fancy wine (+20gp) but not much else. Take **Fence Cutters**.",
+          "bonusGold": 20,
+          "items": [
+            {
+              "name": "Fence Cutters"
+            }
+          ]
+        },
+        {
+          "description": "A bank. (You were caught.) You bear a brand only visible by firelight, and anyone who sees the mark can ask you for a beer. Take **Retractable Wires**.",
+          "items": [
+            {
+              "name": "Retractable Wires"
+            }
+          ]
+        },
+        {
+          "description": "A guild warehouse. Take a **Ladder** (_bulky_, 10ft) and **Blinding Powder** (1 use).",
+          "items": [
+            {
+              "name": "Ladder",
+              "bulky": true
+            },
+            {
+              "name": "Blinding Powder",
+              "uses": 1
+            }
+          ]
+        },
+        {
+          "description": "Moneylender. Someone beat you to the job but left behind a **Scroll** of _Arcane Eye_ (_petty_). _Arcane Eye_: You can see through a magical floating eyeball that flies around at your command.",
+          "items": [
+            {
+              "name": "Scroll (Arcane Eye)",
+              "spell": "Arcane Eye",
+              "petty": true
+            }
+          ]
+        },
+        {
+          "description": "Constable's quarters. You escaped but left some friends behind. Take **Strong Silk Rope** (30ft) and a queasy feeling.",
+          "items": [
+            {
+              "name": "Strong Silk Rope"
+            }
+          ]
+        },
+        {
+          "description": "A university. You were seen but not pursued. You still don't know why. Take **Smoke Pellets** (3 uses).",
+          "items": [
+            {
+              "name": "Smoke Pellets",
+              "uses": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question": "What helps you steal?",
+      "die": "d6",
+      "options": [
+        {
+          "description": "**Catring**: 2 charges. Climb up walls and fall safely. **Recharge**: Place the ring on a stray cat's tail.",
+          "items": [
+            {
+              "name": "Catring",
+              "charges": 2,
+              "maxCharges": 2
+            }
+          ]
+        },
+        {
+          "description": "**Gildfinger**: 1 charge. A finger glove that mimics any mundane key. **Recharge**: Bundle it with at least 100gp for a night.",
+          "items": [
+            {
+              "name": "Gildfinger",
+              "charges": 1,
+              "maxCharges": 1
+            }
+          ]
+        },
+        {
+          "description": "**Glimpse Glass**: 3 uses. A monocle that lets you see through walls or other obstructions. It shatters after the last use.",
+          "items": [
+            {
+              "name": "Glimpse Glass",
+              "uses": 3
+            }
+          ]
+        },
+        {
+          "description": "**Sweetwhistle**: 1 charge. Listeners hear a soft, familiar voice in the distance that they cannot resist following. **Recharge**: Lose a dear memory. (Describe it.)",
+          "items": [
+            {
+              "name": "Sweetwhistle",
+              "charges": 1,
+              "maxCharges": 1
+            }
+          ]
+        },
+        {
+          "description": "**Vagrant's Veil**: 1 charge. Wear it to blend seamlessly into crowds, appearing as a simple pauper. **Recharge**: Donate the day's winnings to the poor. _Petty_",
+          "items": [
+            {
+              "name": "Vagrant's Veil",
+              "charges": 1,
+              "maxCharges": 1
+            }
+          ]
+        },
+        {
+          "description": "**Reverse Teetotum**: 1 use. When spun, time skips backwards 30 seconds. Everyone remembers what happened.",
+          "items": [
+            {
+              "name": "Reverse Teetotum",
+              "uses": 1
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "keywords": [
+    "rogue",
+    "urban"
+  ],
+  "license": {
+    "id": "CC-BY-SA-4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "attribution": {
+    "title": "Cutpurse",
+    "work": "Cairn Second Edition",
+    "authors": [
+      "Yochai Gal"
+    ],
+    "copyright": "© Yochai Gal",
+    "sourceUrl": "https://cairnrpg.com/second-edition/backgrounds/cutpurse/",
+    "support": [
+      {
+        "label": "Cairn Store: Player's Guide, Second Edition",
+        "url": "https://store.cairnrpg.com/products/cairn-players-guide-second-edition"
+      },
+      {
+        "label": "Cairn Store: Warden's Guide, Second Edition",
+        "url": "https://store.cairnrpg.com/products/cairn-wardens-guide-second-edition"
+      },
+      {
+        "label": "Print copies and PDFs (all stores)",
+        "url": "https://cairnrpg.com/second-edition/print-copies/"
+      }
+    ],
+    "changes": "Transcribed from the cairnrpg.com text into structured data. Items, their stats, bonus gold and companions are recorded as fields; three-column tables are joined into one description per option; links are removed. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+    "text": "\"Cutpurse\" from Cairn Second Edition by Yochai Gal (https://cairnrpg.com/second-edition/backgrounds/cutpurse/), licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Adapted into structured data."
+  }
+}

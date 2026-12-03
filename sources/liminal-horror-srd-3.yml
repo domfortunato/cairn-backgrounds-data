@@ -1,0 +1,40 @@
+id: liminal-horror-srd-3
+title: Liminal Horror System Reference Document v3.0
+kind: liminal-horror
+authors:
+  - Goblin Archives
+  - Josh Domanski
+  - Zach Hazard Vaupen
+  - Jarrett Crader
+url: https://liminalhorrorrpg.com/srd-one-page/
+support:
+  - label: "itch.io: Liminal Horror Deluxe Edition"
+    url: https://goblinarchives.itch.io/liminal-horror-deluxe-edition
+  - label: "itch.io: Goblin Archives"
+    url: https://goblinarchives.itch.io/
+  - label: "Space Penguin: Liminal Horror print copies"
+    url: https://spacepenguin.ink/collections/liminal-horror
+copyright: Liminal Horror is copyright by Goblin Archives LLC.
+license:
+  id: CC-BY-4.0
+  url: https://creativecommons.org/licenses/by/4.0/
+attribution: Liminal Horror System Reference Document v3.0 by the Liminal Horror Dev Team (Goblin Archives, Josh Domanski, Zach Hazard Vaupen, Jarrett Crader), licensed CC BY 4.0 (https://liminalhorrorrpg.com/srd-one-page/).
+changes: >-
+  Transcribed from the SRD v3.0 PDF into structured data. Each numbered background,
+  archetype and funnel background becomes one record; items and their stats are recorded
+  as fields, and what an archetype's Take: line grants that is not an item is kept word
+  for word in grants. Text formatting is not kept. Wording is unchanged.
+firstParty: false
+basedOn:
+  - Cairn by Yochai Gal
+excluded: >-
+  The art of Liminal Horror is not covered by the text licence and is not included. Text
+  of the Liminal Horror Deluxe Edition itself is copyrighted and is not included; only the
+  SRD v3.0 text is.
+notes: >-
+  The SRD prints its own credit as "SRD assembled by Goblin Archives from work written and
+  created by the Liminal Horror Dev Team (Goblin Archives, Josh Domanski, Zach Hazard
+  Vaupen, Jarrett Crader)" and states "we decided to release the SRD v3.0 (mechanics and
+  lore text) under a CC-BY 4.0". These records rely on that CC BY 4.0 licence; they are
+  not published under the Liminal Horror Third Party License. This database is an
+  independent project, not affiliated with Goblin Archives LLC.

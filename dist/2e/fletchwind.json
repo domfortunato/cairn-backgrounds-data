@@ -1,0 +1,176 @@
+{
+  "$schema": "https://raw.githubusercontent.com/domfortunato/cairn-backgrounds-data/main/schema/background-2e.schema.json",
+  "id": "fletchwind",
+  "name": "Fletchwind",
+  "source": "cairn-2e",
+  "description": "You strike from afar, but that does not make you a coward. You are a musician, the song of your bowstring naught but a warning, singing the silent promise of a quick death.",
+  "names": [
+    "Flint",
+    "Feather",
+    "Crier",
+    "Thunder",
+    "Falcon",
+    "Pluck",
+    "Needle",
+    "Warsong",
+    "Hawk",
+    "Cai"
+  ],
+  "startingGold": "3d6",
+  "startingGear": [
+    {
+      "name": "Rations",
+      "uses": 3
+    },
+    {
+      "name": "Torch",
+      "uses": 3
+    },
+    {
+      "name": "Serrated Knife",
+      "damage": "d6"
+    },
+    {
+      "name": "Boiled Leather",
+      "armor": 1
+    },
+    {
+      "name": "Heartroot Salve",
+      "uses": 1,
+      "tags": [
+        "restores 1d4 STR"
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "question": "How did you earn your bow?",
+      "die": "d6",
+      "options": [
+        {
+          "description": "**War**. If you are first to attack, your bow gains the _blast_ property for the first round."
+        },
+        {
+          "description": "**Falconry**. You keep a falcon [3 hp, 5 STR, 16 DEX, 4 WIL, claws (d6+d6), bite (d8)]. It only eats live game.",
+          "containers": [
+            {
+              "name": "Falcon",
+              "slots": 0,
+              "kind": "pet"
+            }
+          ]
+        },
+        {
+          "description": "**Hunting**. When taking the Supply action, your ability to secure **Rations** increases by **one step** (e.g. 1d4 becomes 1d6)."
+        },
+        {
+          "description": "**Tournaments**. Attacks with your bow are _enhanced_ if the target is immobile."
+        },
+        {
+          "description": "**Training**. If you are the first to attack, melee attacks against you are _impaired_ until you take STR damage."
+        },
+        {
+          "description": "**Scouting**. When taking the Travel action, your presence decreases the chance of getting lost by one step (e.g. 4-in-6 becomes 3-in-6)."
+        }
+      ]
+    },
+    {
+      "question": "What kind of wood is your bow made from?",
+      "die": "d6",
+      "options": [
+        {
+          "description": "**Western Yew** (d6, _bulky_). Can be wielded as a blunt weapon (d6). Noisy.",
+          "items": [
+            {
+              "name": "Western Yew",
+              "damage": "d6",
+              "bulky": true
+            }
+          ]
+        },
+        {
+          "description": "**Sessile Oak** (d8, _bulky_). Slams into targets. On **Critical Damage** something is torn off.",
+          "items": [
+            {
+              "name": "Sessile Oak",
+              "damage": "d8",
+              "bulky": true
+            }
+          ]
+        },
+        {
+          "description": "**Stone Pine** (d6, _bulky_). Produces one use of **Sticky Sap** per day. The sap is highly explosive.",
+          "items": [
+            {
+              "name": "Stone Pine",
+              "damage": "d6",
+              "bulky": true
+            }
+          ]
+        },
+        {
+          "description": "**White Ash** (d6, _bulky_). Can be used in place of a shield in melee combat (+1 Armor).",
+          "items": [
+            {
+              "name": "White Ash",
+              "damage": "d6",
+              "bulky": true
+            }
+          ]
+        },
+        {
+          "description": "**Striped Bamboo** (d6). Collapsible, it only requires one slot (but still requires both hands).",
+          "items": [
+            {
+              "name": "Striped Bamboo",
+              "damage": "d6"
+            }
+          ]
+        },
+        {
+          "description": "**Wych Elm** (d6, _bulky_). Protects the bearer from poisons and toxins, so long as they are holding it.",
+          "items": [
+            {
+              "name": "Wych Elm",
+              "damage": "d6",
+              "bulky": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "keywords": [
+    "hunter",
+    "martial"
+  ],
+  "license": {
+    "id": "CC-BY-SA-4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "attribution": {
+    "title": "Fletchwind",
+    "work": "Cairn Second Edition",
+    "authors": [
+      "Yochai Gal"
+    ],
+    "copyright": "© Yochai Gal",
+    "sourceUrl": "https://cairnrpg.com/second-edition/backgrounds/fletchwind/",
+    "support": [
+      {
+        "label": "Cairn Store: Player's Guide, Second Edition",
+        "url": "https://store.cairnrpg.com/products/cairn-players-guide-second-edition"
+      },
+      {
+        "label": "Cairn Store: Warden's Guide, Second Edition",
+        "url": "https://store.cairnrpg.com/products/cairn-wardens-guide-second-edition"
+      },
+      {
+        "label": "Print copies and PDFs (all stores)",
+        "url": "https://cairnrpg.com/second-edition/print-copies/"
+      }
+    ],
+    "changes": "Transcribed from the cairnrpg.com text into structured data. Items, their stats, bonus gold and companions are recorded as fields; three-column tables are joined into one description per option; links are removed. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+    "text": "\"Fletchwind\" from Cairn Second Edition by Yochai Gal (https://cairnrpg.com/second-edition/backgrounds/fletchwind/), licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Adapted into structured data."
+  }
+}

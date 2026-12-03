@@ -1,0 +1,124 @@
+id: aurifex
+name: Aurifex
+source: cairn-2e
+description: You are an artisan of the arcane, a smith of subtle forces. In the crucible of your
+  workshop, the laws that govern this world are warped to suit your needs.
+names:
+  - Hestia
+  - Basil
+  - Rune
+  - Prism
+  - Ember
+  - Quintess
+  - Aludel
+  - Mordant
+  - Salaman
+  - Jazia
+startingGold: 3d6
+startingGear:
+  - name: Rations
+    uses: 3
+  - name: Lantern
+  - name: Oil Can
+    uses: 6
+  - name: Needle-knife
+    damage: d6
+  - name: Protective Gloves
+    petty: true
+tables:
+  - question: What went horribly wrong?
+    die: d6
+    options:
+      - description: "There was an explosion, and you lost your sense of smell. Well, almost: you can sniff
+          out gold as a pig does truffles. Take a **Tin of Snuff** (6 uses) to dampen the impact.
+          Use it every day or become _deprived_."
+        items:
+          - name: Tin of Snuff
+            uses: 6
+      - description: You dematerialized a beloved pet. Now it follows you around, invisible but always
+          present. Although it cannot interact with the physical realm, you are able to share its
+          senses. (Add a **Fatigue** each time.) It follows basic commands.
+      - description: "You were exposed to a long-acting truth serum whose effects have yet to wear off. The
+          disorder has its advantages: you cannot repeat lies you've heard, either."
+      - description: You were adept at creating _fake_ gold, which is almost as good. Eventually, your ruse
+          was discovered, and you had to make a hasty retreat. Take a heavy **Metal Ingot** and
+          **Gold Powder** (3 uses).
+        items:
+          - name: Metal Ingot
+          - name: Gold Powder
+            uses: 3
+      - description: Your alchemical recipe worked, but a rival stole the blueprint before your claims could
+          be proven. Take a prototype **Blunderbuss** (d12, _blast_, _bulky_) that takes one round
+          to reload, and a taste for revenge.
+        items:
+          - name: Blunderbuss
+            damage: d12
+            bulky: true
+            blast: true
+      - description: Ridiculed for discovering how to turn gold into _lead_, you were a laughing stock. Take
+          a bottle of **Universal Solvent** (2 uses) that dissolves anything it touches into its
+          constituent parts.
+        items:
+          - name: Universal Solvent
+            uses: 2
+  - question: What alchemical marvel is the product of your latest ingenuity?
+    die: d6
+    options:
+      - description: "**Pyrophoric Gel**: A sticky green fluid that catches fire when exposed to air, then
+          burns for 8 hours. Cannot be extinguished (1 use)."
+        items:
+          - name: Pyrophoric Gel
+            uses: 1
+      - description: "**Blast Sphere**: A head-sized iron ball filled with explosive powder that detonates
+          on impact (d12, _blast_, _bulky_, 1 use)."
+        items:
+          - name: Blast Sphere
+            damage: d12
+            bulky: true
+            blast: true
+            uses: 1
+      - description: "**Aqua Vita**: Purifies any liquid, converting it to pure water. Drinking it cures 1d6
+          STR (1 use)."
+        items:
+          - name: Aqua Vita
+            uses: 1
+      - description: "**Mimic Stone**: Records a short phrase that can later be played back."
+        items:
+          - name: Mimic Stone
+      - description: "**Spark Dust**: Ignites easily and quickly. Useful for starting a fire or as an
+          incendiary device (3 uses)."
+        items:
+          - name: Spark Dust
+            uses: 3
+      - description: "**Homunculus**: A miniature clay replica of yourself that follows your every command.
+          It hates being enthralled to you and complains bitterly whenever possible. Any damage done
+          to the homunculus is also done to you. 3 HP, 4 STR, 13 DEX, 5 WIL"
+        items:
+          - name: Homunculus
+keywords:
+  - alchemy
+  - artisan
+license:
+  id: CC-BY-SA-4.0
+  url: https://creativecommons.org/licenses/by-sa/4.0/
+attribution:
+  title: Aurifex
+  work: Cairn Second Edition
+  authors:
+    - Yochai Gal
+  copyright: © Yochai Gal
+  sourceUrl: https://cairnrpg.com/second-edition/backgrounds/aurifex/
+  support:
+    - label: "Cairn Store: Player's Guide, Second Edition"
+      url: https://store.cairnrpg.com/products/cairn-players-guide-second-edition
+    - label: "Cairn Store: Warden's Guide, Second Edition"
+      url: https://store.cairnrpg.com/products/cairn-wardens-guide-second-edition
+    - label: Print copies and PDFs (all stores)
+      url: https://cairnrpg.com/second-edition/print-copies/
+  changes: Transcribed from the cairnrpg.com text into structured data. Items, their stats, bonus gold
+    and companions are recorded as fields; three-column tables are joined into one description per
+    option; links are removed. Wording is unchanged. Keywords are editorial additions by the
+    database maintainers, not part of the source.
+  text: '"Aurifex" from Cairn Second Edition by Yochai Gal
+    (https://cairnrpg.com/second-edition/backgrounds/aurifex/), licensed CC BY-SA 4.0
+    (https://creativecommons.org/licenses/by-sa/4.0/). Adapted into structured data.'

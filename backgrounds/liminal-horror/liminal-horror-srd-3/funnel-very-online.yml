@@ -1,0 +1,39 @@
+id: funnel-very-online
+name: Very Online
+source: liminal-horror-srd-3
+type: funnel
+roll: 20
+items:
+  - name: Laptop
+  - name: Online Following
+keywords:
+  - online
+license:
+  id: CC-BY-4.0
+  url: https://creativecommons.org/licenses/by/4.0/
+attribution:
+  title: Very Online
+  work: Liminal Horror System Reference Document v3.0
+  authors:
+    - Goblin Archives
+    - Josh Domanski
+    - Zach Hazard Vaupen
+    - Jarrett Crader
+  copyright: Liminal Horror is copyright by Goblin Archives LLC.
+  sourceUrl: https://liminalhorrorrpg.com/srd-one-page/
+  support:
+    - label: "itch.io: Liminal Horror Deluxe Edition"
+      url: https://goblinarchives.itch.io/liminal-horror-deluxe-edition
+    - label: "itch.io: Goblin Archives"
+      url: https://goblinarchives.itch.io/
+    - label: "Space Penguin: Liminal Horror print copies"
+      url: https://spacepenguin.ink/collections/liminal-horror
+  changes: "Transcribed from the SRD v3.0 PDF into structured data. Each numbered background,
+    archetype and funnel background becomes one record; items and their stats are recorded as
+    fields, and what an archetype's Take: line grants that is not an item is kept word for word in
+    grants. Text formatting is not kept. Wording is unchanged. Keywords are editorial additions by
+    the database maintainers, not part of the source."
+  text: '"Very Online" from Liminal Horror System Reference Document v3.0 by Goblin Archives, Josh
+    Domanski, Zach Hazard Vaupen and Jarrett Crader (https://liminalhorrorrpg.com/srd-one-page/),
+    licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Adapted into structured
+    data.'

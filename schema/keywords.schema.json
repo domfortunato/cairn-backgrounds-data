@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/domfortunato/cairn-backgrounds-data/main/schema/keywords.schema.json",
+  "title": "Keyword vocabulary",
+  "description": "keywords.yml: the controlled list of editorial keywords records may carry. Keywords are added by the database maintainers to help people find backgrounds; they are not part of any source text.",
+  "type": "object",
+  "required": ["groups", "keywords"],
+  "additionalProperties": false,
+  "properties": {
+    "groups": {
+      "type": "array",
+      "description": "Headings the keywords are shown under, in display order.",
+      "items": {
+        "type": "object",
+        "required": ["id", "label"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "$ref": "common.schema.json#/$defs/slug" },
+          "label": { "$ref": "common.schema.json#/$defs/text" },
+          "description": { "$ref": "common.schema.json#/$defs/text" }
+        }
+      }
+    },
+    "keywords": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "label", "group", "description"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "$ref": "common.schema.json#/$defs/slug" },
+          "label": { "$ref": "common.schema.json#/$defs/text" },
+          "group": { "$ref": "common.schema.json#/$defs/slug", "description": "id of an entry in groups." },
+          "description": { "$ref": "common.schema.json#/$defs/text", "description": "When to use this keyword, in one line." }
+        }
+      }
+    }
+  }
+}

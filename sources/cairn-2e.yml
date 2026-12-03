@@ -1,0 +1,24 @@
+id: cairn-2e
+title: Cairn Second Edition
+kind: 2e
+authors:
+  - Yochai Gal
+url: https://cairnrpg.com/second-edition/
+support:
+  - label: "Cairn Store: Player's Guide, Second Edition"
+    url: https://store.cairnrpg.com/products/cairn-players-guide-second-edition
+  - label: "Cairn Store: Warden's Guide, Second Edition"
+    url: https://store.cairnrpg.com/products/cairn-wardens-guide-second-edition
+  - label: Print copies and PDFs (all stores)
+    url: https://cairnrpg.com/second-edition/print-copies/
+copyright: © Yochai Gal
+license:
+  id: CC-BY-SA-4.0
+  url: https://creativecommons.org/licenses/by-sa/4.0/
+attribution: Cairn Second Edition by Yochai Gal, licensed CC BY-SA 4.0 (https://cairnrpg.com).
+changes: >-
+  Transcribed from the cairnrpg.com text into structured data. Items, their
+  stats, bonus gold and companions are recorded as fields; three-column tables
+  are joined into one description per option; links are removed. Wording is
+  unchanged.
+firstParty: true

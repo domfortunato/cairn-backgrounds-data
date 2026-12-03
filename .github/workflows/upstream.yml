@@ -1,0 +1,20 @@
+name: Upstream text check
+# Re-checks first-party records against yochaigal/cairn, so a change to the published
+# text (a typo fix, a reworded option) is noticed rather than silently diverging.
+on:
+  schedule:
+    - cron: "17 6 * * 1"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verbatim:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run check:verbatim

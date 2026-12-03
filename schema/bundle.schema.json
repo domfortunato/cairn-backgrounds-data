@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/domfortunato/cairn-backgrounds-data/main/schema/bundle.schema.json",
+  "title": "Bundle",
+  "description": "A built file in dist/: bundle-<kind>.json for each background kind (e.g. bundle-2e.json, bundle-barebones.json), or bundle-all.json.",
+  "type": "object",
+  "required": ["schemaVersion", "version", "kind", "license", "sources", "backgrounds"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "schemaVersion": { "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$", "description": "Version of this schema. A major bump means a breaking change." },
+    "version": { "type": "string", "description": "Release of the data." },
+    "kind": { "enum": ["2e", "barebones", "liminal-horror", "glowburn-and-radscars", "all"], "description": "A background kind (see dist/index.json kinds), or all." },
+    "license": { "$ref": "common.schema.json#/$defs/license", "description": "The licence of the compilation. Each record carries its own licence, which may be CC BY 4.0." },
+    "keywords": { "$ref": "keywords.schema.json", "description": "The editorial keyword vocabulary records may use." },
+    "sources": { "type": "object", "additionalProperties": { "$ref": "source.schema.json" } },
+    "backgrounds": {
+      "oneOf": [
+        { "type": "array", "description": "bundle-<kind>.json: the backgrounds of the bundle's kind.", "items": { "anyOf": [{ "$ref": "background-2e.schema.json" }, { "$ref": "background-barebones.schema.json" }, { "$ref": "background-liminal-horror.schema.json" }, { "$ref": "background-glowburn-and-radscars.schema.json" }] } },
+        {
+          "type": "object",
+          "description": "bundle-all.json: one array per background kind.",
+          "required": ["2e", "barebones", "liminal-horror", "glowburn-and-radscars"],
+          "additionalProperties": false,
+          "properties": {
+            "2e": { "type": "array", "items": { "$ref": "background-2e.schema.json" } },
+            "barebones": { "type": "array", "items": { "$ref": "background-barebones.schema.json" } },
+            "liminal-horror": { "type": "array", "items": { "$ref": "background-liminal-horror.schema.json" } },
+            "glowburn-and-radscars": { "type": "array", "items": { "$ref": "background-glowburn-and-radscars.schema.json" } }
+          }
+        }
+      ]
+    },
+    "tables": { "type": "array", "items": { "$ref": "table.schema.json" } }
+  }
+}

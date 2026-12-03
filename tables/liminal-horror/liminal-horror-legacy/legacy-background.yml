@@ -1,0 +1,65 @@
+id: legacy-background
+name: Background
+source: liminal-horror-legacy
+die: d20
+results:
+  - range: [ 1, 1 ]
+    text: Journalist
+  - range: [ 2, 2 ]
+    text: Store Clerk
+  - range: [ 3, 3 ]
+    text: Private Investigator
+  - range: [ 4, 4 ]
+    text: Cleric (ex?)
+  - range: [ 5, 5 ]
+    text: Medic
+  - range: [ 6, 6 ]
+    text: Academic
+  - range: [ 7, 7 ]
+    text: Artist
+  - range: [ 8, 8 ]
+    text: Athlete
+  - range: [ 9, 9 ]
+    text: Criminal
+  - range: [ 10, 10 ]
+    text: Food Service
+  - range: [ 11, 11 ]
+    text: Old Money
+  - range: [ 12, 12 ]
+    text: Author
+  - range: [ 13, 13 ]
+    text: Skater
+  - range: [ 14, 14 ]
+    text: Very Online
+  - range: [ 15, 15 ]
+    text: Lawyer
+  - range: [ 16, 16 ]
+    text: Gig-Worker
+  - range: [ 17, 17 ]
+    text: Trades
+  - range: [ 18, 18 ]
+    text: Social Work
+  - range: [ 19, 19 ]
+    text: Finance
+  - range: [ 20, 20 ]
+    text: Hospitality
+license:
+  id: CC-BY-SA-4.0
+  url: https://creativecommons.org/licenses/by-sa/4.0/
+attribution:
+  title: Background
+  work: Liminal Horror Legacy Edition
+  authors:
+    - Goblin Archives
+  copyright: Goblin Archives (the Legacy Edition prints no copyright notice for its text)
+  sourceUrl: https://liminalhorrorrpg.com/srdv1/
+  support:
+    - label: "itch.io: Goblin Archives"
+      url: https://goblinarchives.itch.io/
+    - label: "itch.io: Liminal Horror Deluxe Edition"
+      url: https://goblinarchives.itch.io/liminal-horror-deluxe-edition
+  changes: Transcribed from the Legacy Edition PDF into structured data. The Background table (names
+    only) becomes one roll table. Text formatting is not kept. Wording is unchanged.
+  text: '"Background" from Liminal Horror Legacy Edition by Goblin Archives
+    (https://liminalhorrorrpg.com/srdv1/), licensed CC BY-SA 4.0
+    (https://creativecommons.org/licenses/by-sa/4.0/). Adapted into structured data.'

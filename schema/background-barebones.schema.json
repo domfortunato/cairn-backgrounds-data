@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/domfortunato/cairn-backgrounds-data/main/schema/background-barebones.schema.json",
+  "title": "Cairn Barebones background",
+  "description": "One entry on the Barebones d100 background table: a name and the items it grants.",
+  "type": "object",
+  "required": ["id", "name", "source", "roll", "items", "license", "attribution"],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "$ref": "common.schema.json#/$defs/slug" },
+    "name": { "$ref": "common.schema.json#/$defs/text" },
+    "source": { "$ref": "common.schema.json#/$defs/slug" },
+    "roll": { "type": "integer", "minimum": 1, "maximum": 100, "description": "Its result on the d100 table." },
+    "items": { "type": "array", "minItems": 1, "items": { "$ref": "common.schema.json#/$defs/item" } },
+    "containers": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/container" } },
+    "keywords": { "$ref": "common.schema.json#/$defs/keywords" },
+    "license": { "$ref": "common.schema.json#/$defs/license" },
+    "attribution": { "$ref": "common.schema.json#/$defs/attribution" }
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "$schema": "https://raw.githubusercontent.com/domfortunato/cairn-backgrounds-data/main/schema/background-2e.schema.json",
+  "id": "rill-runner",
+  "name": "Rill Runner",
+  "source": "cairn-2e",
+  "description": "You sing the stories of rivers and lakes, your talents soothing friends and the elements alike. You've seen more than most, but somehow it never seems to be enough.",
+  "names": [
+    "Gale",
+    "Piper",
+    "Brook",
+    "Adair",
+    "Stone",
+    "Dale",
+    "Wren",
+    "Cliff",
+    "Rain",
+    "Robin"
+  ],
+  "startingGold": "3d6",
+  "startingGear": [
+    {
+      "name": "Rations",
+      "uses": 3
+    },
+    {
+      "name": "Torch",
+      "uses": 3
+    },
+    {
+      "name": "Water Shoes"
+    },
+    {
+      "name": "Brigandine",
+      "armor": 1,
+      "bulky": true
+    },
+    {
+      "name": "Compass"
+    },
+    {
+      "name": "Dagger",
+      "damage": "d6"
+    }
+  ],
+  "tables": [
+    {
+      "question": "What songs are you best known for?",
+      "die": "d6",
+      "options": [
+        {
+          "description": "_The Tinker's Two-Step_. A humorous fairy tale about a gift-giving traveler. Start with a **Reed Whistle**. Anyone in earshot must pass a WIL save to perform an act of violence.",
+          "items": [
+            {
+              "name": "Reed Whistle"
+            }
+          ]
+        },
+        {
+          "description": "_The Sylph and Her Lover_. A bawdy tale of lost love. Start with a **Breeze Knot** (3 charges). Creates a strong breeze. **Recharge**: Tie it to a mast during a storm.",
+          "items": [
+            {
+              "name": "Breeze Knot",
+              "charges": 3,
+              "maxCharges": 3
+            }
+          ]
+        },
+        {
+          "description": "_Harper's Devotion_. A sad, short tale about a musician that falls in love with a star. Start with a **Celestial Lute**. Reveals the constellations above, no matter the weather.",
+          "items": [
+            {
+              "name": "Celestial Lute"
+            }
+          ]
+        },
+        {
+          "description": "_The Reed Fisher_. A celebrated song about a massive carp that always seems to get away. Begin with a spool of **River Twine** (5 uses). Each dip into the river guarantees a catch, though it might not be pleasant.",
+          "items": [
+            {
+              "name": "River Twine",
+              "uses": 5
+            }
+          ]
+        },
+        {
+          "description": "_Song of the Silver Stream_. A wordless lullaby that mimics flowing water. Take a **Stone Flute** that can calm almost any river.",
+          "items": [
+            {
+              "name": "Stone Flute"
+            }
+          ]
+        },
+        {
+          "description": "_The Thrush and the Meadow_. A moody tale told in alternating chorus. Start with a **Feather Quill** (1 use, _petty_). A map drawn with this quill reveals the most expedient course between any two points.",
+          "items": [
+            {
+              "name": "Feather Quill",
+              "petty": true,
+              "uses": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question": "What pays your way across the land?",
+      "die": "d6",
+      "options": [
+        {
+          "description": "**Performance**: Performing at taverns always yields both room and board. Sometimes you even get tips! Start with an extra **10gp**.",
+          "bonusGold": 10
+        },
+        {
+          "description": "**Bodyguard**: You are a protector for those afraid to travel alone. Start with a **Rapier** (d8).",
+          "items": [
+            {
+              "name": "Rapier",
+              "damage": "d8"
+            }
+          ]
+        },
+        {
+          "description": "**Wares**: You buy low and sell high, always making just enough to get by. Take a **single item** worth **20gp** (or less) from the gear table.",
+          "bonusGold": 20
+        },
+        {
+          "description": "**Transport**: You deliver \"delicate\" packages throughout the lands. You have at least one contact in any major town."
+        },
+        {
+          "description": "**Sailor's Friend**: Over troubled waters and dangerous winds, you always make sure a ship reaches its destination. For you, passage is always free."
+        },
+        {
+          "description": "**Guide**: You shepherd caravans and travelers across water-soaked lands. Start a **map** (_petty_) relevant to your next journey.",
+          "items": [
+            {
+              "name": "Map",
+              "petty": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "keywords": [
+    "entertainer",
+    "waterborne",
+    "wayfarer"
+  ],
+  "license": {
+    "id": "CC-BY-SA-4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "attribution": {
+    "title": "Rill Runner",
+    "work": "Cairn Second Edition",
+    "authors": [
+      "Yochai Gal"
+    ],
+    "copyright": "© Yochai Gal",
+    "sourceUrl": "https://cairnrpg.com/second-edition/backgrounds/rill-runner/",
+    "support": [
+      {
+        "label": "Cairn Store: Player's Guide, Second Edition",
+        "url": "https://store.cairnrpg.com/products/cairn-players-guide-second-edition"
+      },
+      {
+        "label": "Cairn Store: Warden's Guide, Second Edition",
+        "url": "https://store.cairnrpg.com/products/cairn-wardens-guide-second-edition"
+      },
+      {
+        "label": "Print copies and PDFs (all stores)",
+        "url": "https://cairnrpg.com/second-edition/print-copies/"
+      }
+    ],
+    "changes": "Transcribed from the cairnrpg.com text into structured data. Items, their stats, bonus gold and companions are recorded as fields; three-column tables are joined into one description per option; links are removed. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+    "text": "\"Rill Runner\" from Cairn Second Edition by Yochai Gal (https://cairnrpg.com/second-edition/backgrounds/rill-runner/), licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Adapted into structured data."
+  }
+}

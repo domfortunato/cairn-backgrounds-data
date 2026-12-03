@@ -1,0 +1,97 @@
+id: cleric
+name: Cleric
+source: backgrounds-for-cairn
+description: You have dedicated yourself to a great and worthy cause. Divine powers help you in your quests.
+names:
+  - Aleena
+  - Petra
+  - Gorm
+  - Thaddeus
+  - Claude
+  - Silvermoon
+  - Henrik
+  - Radija
+  - Beldinas
+  - Crysania
+startingGold: 3d6
+startingGear:
+  - name: Rations
+    uses: 3
+  - name: Lantern
+  - name: Oil
+    uses: 6
+  - name: Brigandine
+    armor: 1
+    bulky: true
+  - name: Mace
+    damage: d8
+  - name: Holy Symbol
+    petty: true
+tables:
+  - question: What is the source of your power?
+    die: d6
+    options:
+      - description: The Celestial Realms and the Darkness Above. Take an Astrolabe of Control Weather.
+        items:
+          - name: Astrolabe of Control Weather
+      - description: The Wood Spirits. Take a Hazel Rod of Control Plants.
+        items:
+          - name: Hazel Rod of Control Plants
+      - description: The Deep Sea. Take a Pure Water Vial of Cone of Foam.
+        items:
+          - name: Pure Water Vial of Cone of Foam
+      - description: The Old Powers of the Earth. Take an Ancient Dark Stone of Summon Idol.
+        items:
+          - name: Ancient Dark Stone of Summon Idol
+      - description: A Wise Philosophy. Take a Talisman of Pacify.
+        items:
+          - name: Talisman of Pacify
+      - description: Your Long Dead Ancestors. Take a Candle of Ward.
+        items:
+          - name: Candle of Ward
+  - question: What is your alignment?
+    die: d6
+    options:
+      - description: "Lawful Good: Take an Iron Rod of Justice."
+        items:
+          - name: Iron Rod of Justice
+      - description: "Lawful Neutral: Take a Scroll of Laws (petty)."
+        items:
+          - name: Scroll of Laws
+            petty: true
+      - description: "Neutral Good: Take an Hourglass."
+        items:
+          - name: Hourglass
+      - description: "True Neutral: Take a Beige Cloak."
+        items:
+          - name: Beige Cloak
+      - description: "Chaotic Good: Take a Tin of Paint."
+        items:
+          - name: Tin of Paint
+      - description: "Chaotic Neutral: Take a Sedative (petty, 1 use)."
+        items:
+          - name: Sedative
+            petty: true
+            uses: 1
+keywords:
+  - classic-class
+  - religious
+license:
+  id: CC-BY-SA-4.0
+  url: https://creativecommons.org/licenses/by-sa/4.0/
+attribution:
+  title: Cleric
+  work: Backgrounds for Cairn
+  authors:
+    - Gordon McCormick
+  copyright: © Gordon McCormick
+  sourceUrl: https://magisterical.itch.io/backgrounds-for-cairn
+  support:
+    - label: "itch.io: Backgrounds for Cairn (pay what you want)"
+      url: https://magisterical.itch.io/backgrounds-for-cairn
+  changes: Transcribed from the PDF into structured data. Items, their stats, bonus gold and
+    companions are recorded as fields; text formatting is not kept. Wording is unchanged. Keywords
+    are editorial additions by the database maintainers, not part of the source.
+  text: '"Cleric" from Backgrounds for Cairn by Gordon McCormick
+    (https://magisterical.itch.io/backgrounds-for-cairn), licensed CC BY-SA 4.0
+    (https://creativecommons.org/licenses/by-sa/4.0/). Adapted into structured data.'

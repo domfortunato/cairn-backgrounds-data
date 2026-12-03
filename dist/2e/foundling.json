@@ -1,0 +1,216 @@
+{
+  "$schema": "https://raw.githubusercontent.com/domfortunato/cairn-backgrounds-data/main/schema/background-2e.schema.json",
+  "id": "foundling",
+  "name": "Foundling",
+  "source": "cairn-2e",
+  "description": "An odd birthmark, a strange smell: somehow, the touch of _elsewhere_ still lingers. Wherever you are, you have trouble fitting in. Roll on the **Omens** table (even if you're not the youngest player), but keep the results private for now.",
+  "names": [
+    "Faunus",
+    "Snowdrop",
+    "Wisp",
+    "Silverdew",
+    "Brim",
+    "Solstice",
+    "Steeleye",
+    "Artea",
+    "Gossamer",
+    "Hazel"
+  ],
+  "startingGold": "3d6",
+  "startingGear": [
+    {
+      "name": "Rations",
+      "uses": 3
+    },
+    {
+      "name": "Torch",
+      "uses": 3
+    },
+    {
+      "name": "Salt Pouch"
+    },
+    {
+      "name": "Heirloom Amulet",
+      "petty": true,
+      "tags": [
+        "glows in the presence of magic"
+      ]
+    },
+    {
+      "name": "Sling",
+      "damage": "d6"
+    },
+    {
+      "name": "Dagger",
+      "damage": "d6"
+    }
+  ],
+  "tables": [
+    {
+      "question": "Who took you in?",
+      "die": "d6",
+      "options": [
+        {
+          "description": "An old hunter. You were both quite happy, until it all ended. Take a **Weathered Longbow** (d8, _bulky_) and a **Leather Jerkin** (1 Armor).",
+          "items": [
+            {
+              "name": "Weathered Longbow",
+              "damage": "d8",
+              "bulky": true
+            },
+            {
+              "name": "Leather Jerkin",
+              "armor": 1
+            }
+          ]
+        },
+        {
+          "description": "A wizened apothecary, who taught you the healing arts but maintained a clinical detachment. Take a **Healing Unguent** (restores d4 STR, 1 use).",
+          "items": [
+            {
+              "name": "Healing Unguent",
+              "uses": 1
+            }
+          ]
+        },
+        {
+          "description": "A druid, who taught you the language of trees. When it came time to , you took with you only a **Gnarled Staff** (d8) and left a promise that one day you would return.",
+          "items": [
+            {
+              "name": "Gnarled Staff",
+              "damage": "d8"
+            }
+          ]
+        },
+        {
+          "description": "A gruff blacksmith from a sleepy river town. You were always kept at arm's length. Now the forge is cold, and you've moved on. Take a **Smith's Apron** (_petty_) and a set of **Oft-mended Chain Mail** (2 Armor, _bulky_).",
+          "items": [
+            {
+              "name": "Smith's Apron",
+              "petty": true
+            },
+            {
+              "name": "Oft-mended Chain Mail",
+              "armor": 2,
+              "bulky": true
+            }
+          ]
+        },
+        {
+          "description": "A troupe of traveling entertainers. For a time, they were like family to you. One day you woke up and they were gone with no explanation. Take a **Storybook**, a **Dagger** (d6), and some burning questions.",
+          "items": [
+            {
+              "name": "Storybook"
+            },
+            {
+              "name": "Dagger",
+              "damage": "d6"
+            }
+          ]
+        },
+        {
+          "description": "The monks of a secluded forest monastery. When their rules became too strict, and you snuck away. Take a **Monk's Habit** (warm, _petty_) and a **Spellbook** of _Control Plants_. Control Plants: Nearby plants and trees obey you and gain the ability to move at a slow pace. _Leaves grow along the spine, and it smells faintly of decay._",
+          "items": [
+            {
+              "name": "Monk's Habit",
+              "petty": true
+            },
+            {
+              "name": "Spellbook (Control Plants)",
+              "spell": "Control Plants"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question": "What keeps bad tidings at bay?",
+      "die": "d6",
+      "options": [
+        {
+          "description": "**Pipeweed**: Your good luck charm. Conversations tend to flow more easily after a smoke. 6 uses.",
+          "items": [
+            {
+              "name": "Pipeweed",
+              "uses": 6
+            }
+          ]
+        },
+        {
+          "description": "**Stink Jar**: Shattering this jar releases an odor so foul all nearby must make a STR save or immediately vomit. 1 use.",
+          "items": [
+            {
+              "name": "Stink Jar",
+              "uses": 1
+            }
+          ]
+        },
+        {
+          "description": "**Ivy Worm**: A green worm often mistaken for a weed. Swallowed whole, it absorbs any toxins or rot in the body before exiting through the usual way.",
+          "items": [
+            {
+              "name": "Ivy Worm"
+            }
+          ]
+        },
+        {
+          "description": "**Dream Stone**: A smooth blue stone that helps recall dreams more clearly. Overuse can cause dream-addiction.",
+          "items": [
+            {
+              "name": "Dream Stone"
+            }
+          ]
+        },
+        {
+          "description": "**Drowning Rod**: A finger-sized wooden stick that doubles in size each time it is fully submerged in water. It does not shrink down again.",
+          "items": [
+            {
+              "name": "Drowning Rod"
+            }
+          ]
+        },
+        {
+          "description": "**Rabbit's Foot**: You were wearing it when they found you. They say it is the foot of she who left you and that it protects you from witch magic. _Petty_.",
+          "items": [
+            {
+              "name": "Rabbit's Foot",
+              "petty": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "keywords": [
+    "otherworldly"
+  ],
+  "license": {
+    "id": "CC-BY-SA-4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "attribution": {
+    "title": "Foundling",
+    "work": "Cairn Second Edition",
+    "authors": [
+      "Yochai Gal"
+    ],
+    "copyright": "© Yochai Gal",
+    "sourceUrl": "https://cairnrpg.com/second-edition/backgrounds/foundling/",
+    "support": [
+      {
+        "label": "Cairn Store: Player's Guide, Second Edition",
+        "url": "https://store.cairnrpg.com/products/cairn-players-guide-second-edition"
+      },
+      {
+        "label": "Cairn Store: Warden's Guide, Second Edition",
+        "url": "https://store.cairnrpg.com/products/cairn-wardens-guide-second-edition"
+      },
+      {
+        "label": "Print copies and PDFs (all stores)",
+        "url": "https://cairnrpg.com/second-edition/print-copies/"
+      }
+    ],
+    "changes": "Transcribed from the cairnrpg.com text into structured data. Items, their stats, bonus gold and companions are recorded as fields; three-column tables are joined into one description per option; links are removed. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+    "text": "\"Foundling\" from Cairn Second Edition by Yochai Gal (https://cairnrpg.com/second-edition/backgrounds/foundling/), licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Adapted into structured data."
+  }
+}

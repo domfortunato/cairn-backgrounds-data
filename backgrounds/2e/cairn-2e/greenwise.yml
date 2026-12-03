@@ -1,0 +1,122 @@
+id: greenwise
+name: Greenwise
+source: cairn-2e
+description: You delve deep into the **Wood**, prying its secrets from between rough boughs and
+  whispering leaves. To this verdant kingdom, you are no mere scholar but its confidant as well.
+names:
+  - Gunther
+  - Moss
+  - Fern
+  - Lichen
+  - Root
+  - Willow
+  - Sage
+  - Yarrow
+  - Rowan
+  - Ash
+startingGold: 3d6
+startingGear:
+  - name: Rations
+    uses: 3
+  - name: Torch
+    uses: 3
+  - name: Iron Pot
+  - name: Root Knife
+    damage: d6
+  - name: Healing Salve
+    uses: 1
+    tags:
+      - restore 1d4 STR
+  - name: Twine Bauble
+    petty: true
+    tags:
+      - Ward once per day
+      - "Ward: A silver circle 50ft across appears on the ground. Choose one species that cannot
+        cross it."
+tables:
+  - question: How has the Wood failed you ?
+    die: d6
+    options:
+      - description: An ill-tempered forest spirit cursed you for stealing, marking you as an enemy of their
+          kind. Take a **Bezoar Stone**. Ingesting it cures any poison (1 use, unless retrieved).
+        items:
+          - name: Bezoar Stone
+            uses: 1
+      - description: A close friend disappeared into the forest. Now you see their face in any tea you brew.
+          Take a **Soporific Concoction** (3 uses).
+        items:
+          - name: Soporific Concoction
+            uses: 3
+      - description: You were poisoned, losing your sense of taste and smell. You can now withstand noxious
+          fumes and always carry **Antitoxin** (2 uses).
+        items:
+          - name: Antitoxin
+            uses: 2
+      - description: Your radical experiments turned your skin green, and you now gain nourishment as a
+          plant. You don't need **Rations**, but a day without sufficient sunlight and water leaves
+          you _deprived_.
+      - description: Your impressive corpseflower won a local contest then promptly killed a judge. You
+          fled, but not without the **Prize Money (100gp)** and a warrant for your arrest.
+        bonusGold: 100
+      - description: You created a restorative tincture that also causes accidental infertility. Take a
+          **Healing Potion** that completely restores STR. Only you know of its unintended
+          side-effects.
+        items:
+          - name: Healing Potion
+            uses: 1
+  - question: What keeps you safe while in the Wood?
+    die: d6
+    options:
+      - description: "**Amadou**: A vermilion fungus that catches fire quite easily. 3 uses."
+        items:
+          - name: Amadou
+            uses: 3
+      - description: "**Delphinium**: Breathe water for up to one hour. 1 use, but can be divided into
+          fractional doses."
+        items:
+          - name: Delphinium
+            uses: 1
+      - description: "**Tacky Stalk**: A woody reed that hardens into a permanent adhesive when chewed. 2 uses."
+        items:
+          - name: Tacky Stalk
+            uses: 2
+      - description: "**Wisp Lantern**: Caged in wrought iron, provides a dim light so long as the wisp is
+          able to feed on nearby pain and fear."
+        items:
+          - name: Wisp Lantern
+      - description: "**Seed Bomb**: A canvas sack filled with seeds that explode on impact. d6 damage
+          (_blast_, 3 uses)."
+        items:
+          - name: Seed Bomb
+            blast: true
+            uses: 3
+      - description: "**Briarvine**: Entangles any creature up to horse size (STR to break free). Reusable."
+        items:
+          - name: Briarvine
+keywords:
+  - scholar
+  - wilderness
+license:
+  id: CC-BY-SA-4.0
+  url: https://creativecommons.org/licenses/by-sa/4.0/
+attribution:
+  title: Greenwise
+  work: Cairn Second Edition
+  authors:
+    - Yochai Gal
+  copyright: © Yochai Gal
+  sourceUrl: https://cairnrpg.com/second-edition/backgrounds/greenwise/
+  support:
+    - label: "Cairn Store: Player's Guide, Second Edition"
+      url: https://store.cairnrpg.com/products/cairn-players-guide-second-edition
+    - label: "Cairn Store: Warden's Guide, Second Edition"
+      url: https://store.cairnrpg.com/products/cairn-wardens-guide-second-edition
+    - label: Print copies and PDFs (all stores)
+      url: https://cairnrpg.com/second-edition/print-copies/
+  changes: Transcribed from the cairnrpg.com text into structured data. Items, their stats, bonus gold
+    and companions are recorded as fields; three-column tables are joined into one description per
+    option; links are removed. Wording is unchanged. Keywords are editorial additions by the
+    database maintainers, not part of the source.
+  text: '"Greenwise" from Cairn Second Edition by Yochai Gal
+    (https://cairnrpg.com/second-edition/backgrounds/greenwise/), licensed CC BY-SA 4.0
+    (https://creativecommons.org/licenses/by-sa/4.0/). Adapted into structured data.'

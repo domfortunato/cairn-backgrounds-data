@@ -1,0 +1,96 @@
+id: thief
+name: Thief
+source: backgrounds-for-cairn
+description: All property is theft, and you know how to redistribute worldly goods to the most
+  deserving. You are often the most deserving.
+names:
+  - Greegan
+  - Tasslehoff
+  - Robin
+  - The Scarlet Rose
+  - Jack
+  - Yamara
+  - Snails
+  - Sheila
+  - Anton
+  - Emilio
+startingGold: 3d6
+startingGear:
+  - name: Rations
+    uses: 3
+  - name: Torch
+    uses: 3
+  - name: Dagger
+    damage: d6
+  - name: Rope
+  - name: Sack
+    petty: true
+  - name: Thieves Tools
+tables:
+  - question: What skills have you trained in?
+    die: d6
+    options:
+      - description: "Moving Silently: Take a pair of Quiet Boots."
+        items:
+          - name: Quiet Boots
+      - description: "Finding and Removing Traps: Take a pair of serpent skin Anti-poison Gloves."
+        items:
+          - name: Anti-poison Gloves
+      - description: "Climbing Walls: Take a Bag of Climbing Chalk."
+        items:
+          - name: Bag of Climbing Chalk
+      - description: "Hiding in Shadows: Take a Cloak of Shadows."
+        items:
+          - name: Cloak of Shadows
+      - description: "Hearing Noises: Take an Ear Horn."
+        items:
+          - name: Ear Horn
+      - description: "Reading Languages: Take a battered Dictionary of Ancient Tongues."
+        items:
+          - name: Dictionary of Ancient Tongues
+  - question: What sort of thief are you?
+    die: d6
+    options:
+      - description: "Apprentice: Take a Grappling Hook."
+        items:
+          - name: Grappling Hook
+      - description: "Footpad: Take a Disguise Kit (facepaints and costume)."
+        items:
+          - name: Disguise Kit
+      - description: "Robber: Take a Cudgel (d6)."
+        items:
+          - name: Cudgel
+            damage: d6
+      - description: "Burglar: Take a Crowbar."
+        items:
+          - name: Crowbar
+      - description: "Cutpurse: Take a Cutpurse Blade (petty). This can be easily hidden."
+        items:
+          - name: Cutpurse Blade
+            petty: true
+      - description: "Sharper: Take a Trick Deck of Cards (petty)."
+        items:
+          - name: Trick Deck of Cards
+            petty: true
+keywords:
+  - classic-class
+  - rogue
+license:
+  id: CC-BY-SA-4.0
+  url: https://creativecommons.org/licenses/by-sa/4.0/
+attribution:
+  title: Thief
+  work: Backgrounds for Cairn
+  authors:
+    - Gordon McCormick
+  copyright: © Gordon McCormick
+  sourceUrl: https://magisterical.itch.io/backgrounds-for-cairn
+  support:
+    - label: "itch.io: Backgrounds for Cairn (pay what you want)"
+      url: https://magisterical.itch.io/backgrounds-for-cairn
+  changes: Transcribed from the PDF into structured data. Items, their stats, bonus gold and
+    companions are recorded as fields; text formatting is not kept. Wording is unchanged. Keywords
+    are editorial additions by the database maintainers, not part of the source.
+  text: '"Thief" from Backgrounds for Cairn by Gordon McCormick
+    (https://magisterical.itch.io/backgrounds-for-cairn), licensed CC BY-SA 4.0
+    (https://creativecommons.org/licenses/by-sa/4.0/). Adapted into structured data.'

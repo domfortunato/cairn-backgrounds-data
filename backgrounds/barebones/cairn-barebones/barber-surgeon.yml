@@ -1,0 +1,35 @@
+id: barber-surgeon
+name: Barber-Surgeon
+source: cairn-barebones
+roll: 8
+items:
+  - name: Bandages
+    uses: 3
+  - name: Scissors
+  - name: Sedative
+keywords:
+  - healer
+license:
+  id: CC-BY-SA-4.0
+  url: https://creativecommons.org/licenses/by-sa/4.0/
+attribution:
+  title: Barber-Surgeon
+  work: Cairn Barebones Edition
+  authors:
+    - Yochai Gal
+  copyright: © Yochai Gal
+  sourceUrl: https://cairnrpg.com/barebones/rules/barebones-character-creation/
+  support:
+    - label: "Cairn Store: Cairn Barebones Edition"
+      url: https://store.cairnrpg.com/products/cairn-barebones-edition
+    - label: "DriveThruRPG: Cairn Barebones Edition"
+      url: https://www.drivethrurpg.com/en/product/554951/cairn-barebones-edition
+    - label: Print copies (all stores)
+      url: https://cairnrpg.com/barebones/print/
+  changes: Transcribed from the cairnrpg.com Barebones character-creation text into structured data.
+    Each table row becomes one record; items and their stats are recorded as fields; links are
+    removed. Wording is unchanged. Keywords are editorial additions by the database maintainers, not
+    part of the source.
+  text: '"Barber-Surgeon" from Cairn Barebones Edition by Yochai Gal
+    (https://cairnrpg.com/barebones/rules/barebones-character-creation/), licensed CC BY-SA 4.0
+    (https://creativecommons.org/licenses/by-sa/4.0/). Adapted into structured data.'

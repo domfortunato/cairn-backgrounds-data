@@ -1,0 +1,23 @@
+id: backgrounds-for-cairn
+title: Backgrounds for Cairn
+kind: 2e
+authors:
+  - Gordon McCormick
+url: https://magisterical.itch.io/backgrounds-for-cairn
+support:
+  - label: "itch.io: Backgrounds for Cairn (pay what you want)"
+    url: https://magisterical.itch.io/backgrounds-for-cairn
+copyright: © Gordon McCormick
+license:
+  id: CC-BY-SA-4.0
+  url: https://creativecommons.org/licenses/by-sa/4.0/
+attribution: Backgrounds for Cairn by Gordon McCormick, licensed CC BY-SA 4.0 (https://magisterical.itch.io/backgrounds-for-cairn).
+changes: >-
+  Transcribed from the PDF into structured data. Items, their stats, bonus gold
+  and companions are recorded as fields; text formatting is not kept. Wording is
+  unchanged.
+firstParty: false
+basedOn:
+  - Cairn by Yochai Gal
+  - Basic/Expert Dungeons & Dragons by Frank Mentzer
+excluded: The booklet's art (Perplexing Ruins, Jeff Koch) is not covered by its text licence and is not included.

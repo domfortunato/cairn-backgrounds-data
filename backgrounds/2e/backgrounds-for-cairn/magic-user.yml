@@ -1,0 +1,107 @@
+id: magic-user
+name: Magic-User
+source: backgrounds-for-cairn
+description: You study the powers of magic and the secret ways of the world. Spellbooks are your obsession.
+names:
+  - Bargle
+  - Dalamar
+  - Fistandandiddlyitus
+  - Eriadna
+  - Teriak
+  - Skarda
+  - Teldon
+  - Presto
+  - Sadira
+  - Kareena
+startingGold: 3d6
+startingGear:
+  - name: Rations
+    uses: 3
+  - name: Torch
+    uses: 3
+  - name: Dagger
+    damage: d6
+  - name: The Detect Magic Spellbook
+    spell: Detect Magic
+  - name: Parchment
+    uses: 3
+  - name: Chalk
+    petty: true
+tables:
+  - question: What is your area of magical study?
+    die: d6
+    options:
+      - description: "Abjuration: Take a Bag of Powdered Iron and Silver (petty)."
+        items:
+          - name: Bag of Powdered Iron and Silver
+            petty: true
+      - description: "Divination: Take a Crytal Prism (petty)."
+        items:
+          - name: Crytal Prism
+            petty: true
+      - description: "Evocation: Take a Glass Rod (petty) and a Piece of Fur (petty)."
+        items:
+          - name: Glass Rod
+            petty: true
+          - name: Piece of Fur
+            petty: true
+      - description: "Illusion: Take an Eyelash encased in gum arabic (petty)."
+        items:
+          - name: Eyelash encased in gum arabic
+            petty: true
+      - description: "Necromancy: Take a Bag of Rat Skulls."
+        items:
+          - name: Bag of Rat Skulls
+      - description: "All Magic: Take a Crystal Staff."
+        items:
+          - name: Crystal Staff
+  - question: What title do you hold?
+    die: d6
+    options:
+      - description: "Medium: Take the Raise Spirit Spellbook."
+        items:
+          - name: Spellbook (Raise Spirit)
+            spell: Raise Spirit
+      - description: "Seer: Take the Arcane Eye Spellbook."
+        items:
+          - name: Spellbook (Arcane Eye)
+            spell: Arcane Eye
+      - description: "Conjurer: Take the Flare Spellbook."
+        items:
+          - name: Spellbook (Flare)
+            spell: Flare
+      - description: "Theurgist: Take the Shield Spellbook."
+        items:
+          - name: Spellbook (Shield)
+            spell: Shield
+      - description: "Magician: Take the Charm Spellbook."
+        items:
+          - name: Spellbook (Charm)
+            spell: Charm
+      - description: "Enchanter: Take the Sleep Spellbook."
+        items:
+          - name: Spellbook (Sleep)
+            spell: Sleep
+keywords:
+  - classic-class
+  - scholar
+  - spellcaster
+license:
+  id: CC-BY-SA-4.0
+  url: https://creativecommons.org/licenses/by-sa/4.0/
+attribution:
+  title: Magic-User
+  work: Backgrounds for Cairn
+  authors:
+    - Gordon McCormick
+  copyright: © Gordon McCormick
+  sourceUrl: https://magisterical.itch.io/backgrounds-for-cairn
+  support:
+    - label: "itch.io: Backgrounds for Cairn (pay what you want)"
+      url: https://magisterical.itch.io/backgrounds-for-cairn
+  changes: Transcribed from the PDF into structured data. Items, their stats, bonus gold and
+    companions are recorded as fields; text formatting is not kept. Wording is unchanged. Keywords
+    are editorial additions by the database maintainers, not part of the source.
+  text: '"Magic-User" from Backgrounds for Cairn by Gordon McCormick
+    (https://magisterical.itch.io/backgrounds-for-cairn), licensed CC BY-SA 4.0
+    (https://creativecommons.org/licenses/by-sa/4.0/). Adapted into structured data.'

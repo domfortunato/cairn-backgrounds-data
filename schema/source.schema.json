@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/domfortunato/cairn-backgrounds-data/main/schema/source.schema.json",
+  "title": "Source publication",
+  "description": "A publication that backgrounds or tables are transcribed from. Records copy its licence and attribution into their own blocks.",
+  "type": "object",
+  "required": ["id", "title", "kind", "authors", "url", "support", "copyright", "license", "attribution", "changes", "firstParty"],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "$ref": "common.schema.json#/$defs/slug" },
+    "title": { "$ref": "common.schema.json#/$defs/text" },
+    "kind": { "enum": ["2e", "barebones", "liminal-horror", "glowburn-and-radscars"], "description": "The background kind this source publishes (see tools/lib/kinds.mjs). Its records live in backgrounds/<kind>/<id>/ and its tables in tables/<kind>/<id>/." },
+    "authors": { "type": "array", "minItems": 1, "items": { "$ref": "common.schema.json#/$defs/text" } },
+    "url": { "type": "string", "format": "uri", "pattern": "^https?://" },
+    "support": { "$ref": "common.schema.json#/$defs/support" },
+    "copyright": { "$ref": "common.schema.json#/$defs/text" },
+    "license": { "$ref": "common.schema.json#/$defs/license" },
+    "attribution": { "$ref": "common.schema.json#/$defs/text", "description": "Publication-level credit line, used in ATTRIBUTION.md." },
+    "changes": { "$ref": "common.schema.json#/$defs/text", "description": "Default changes notice copied into each record." },
+    "firstParty": { "type": "boolean", "description": "True for Yochai Gal's own Cairn publications." },
+    "basedOn": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/text" }, "description": "Works this source is itself based on." },
+    "excluded": { "$ref": "common.schema.json#/$defs/text", "description": "Parts of the publication NOT covered by its licence and not included (e.g. art)." },
+    "commonGear": {
+      "type": "object",
+      "description": "Gear every character from this source starts with, whatever their background (e.g. Barebones: 3d6 gold, Rations, Torch).",
+      "required": ["items"],
+      "additionalProperties": false,
+      "properties": {
+        "startingGold": { "$ref": "common.schema.json#/$defs/dice" },
+        "items": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/item" } }
+      }
+    },
+    "notes": { "$ref": "common.schema.json#/$defs/text" }
+  }
+}

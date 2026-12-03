@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/domfortunato/cairn-backgrounds-data/main/schema/background-2e.schema.json",
+  "title": "Cairn 2e background",
+  "description": "A full Cairn Second Edition background: description, names, starting gear and roll tables.",
+  "type": "object",
+  "required": ["id", "name", "source", "description", "names", "startingGold", "startingGear", "tables", "license", "attribution"],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "$ref": "common.schema.json#/$defs/slug" },
+    "name": { "$ref": "common.schema.json#/$defs/text" },
+    "source": { "$ref": "common.schema.json#/$defs/slug", "description": "id of a file in sources/." },
+    "description": { "$ref": "common.schema.json#/$defs/text", "description": "The flavour text, as printed (markdown)." },
+    "names": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/text" } },
+    "startingGold": { "$ref": "common.schema.json#/$defs/dice" },
+    "startingGear": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/item" } },
+    "containers": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/container" } },
+    "extraBonds": { "type": "integer", "minimum": 1, "description": "Extra rolls on the Bonds table the background grants." },
+    "tables": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["question", "die", "options"],
+        "additionalProperties": false,
+        "properties": {
+          "question": { "$ref": "common.schema.json#/$defs/text" },
+          "die": { "$ref": "common.schema.json#/$defs/die" },
+          "options": {
+            "type": "array",
+            "minItems": 1,
+            "description": "One entry per face, in roll order (option 1 = roll of 1).",
+            "items": {
+              "type": "object",
+              "required": ["description"],
+              "additionalProperties": false,
+              "properties": {
+                "description": { "$ref": "common.schema.json#/$defs/text" },
+                "bonusGold": { "type": "integer", "minimum": 0 },
+                "gearBudget": { "type": "integer", "minimum": 0, "description": "Gold-piece value to take from the gear table." },
+                "items": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/item" } },
+                "containers": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/container" } }
+              }
+            }
+          }
+        }
+      }
+    },
+    "keywords": { "$ref": "common.schema.json#/$defs/keywords" },
+    "license": { "$ref": "common.schema.json#/$defs/license" },
+    "attribution": { "$ref": "common.schema.json#/$defs/attribution" }
+  }
+}

@@ -1,0 +1,132 @@
+id: mountebank
+name: Mountebank
+source: cairn-2e
+description: Wits are your sharpest weapon, a facade your strongest shield. But when you do lose,
+  you lose badly.
+names:
+  - Ambrose
+  - Lucius
+  - Beauregard
+  - Cornelius
+  - Aria
+  - Toph
+  - Indigo
+  - Delphine
+  - Solene
+  - Noa
+startingGold: 3d6
+startingGear:
+  - name: Rations
+    uses: 3
+  - name: Torch
+    uses: 3
+  - name: Trick Playing Cards
+  - name: Fancy Hat
+    petty: true
+  - name: Cane Sword
+    damage: d6
+containers:
+  - name: Cart
+    slots: 4
+    kind: vehicle
+    description: bulky when pulled
+tables:
+  - question: How was your fraud exposed?
+    die: d6
+    options:
+      - description: Your "patients" kept reporting miraculous recoveries, despite your lack of training.
+          Start with **Bandages** (3 uses) and a knack for healing.
+        items:
+          - name: Bandages
+            uses: 3
+      - description: After seducing a wealthy patron, their family hired a criminal gang to retrieve you.
+          You got away and need to lay low. Start with **Beauty Cream**, 2 uses. Apply to appear
+          irresistibly beautiful for the next 12 hours.
+        items:
+          - name: Beauty Cream
+            uses: 2
+      - description: You were a peddler of fake prophesies, but when one turned out to be true, it drew
+          unwanted attention. Roll on the **Omens** table, but keep the result to yourself. Start
+          with a concealable **Knife** (d6, _petty_).
+        items:
+          - name: Knife
+            damage: d6
+            petty: true
+      - description: Your latest stunt destroyed a priceless artifact and injured a dozen bystanders. Start
+          with a **Captain's Uniform** (_petty_), a **Ceremonial Sword** (harmless, 60gp), and a
+          **Bouquet of Flowers**.
+        items:
+          - name: Captain's Uniform
+            petty: true
+          - name: Ceremonial Sword
+          - name: Bouquet of Flowers
+            petty: true
+      - description: You were cursed by a hedgewitch for fooling some innocent village folk. Magic acts
+          unpredictably in your hands (_WIL save to avoid disaster_). If you are the target of
+          magic, the same applies to its wielder.
+      - description: 'Your "seances" with the dead were in actuality a ruse involving a cleverly hidden
+          spellbook of Auditory Illusion. Inevitably, a patron discovered your secret. Start with
+          the **Spellbook** and a bundle of scarves. Auditory Illusion: You create illusory sounds
+          that seem to come from a direction of your choice. _Produces random and occasionally
+          inopportune sounds throughout the day_.'
+        items:
+          - name: Spellbook (Auditory Illusion)
+            spell: Auditory Illusion
+  - question: What keepsake could always identify you?
+    die: d6
+    options:
+      - description: "**Royal Crest**: Born into royalty, you chose a different life. The crest grants you
+          access but also alerts your family of your whereabouts. _Petty_."
+        items:
+          - name: Royal Crest
+            petty: true
+      - description: "**Miracle Oil**: A smelly, slippery concoction. 2 uses."
+        items:
+          - name: Miracle Oil
+            uses: 2
+      - description: "**Surgeon's Soap**: A lye and ash block that makes skin temporarily transparent,
+          revealing the anatomy within. 4 uses."
+        items:
+          - name: Surgeon's Soap
+            uses: 4
+      - description: "**Goat Powder**: Derived from the placenta of a baby goat. Temporarily cures any
+          affliction, but symptoms return within hours."
+        items:
+          - name: Goat Powder
+      - description: "**Cursed Sapphire**: Worth **200gp**, it noticeably returns to your pocket shortly
+          after you spend it. You can't seem to get rid of it."
+        items:
+          - name: Cursed Sapphire
+      - description: "**Alchemical Tattoo**: A dog, cat, or bird that can leave your body on demand. It
+          follows your commands to the best of its abilities and can pass its injuries (_as STR
+          loss_) back onto you. _Petty_."
+        items:
+          - name: Alchemical Tattoo
+            petty: true
+keywords:
+  - entertainer
+  - rogue
+license:
+  id: CC-BY-SA-4.0
+  url: https://creativecommons.org/licenses/by-sa/4.0/
+attribution:
+  title: Mountebank
+  work: Cairn Second Edition
+  authors:
+    - Yochai Gal
+  copyright: © Yochai Gal
+  sourceUrl: https://cairnrpg.com/second-edition/backgrounds/mountebank/
+  support:
+    - label: "Cairn Store: Player's Guide, Second Edition"
+      url: https://store.cairnrpg.com/products/cairn-players-guide-second-edition
+    - label: "Cairn Store: Warden's Guide, Second Edition"
+      url: https://store.cairnrpg.com/products/cairn-wardens-guide-second-edition
+    - label: Print copies and PDFs (all stores)
+      url: https://cairnrpg.com/second-edition/print-copies/
+  changes: Transcribed from the cairnrpg.com text into structured data. Items, their stats, bonus gold
+    and companions are recorded as fields; three-column tables are joined into one description per
+    option; links are removed. Wording is unchanged. Keywords are editorial additions by the
+    database maintainers, not part of the source.
+  text: '"Mountebank" from Cairn Second Edition by Yochai Gal
+    (https://cairnrpg.com/second-edition/backgrounds/mountebank/), licensed CC BY-SA 4.0
+    (https://creativecommons.org/licenses/by-sa/4.0/). Adapted into structured data.'

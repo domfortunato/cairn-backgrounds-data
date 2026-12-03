@@ -1,0 +1,29 @@
+id: liminal-horror-legacy
+title: Liminal Horror Legacy Edition
+kind: liminal-horror
+authors:
+  - Goblin Archives
+url: https://liminalhorrorrpg.com/srdv1/
+support:
+  - label: "itch.io: Goblin Archives"
+    url: https://goblinarchives.itch.io/
+  - label: "itch.io: Liminal Horror Deluxe Edition"
+    url: https://goblinarchives.itch.io/liminal-horror-deluxe-edition
+copyright: Goblin Archives (the Legacy Edition prints no copyright notice for its text)
+license:
+  id: CC-BY-SA-4.0
+  url: https://creativecommons.org/licenses/by-sa/4.0/
+attribution: Liminal Horror Legacy Edition by Goblin Archives, licensed CC BY-SA 4.0 (https://liminalhorrorrpg.com/srdv1/).
+changes: >-
+  Transcribed from the Legacy Edition PDF into structured data. The Background table
+  (names only) becomes one roll table. Text formatting is not kept. Wording is unchanged.
+firstParty: false
+basedOn:
+  - Cairn by Yochai Gal
+excluded: >-
+  The cover illustration (© 2021 Zach Hazard Vaupen) is not covered by the text licence
+  and is not included. No art is included.
+notes: >-
+  The Legacy Edition's acknowledgments say "Text is licensed CC-BY-SA 4.0" and "Writing,
+  layout, and design by Goblin Archives". This database is an independent project, not
+  affiliated with Goblin Archives LLC.

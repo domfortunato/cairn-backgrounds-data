@@ -1,0 +1,5342 @@
+{
+  "$schema": "https://raw.githubusercontent.com/domfortunato/cairn-backgrounds-data/main/schema/bundle.schema.json",
+  "schemaVersion": "1.0.0",
+  "version": "1.0.0",
+  "kind": "2e",
+  "license": {
+    "id": "CC-BY-SA-4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "sources": {
+    "backgrounds-for-cairn": {
+      "id": "backgrounds-for-cairn",
+      "title": "Backgrounds for Cairn",
+      "kind": "2e",
+      "authors": [
+        "Gordon McCormick"
+      ],
+      "url": "https://magisterical.itch.io/backgrounds-for-cairn",
+      "support": [
+        {
+          "label": "itch.io: Backgrounds for Cairn (pay what you want)",
+          "url": "https://magisterical.itch.io/backgrounds-for-cairn"
+        }
+      ],
+      "copyright": "© Gordon McCormick",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "attribution": "Backgrounds for Cairn by Gordon McCormick, licensed CC BY-SA 4.0 (https://magisterical.itch.io/backgrounds-for-cairn).",
+      "changes": "Transcribed from the PDF into structured data. Items, their stats, bonus gold and companions are recorded as fields; text formatting is not kept. Wording is unchanged.",
+      "firstParty": false,
+      "basedOn": [
+        "Cairn by Yochai Gal",
+        "Basic/Expert Dungeons & Dragons by Frank Mentzer"
+      ],
+      "excluded": "The booklet's art (Perplexing Ruins, Jeff Koch) is not covered by its text licence and is not included."
+    },
+    "cairn-2e": {
+      "id": "cairn-2e",
+      "title": "Cairn Second Edition",
+      "kind": "2e",
+      "authors": [
+        "Yochai Gal"
+      ],
+      "url": "https://cairnrpg.com/second-edition/",
+      "support": [
+        {
+          "label": "Cairn Store: Player's Guide, Second Edition",
+          "url": "https://store.cairnrpg.com/products/cairn-players-guide-second-edition"
+        },
+        {
+          "label": "Cairn Store: Warden's Guide, Second Edition",
+          "url": "https://store.cairnrpg.com/products/cairn-wardens-guide-second-edition"
+        },
+        {
+          "label": "Print copies and PDFs (all stores)",
+          "url": "https://cairnrpg.com/second-edition/print-copies/"
+        }
+      ],
+      "copyright": "© Yochai Gal",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "attribution": "Cairn Second Edition by Yochai Gal, licensed CC BY-SA 4.0 (https://cairnrpg.com).",
+      "changes": "Transcribed from the cairnrpg.com text into structured data. Items, their stats, bonus gold and companions are recorded as fields; three-column tables are joined into one description per option; links are removed. Wording is unchanged.",
+      "firstParty": true
+    }
+  },
+  "keywords": {
+    "groups": [
+      {
+        "id": "role",
+        "label": "Role",
+        "description": "What the character did for a living, or how they get by."
+      },
+      {
+        "id": "milieu",
+        "label": "Milieu",
+        "description": "Where the character comes from or works."
+      },
+      {
+        "id": "theme",
+        "label": "Theme",
+        "description": "A thread that runs through the background."
+      }
+    ],
+    "keywords": [
+      {
+        "id": "animal-handler",
+        "label": "Animal handler",
+        "group": "role",
+        "description": "Works with, keeps or rides animals."
+      },
+      {
+        "id": "artisan",
+        "label": "Artisan",
+        "group": "role",
+        "description": "Makes or mends things by hand, as a craft or trade."
+      },
+      {
+        "id": "athletic",
+        "label": "Athletic",
+        "group": "role",
+        "description": "Trained in a sport or physical pursuit."
+      },
+      {
+        "id": "authority",
+        "label": "Authority",
+        "group": "role",
+        "description": "Enforces laws, oaths or order, or holds an official post."
+      },
+      {
+        "id": "creative",
+        "label": "Creative",
+        "group": "role",
+        "description": "Makes art, writing, music or other creative work."
+      },
+      {
+        "id": "entertainer",
+        "label": "Entertainer",
+        "group": "role",
+        "description": "Performs for an audience, with music, song, tricks or spectacle."
+      },
+      {
+        "id": "first-responder",
+        "label": "First responder",
+        "group": "role",
+        "description": "Answers emergencies: paramedics, firefighters."
+      },
+      {
+        "id": "healer",
+        "label": "Healer",
+        "group": "role",
+        "description": "Tends wounds, sickness or poison."
+      },
+      {
+        "id": "hunter",
+        "label": "Hunter",
+        "group": "role",
+        "description": "Tracks, traps or hunts prey, beasts or people."
+      },
+      {
+        "id": "investigator",
+        "label": "Investigator",
+        "group": "role",
+        "description": "Looks into crimes, mysteries or the missing."
+      },
+      {
+        "id": "labourer",
+        "label": "Labourer",
+        "group": "role",
+        "description": "Does hard manual work."
+      },
+      {
+        "id": "martial",
+        "label": "Martial",
+        "group": "role",
+        "description": "Trained to fight; soldiers, guards and duelists."
+      },
+      {
+        "id": "merchant",
+        "label": "Merchant",
+        "group": "role",
+        "description": "Buys, sells or keeps a house of trade."
+      },
+      {
+        "id": "professional",
+        "label": "Professional",
+        "group": "role",
+        "description": "Works in an office or a licensed profession."
+      },
+      {
+        "id": "religious",
+        "label": "Religious",
+        "group": "role",
+        "description": "Serves a faith, god, cult or holy order."
+      },
+      {
+        "id": "rogue",
+        "label": "Rogue",
+        "group": "role",
+        "description": "Lives by stealth, deceit or crime."
+      },
+      {
+        "id": "scholar",
+        "label": "Scholar",
+        "group": "role",
+        "description": "Reads, writes, records or studies."
+      },
+      {
+        "id": "service-worker",
+        "label": "Service worker",
+        "group": "role",
+        "description": "Serves customers in retail, food, delivery or hospitality."
+      },
+      {
+        "id": "spellcaster",
+        "label": "Spellcaster",
+        "group": "role",
+        "description": "Starts with a spellbook or scroll, or the text makes casting magic central."
+      },
+      {
+        "id": "wayfarer",
+        "label": "Wayfarer",
+        "group": "role",
+        "description": "Travels for a living, or has no fixed home."
+      },
+      {
+        "id": "online",
+        "label": "Online",
+        "group": "milieu",
+        "description": "The internet: followings, posts, streams and podcasts."
+      },
+      {
+        "id": "rural",
+        "label": "Rural",
+        "group": "milieu",
+        "description": "Farms, fields and villages."
+      },
+      {
+        "id": "underground",
+        "label": "Underground",
+        "group": "milieu",
+        "description": "Caves, mines and the deep earth."
+      },
+      {
+        "id": "urban",
+        "label": "Urban",
+        "group": "milieu",
+        "description": "Towns and cities."
+      },
+      {
+        "id": "waterborne",
+        "label": "Waterborne",
+        "group": "milieu",
+        "description": "Rivers, lakes and the sea."
+      },
+      {
+        "id": "wilderness",
+        "label": "Wilderness",
+        "group": "milieu",
+        "description": "Forests, wilds and untamed land."
+      },
+      {
+        "id": "alchemy",
+        "label": "Alchemy",
+        "group": "theme",
+        "description": "Potions, chemicals, poisons or explosives."
+      },
+      {
+        "id": "classic-class",
+        "label": "Classic class",
+        "group": "theme",
+        "description": "Adapts a classic fantasy class or race (Basic/Expert D&D)."
+      },
+      {
+        "id": "death",
+        "label": "Death",
+        "group": "theme",
+        "description": "Deals with the dead, or with killing."
+      },
+      {
+        "id": "non-human",
+        "label": "Non-human",
+        "group": "theme",
+        "description": "The character is not human (dwarf, elf, halfling)."
+      },
+      {
+        "id": "otherworldly",
+        "label": "Otherworldly",
+        "group": "theme",
+        "description": "Touched by the fae, the Unseen or somewhere else."
+      },
+      {
+        "id": "survivor",
+        "label": "Survivor",
+        "group": "theme",
+        "description": "Has already met the horror, and lives with what it cost."
+      }
+    ]
+  },
+  "backgrounds": [
+    {
+      "id": "aurifex",
+      "name": "Aurifex",
+      "source": "cairn-2e",
+      "description": "You are an artisan of the arcane, a smith of subtle forces. In the crucible of your workshop, the laws that govern this world are warped to suit your needs.",
+      "names": [
+        "Hestia",
+        "Basil",
+        "Rune",
+        "Prism",
+        "Ember",
+        "Quintess",
+        "Aludel",
+        "Mordant",
+        "Salaman",
+        "Jazia"
+      ],
+      "startingGold": "3d6",
+      "startingGear": [
+        {
+          "name": "Rations",
+          "uses": 3
+        },
+        {
+          "name": "Lantern"
+        },
+        {
+          "name": "Oil Can",
+          "uses": 6
+        },
+        {
+          "name": "Needle-knife",
+          "damage": "d6"
+        },
+        {
+          "name": "Protective Gloves",
+          "petty": true
+        }
+      ],
+      "tables": [
+        {
+          "question": "What went horribly wrong?",
+          "die": "d6",
+          "options": [
+            {
+              "description": "There was an explosion, and you lost your sense of smell. Well, almost: you can sniff out gold as a pig does truffles. Take a **Tin of Snuff** (6 uses) to dampen the impact. Use it every day or become _deprived_.",
+              "items": [
+                {
+                  "name": "Tin of Snuff",
+                  "uses": 6
+                }
+              ]
+            },
+            {
+              "description": "You dematerialized a beloved pet. Now it follows you around, invisible but always present. Although it cannot interact with the physical realm, you are able to share its senses. (Add a **Fatigue** each time.) It follows basic commands."
+            },
+            {
+              "description": "You were exposed to a long-acting truth serum whose effects have yet to wear off. The disorder has its advantages: you cannot repeat lies you've heard, either."
+            },
+            {
+              "description": "You were adept at creating _fake_ gold, which is almost as good. Eventually, your ruse was discovered, and you had to make a hasty retreat. Take a heavy **Metal Ingot** and **Gold Powder** (3 uses).",
+              "items": [
+                {
+                  "name": "Metal Ingot"
+                },
+                {
+                  "name": "Gold Powder",
+                  "uses": 3
+                }
+              ]
+            },
+            {
+              "description": "Your alchemical recipe worked, but a rival stole the blueprint before your claims could be proven. Take a prototype **Blunderbuss** (d12, _blast_, _bulky_) that takes one round to reload, and a taste for revenge.",
+              "items": [
+                {
+                  "name": "Blunderbuss",
+                  "damage": "d12",
+                  "bulky": true,
+                  "blast": true
+                }
+              ]
+            },
+            {
+              "description": "Ridiculed for discovering how to turn gold into _lead_, you were a laughing stock. Take a bottle of **Universal Solvent** (2 uses) that dissolves anything it touches into its constituent parts.",
+              "items": [
+                {
+                  "name": "Universal Solvent",
+                  "uses": 2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "question": "What alchemical marvel is the product of your latest ingenuity?",
+          "die": "d6",
+          "options": [
+            {
+              "description": "**Pyrophoric Gel**: A sticky green fluid that catches fire when exposed to air, then burns for 8 hours. Cannot be extinguished (1 use).",
+              "items": [
+                {
+                  "name": "Pyrophoric Gel",
+                  "uses": 1
+                }
+              ]
+            },
+            {
+              "description": "**Blast Sphere**: A head-sized iron ball filled with explosive powder that detonates on impact (d12, _blast_, _bulky_, 1 use).",
+              "items": [
+                {
+                  "name": "Blast Sphere",
+                  "damage": "d12",
+                  "bulky": true,
+                  "blast": true,
+                  "uses": 1
+                }
+              ]
+            },
+            {
+              "description": "**Aqua Vita**: Purifies any liquid, converting it to pure water. Drinking it cures 1d6 STR (1 use).",
+              "items": [
+                {
+                  "name": "Aqua Vita",
+                  "uses": 1
+                }
+              ]
+            },
+            {
+              "description": "**Mimic Stone**: Records a short phrase that can later be played back.",
+              "items": [
+                {
+                  "name": "Mimic Stone"
+                }
+              ]
+            },
+            {
+              "description": "**Spark Dust**: Ignites easily and quickly. Useful for starting a fire or as an incendiary device (3 uses).",
+              "items": [
+                {
+                  "name": "Spark Dust",
+                  "uses": 3
+                }
+              ]
+            },
+            {
+              "description": "**Homunculus**: A miniature clay replica of yourself that follows your every command. It hates being enthralled to you and complains bitterly whenever possible. Any damage done to the homunculus is also done to you. 3 HP, 4 STR, 13 DEX, 5 WIL",
+              "items": [
+                {
+                  "name": "Homunculus"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "keywords": [
+        "alchemy",
+        "artisan"
+      ],
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "attribution": {
+        "title": "Aurifex",
+        "work": "Cairn Second Edition",
+        "authors": [
+          "Yochai Gal"
+        ],
+        "copyright": "© Yochai Gal",
+        "sourceUrl": "https://cairnrpg.com/second-edition/backgrounds/aurifex/",
+        "support": [
+          {
+            "label": "Cairn Store: Player's Guide, Second Edition",
+            "url": "https://store.cairnrpg.com/products/cairn-players-guide-second-edition"
+          },
+          {
+            "label": "Cairn Store: Warden's Guide, Second Edition",
+            "url": "https://store.cairnrpg.com/products/cairn-wardens-guide-second-edition"
+          },
+          {
+            "label": "Print copies and PDFs (all stores)",
+            "url": "https://cairnrpg.com/second-edition/print-copies/"
+          }
+        ],
+        "changes": "Transcribed from the cairnrpg.com text into structured data. Items, their stats, bonus gold and companions are recorded as fields; three-column tables are joined into one description per option; links are removed. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Aurifex\" from Cairn Second Edition by Yochai Gal (https://cairnrpg.com/second-edition/backgrounds/aurifex/), licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "barber-surgeon",
+      "name": "Barber-Surgeon",
+      "source": "cairn-2e",
+      "description": "You walk the line between healer and harrower, knowing the frailty of the flesh but also the secrets that lie within. With the right tools, life and death are merely words.",
+      "names": [
+        "Wilmot",
+        "Patch",
+        "Lancet",
+        "Sawbones",
+        "Theo",
+        "Cutwell",
+        "Humor",
+        "Landsford",
+        "Goodeye",
+        "Johanna"
+      ],
+      "startingGold": "3d6",
+      "startingGear": [
+        {
+          "name": "Rations",
+          "uses": 3
+        },
+        {
+          "name": "Torch",
+          "uses": 3
+        },
+        {
+          "name": "Bonesaw",
+          "damage": "d6"
+        },
+        {
+          "name": "Bandages",
+          "uses": 3
+        },
+        {
+          "name": "Leech",
+          "uses": 3,
+          "tags": [
+            "restores 1 STR"
+          ]
+        },
+        {
+          "name": "Stained Medical Finery",
+          "petty": true
+        }
+      ],
+      "tables": [
+        {
+          "question": "How have you \"improved\" yourself?",
+          "die": "d6",
+          "options": [
+            {
+              "description": "You have a replacement **eye** that can magnify objects, act as a telescope, and provide minimal night vision. You cannot wear anything metal on your head, and the presence of strong magnets make you _deprived_."
+            },
+            {
+              "description": "One **foot** is mostly metal (kick, d6), and you treat some Tough terrain as **Easy**. Carry a **Oil Can** (6 uses). Without a daily application, you are _deprived_ and noisy.",
+              "items": [
+                {
+                  "name": "Oil Can",
+                  "uses": 6
+                }
+              ]
+            },
+            {
+              "description": "One of your fingers has been swapped, the bone replaced by gold and iron. Take a **Hook** and a **Screwdriver** that can attach to the fingertip.",
+              "items": [
+                {
+                  "name": "Hook & Screwdriver",
+                  "petty": true
+                }
+              ]
+            },
+            {
+              "description": "Both **ears** have been surgically enhanced, tripling your hearing. You can focus on a specific sound, such as a conversation, at a great distance. You wear an ear flap to protect against sudden loud noises (WIL save to avoid temporary paralysis)."
+            },
+            {
+              "description": "Your **chest** is lined with alchemical sigils, _toughening the skin_ (1 Armor). Wearing other metallic armor nullifies the effect.",
+              "items": [
+                {
+                  "name": "Alchemical Sigils",
+                  "armor": 1,
+                  "petty": true
+                }
+              ]
+            },
+            {
+              "description": "One **arm** is fully metal and comes off at the shoulder. It can be used as a weapon (d8, _bulky_ when not attached) and can move independently if you are within sight of it."
+            }
+          ]
+        },
+        {
+          "question": "What rare tool is essential to your work?",
+          "die": "d6",
+          "options": [
+            {
+              "description": "**Regrowth Salve**: Regrows a body part over the course of a day. 1 use.",
+              "items": [
+                {
+                  "name": "Regrowth Salve",
+                  "uses": 1
+                }
+              ]
+            },
+            {
+              "description": "**Graftgrub**: A small worm that can fuse inanimate objects with parts of the body. 1 use.",
+              "items": [
+                {
+                  "name": "Graftgrub",
+                  "uses": 1
+                }
+              ]
+            },
+            {
+              "description": "**Woundwax**: Heals wounds from fire or chemicals (restoring full STR) but nothing else. 2 uses.",
+              "items": [
+                {
+                  "name": "Woundwax",
+                  "uses": 2
+                }
+              ]
+            },
+            {
+              "description": "**Quicksilver**: A stimulant. Go first in combat, and automatically pass any WIL saves for one hour. _Addictive_: Save STR or become _deprived_ after 24 hours without it. 4 uses.",
+              "items": [
+                {
+                  "name": "Quicksilver",
+                  "uses": 4
+                }
+              ]
+            },
+            {
+              "description": "**Pneuma Pump**: Portable iron lungs (_bulky_). Enables life-saving surgery or underwater breathing.",
+              "items": [
+                {
+                  "name": "Pneuma Pump",
+                  "bulky": true
+                }
+              ]
+            },
+            {
+              "description": "**Lodestone**: Draws out dangerous elements from the body and acts as a powerful magnetic force.",
+              "items": [
+                {
+                  "name": "Lodestone"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "keywords": [
+        "healer"
+      ],
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "attribution": {
+        "title": "Barber-Surgeon",
+        "work": "Cairn Second Edition",
+        "authors": [
+          "Yochai Gal"
+        ],
+        "copyright": "© Yochai Gal",
+        "sourceUrl": "https://cairnrpg.com/second-edition/backgrounds/barber-surgeon/",
+        "support": [
+          {
+            "label": "Cairn Store: Player's Guide, Second Edition",
+            "url": "https://store.cairnrpg.com/products/cairn-players-guide-second-edition"
+          },
+          {
+            "label": "Cairn Store: Warden's Guide, Second Edition",
+            "url": "https://store.cairnrpg.com/products/cairn-wardens-guide-second-edition"
+          },
+          {
+            "label": "Print copies and PDFs (all stores)",
+            "url": "https://cairnrpg.com/second-edition/print-copies/"
+          }
+        ],
+        "changes": "Transcribed from the cairnrpg.com text into structured data. Items, their stats, bonus gold and companions are recorded as fields; three-column tables are joined into one description per option; links are removed. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Barber-Surgeon\" from Cairn Second Edition by Yochai Gal (https://cairnrpg.com/second-edition/backgrounds/barber-surgeon/), licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "beast-handler",
+      "name": "Beast Handler",
+      "source": "cairn-2e",
+      "description": "You alone can walk among the creatures of the wild, fearless and in control. You share a connection with animals that others can only dream of... so long as you don't become their snack.",
+      "names": [
+        "Amara",
+        "Wulf",
+        "Mireille",
+        "Soren",
+        "Freki",
+        "Aster",
+        "Gerrik",
+        "Boreas",
+        "Veda",
+        "Matheus"
+      ],
+      "startingGold": "3d6",
+      "startingGear": [
+        {
+          "name": "Rations",
+          "uses": 3
+        },
+        {
+          "name": "Torch",
+          "uses": 3
+        },
+        {
+          "name": "Leather Whip",
+          "damage": "d6"
+        },
+        {
+          "name": "Soporific Darts",
+          "uses": 6,
+          "tags": [
+            "STR save or fall asleep"
+          ]
+        },
+        {
+          "name": "Lure"
+        },
+        {
+          "name": "Rope (25ft)"
+        }
+      ],
+      "tables": [
+        {
+          "question": "What creature is your specialty?",
+          "die": "d6",
+          "options": [
+            {
+              "description": "**Arachnids**: Take a **Quick-Flame Rod** and an **Oil Can** (6 uses). It can destroy a large spider nest in seconds.",
+              "items": [
+                {
+                  "name": "Quick-Flame Rod",
+                  "uses": 6
+                },
+                {
+                  "name": "Oil Can",
+                  "uses": 6
+                }
+              ]
+            },
+            {
+              "description": "**Felines**: Take a sack of **Whiskerwort**. Its odor can calm and control even the largest of cats.",
+              "items": [
+                {
+                  "name": "Whiskerwort"
+                }
+              ]
+            },
+            {
+              "description": "**Canines**: Take a wreath of **Wolfsbane** and a **Large Net**. Effective against werewolves as well.",
+              "items": [
+                {
+                  "name": "Wolfsbane"
+                },
+                {
+                  "name": "Large Net"
+                }
+              ]
+            },
+            {
+              "description": "**Birds**: Take a **Warble-Whistle** (3 charges). It can imitate any bird call and can even be used to send simple messages. **Recharge**: Feed a baby bird as its mother would, then blow.",
+              "items": [
+                {
+                  "name": "Warble-Whistle",
+                  "charges": 3,
+                  "maxCharges": 3
+                }
+              ]
+            },
+            {
+              "description": "**Rodents**: Take a **Pan Flute** that emits a high-pitched sound that only rodents can hear. So long as you play, they will follow, even to their deaths.",
+              "items": [
+                {
+                  "name": "Pan Flute"
+                }
+              ]
+            },
+            {
+              "description": "**Serpents**: Take a **Warming Stone** that generates an irresistible heat and a vial of **Antitoxin** (2 uses).",
+              "items": [
+                {
+                  "name": "Warming Stone"
+                },
+                {
+                  "name": "Antitoxin",
+                  "uses": 2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "question": "What have you learned from the creatures of the wild?",
+          "die": "d6",
+          "options": [
+            {
+              "description": "That there is far more to the world than meets the eye. With quiet concentration, you can borrow the senses of a nearby creature of your **specialty**."
+            },
+            {
+              "description": "That the behavior of beasts is a language in itself. When observing beasts of your **specialty** you gain insight into weather patterns and impending disasters."
+            },
+            {
+              "description": "That the pulse of the hunt is a powerful impulse. You have a sense for when predators, even those **not of your specialty** are near."
+            },
+            {
+              "description": "That the land is a language unto itself. Your chance of becoming lost in a terrain dominated by the beasts of your **specialty** is reduced by one step (e.g. 4-in-6 becomes 3-in-6)."
+            },
+            {
+              "description": "That nature's symphony can be heard if you attune to its rhythm. When surrounded by creatures of your **specialty**, they can alert you to approaching danger before it arrives."
+            },
+            {
+              "description": "That survival is all about adaptability. Once per day, you may take on a simple feature from a creature of your **specialty** (webbed fingers, night vision, etc.). Add a **Fatigue** each time."
+            }
+          ]
+        }
+      ],
+      "keywords": [
+        "animal-handler",
+        "wilderness"
+      ],
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "attribution": {
+        "title": "Beast Handler",
+        "work": "Cairn Second Edition",
+        "authors": [
+          "Yochai Gal"
+        ],
+        "copyright": "© Yochai Gal",
+        "sourceUrl": "https://cairnrpg.com/second-edition/backgrounds/beast-handler/",
+        "support": [
+          {
+            "label": "Cairn Store: Player's Guide, Second Edition",
+            "url": "https://store.cairnrpg.com/products/cairn-players-guide-second-edition"
+          },
+          {
+            "label": "Cairn Store: Warden's Guide, Second Edition",
+            "url": "https://store.cairnrpg.com/products/cairn-wardens-guide-second-edition"
+          },
+          {
+            "label": "Print copies and PDFs (all stores)",
+            "url": "https://cairnrpg.com/second-edition/print-copies/"
+          }
+        ],
+        "changes": "Transcribed from the cairnrpg.com text into structured data. Items, their stats, bonus gold and companions are recorded as fields; three-column tables are joined into one description per option; links are removed. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Beast Handler\" from Cairn Second Edition by Yochai Gal (https://cairnrpg.com/second-edition/backgrounds/beast-handler/), licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "bonekeeper",
+      "name": "Bonekeeper",
+      "source": "cairn-2e",
+      "description": "You are a shepherd to the departed. You listen to the final whispers of the dead as they descend into the cold, unyielding earth. You know that to fully celebrate the gift of life, we must honor its finale as well.",
+      "names": [
+        "Rook",
+        "Ebon",
+        "Moro",
+        "Yew",
+        "Pall",
+        "Leth",
+        "Bea",
+        "Barnaby",
+        "Vesper",
+        "Leder"
+      ],
+      "startingGold": "3d6",
+      "startingGear": [
+        {
+          "name": "Rations",
+          "uses": 3
+        },
+        {
+          "name": "Lantern"
+        },
+        {
+          "name": "Oil Can",
+          "uses": 6
+        },
+        {
+          "name": "Stake",
+          "damage": "d6"
+        },
+        {
+          "name": "Chains (10ft)"
+        }
+      ],
+      "tables": [
+        {
+          "question": "What did you take from the dead?",
+          "die": "d6",
+          "options": [
+            {
+              "description": "A **crow-shaped amulet**. You can ask a question of the dead but must add a **Fatigue** each time. They do not always speak truthfully.",
+              "items": [
+                {
+                  "name": "Crow-shaped Amulet"
+                }
+              ]
+            },
+            {
+              "description": "A **mortal wound** from a freed _revenant_. You were healed, but the disfigurement has made you a pariah. You require neither air nor sustenance but are still subject to pain and death. Trapped between worlds, the dead see you as one of their own."
+            },
+            {
+              "description": "A **Blood Pail** (_bulky_) from a local death-cult. Empty it to raise a servant built from whatever is buried below, with 6 HP, 1 Armor, 13 STR, 11 DEX, 4 WIL, and shard fists (d8+d8). Only one servant can be raised at a time. If destroyed, you permanently lose 1d4 STR. **Recharge**: Fill with the blood of a dying warrior.",
+              "items": [
+                {
+                  "name": "Blood Pail",
+                  "bulky": true
+                }
+              ]
+            },
+            {
+              "description": "A **burial wagon** (+6 slots, _slow_) from your last job. It came with a stubborn old **donkey** (+4 slots, only +2 slots if pulling wagon).",
+              "containers": [
+                {
+                  "name": "burial wagon",
+                  "slots": 6,
+                  "kind": "vehicle",
+                  "description": "slow"
+                },
+                {
+                  "name": "donkey",
+                  "slots": 4,
+                  "kind": "mount",
+                  "description": "only +2 slots if pulling wagon"
+                }
+              ]
+            },
+            {
+              "description": "The **Detect Magic** Spellbook, stolen from an ancient library. Your family worked in service to an obscure underworld deity, but you lost your faith. Though exiled, you continue to serve, even as an apostate. Detect Magic: You can see or hear nearby magical auras. _Becomes warm to the touch when magic is used nearby._",
+              "items": [
+                {
+                  "name": "Spellbook (Detect Magic)",
+                  "spell": "Detect Magic"
+                }
+              ]
+            },
+            {
+              "description": "A **plague doctor's mask**, after its owner succumbed to the disease that wiped out everyone you once knew. They should have kept it on.",
+              "items": [
+                {
+                  "name": "Plague Doctor's Mask"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "question": "What tool was invaluable in your work?",
+          "die": "d6",
+          "options": [
+            {
+              "description": "**Manacles**: Though old, it's still effective even against the very strong. You don't have the key.",
+              "items": [
+                {
+                  "name": "Manacles"
+                }
+              ]
+            },
+            {
+              "description": "**Sponge**: Supposedly made from the remains of a rare sea creature. It never seems to dry out.",
+              "items": [
+                {
+                  "name": "Sponge"
+                }
+              ]
+            },
+            {
+              "description": "**Pulley**: Great for moving gravestones, rocks, or even bodies.",
+              "items": [
+                {
+                  "name": "Pulley"
+                }
+              ]
+            },
+            {
+              "description": "**Incense**: Perfect for rituals or to keep the flies at bay. Cools the blood.",
+              "items": [
+                {
+                  "name": "Incense",
+                  "petty": true
+                }
+              ]
+            },
+            {
+              "description": "**Crowbar**: d6 damage. Sometimes you just need to get the damn thing open!",
+              "items": [
+                {
+                  "name": "Crowbar"
+                }
+              ]
+            },
+            {
+              "description": "**Repellent**: Powerful stuff. Its faded label makes it unclear what it is actually _meant_ to repel, though. Perhaps everything. 3 uses.",
+              "items": [
+                {
+                  "name": "Repellent",
+                  "uses": 3
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "keywords": [
+        "death",
+        "religious"
+      ],
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "attribution": {
+        "title": "Bonekeeper",
+        "work": "Cairn Second Edition",
+        "authors": [
+          "Yochai Gal"
+        ],
+        "copyright": "© Yochai Gal",
+        "sourceUrl": "https://cairnrpg.com/second-edition/backgrounds/bonekeeper/",
+        "support": [
+          {
+            "label": "Cairn Store: Player's Guide, Second Edition",
+            "url": "https://store.cairnrpg.com/products/cairn-players-guide-second-edition"
+          },
+          {
+            "label": "Cairn Store: Warden's Guide, Second Edition",
+            "url": "https://store.cairnrpg.com/products/cairn-wardens-guide-second-edition"
+          },
+          {
+            "label": "Print copies and PDFs (all stores)",
+            "url": "https://cairnrpg.com/second-edition/print-copies/"
+          }
+        ],
+        "changes": "Transcribed from the cairnrpg.com text into structured data. Items, their stats, bonus gold and companions are recorded as fields; three-column tables are joined into one description per option; links are removed. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Bonekeeper\" from Cairn Second Edition by Yochai Gal (https://cairnrpg.com/second-edition/backgrounds/bonekeeper/), licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "cleric",
+      "name": "Cleric",
+      "source": "backgrounds-for-cairn",
+      "description": "You have dedicated yourself to a great and worthy cause. Divine powers help you in your quests.",
+      "names": [
+        "Aleena",
+        "Petra",
+        "Gorm",
+        "Thaddeus",
+        "Claude",
+        "Silvermoon",
+        "Henrik",
+        "Radija",
+        "Beldinas",
+        "Crysania"
+      ],
+      "startingGold": "3d6",
+      "startingGear": [
+        {
+          "name": "Rations",
+          "uses": 3
+        },
+        {
+          "name": "Lantern"
+        },
+        {
+          "name": "Oil",
+          "uses": 6
+        },
+        {
+          "name": "Brigandine",
+          "armor": 1,
+          "bulky": true
+        },
+        {
+          "name": "Mace",
+          "damage": "d8"
+        },
+        {
+          "name": "Holy Symbol",
+          "petty": true
+        }
+      ],
+      "tables": [
+        {
+          "question": "What is the source of your power?",
+          "die": "d6",
+          "options": [
+            {
+              "description": "The Celestial Realms and the Darkness Above. Take an Astrolabe of Control Weather.",
+              "items": [
+                {
+                  "name": "Astrolabe of Control Weather"
+                }
+              ]
+            },
+            {
+              "description": "The Wood Spirits. Take a Hazel Rod of Control Plants.",
+              "items": [
+                {
+                  "name": "Hazel Rod of Control Plants"
+                }
+              ]
+            },
+            {
+              "description": "The Deep Sea. Take a Pure Water Vial of Cone of Foam.",
+              "items": [
+                {
+                  "name": "Pure Water Vial of Cone of Foam"
+                }
+              ]
+            },
+            {
+              "description": "The Old Powers of the Earth. Take an Ancient Dark Stone of Summon Idol.",
+              "items": [
+                {
+                  "name": "Ancient Dark Stone of Summon Idol"
+                }
+              ]
+            },
+            {
+              "description": "A Wise Philosophy. Take a Talisman of Pacify.",
+              "items": [
+                {
+                  "name": "Talisman of Pacify"
+                }
+              ]
+            },
+            {
+              "description": "Your Long Dead Ancestors. Take a Candle of Ward.",
+              "items": [
+                {
+                  "name": "Candle of Ward"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "question": "What is your alignment?",
+          "die": "d6",
+          "options": [
+            {
+              "description": "Lawful Good: Take an Iron Rod of Justice.",
+              "items": [
+                {
+                  "name": "Iron Rod of Justice"
+                }
+              ]
+            },
+            {
+              "description": "Lawful Neutral: Take a Scroll of Laws (petty).",
+              "items": [
+                {
+                  "name": "Scroll of Laws",
+                  "petty": true
+                }
+              ]
+            },
+            {
+              "description": "Neutral Good: Take an Hourglass.",
+              "items": [
+                {
+                  "name": "Hourglass"
+                }
+              ]
+            },
+            {
+              "description": "True Neutral: Take a Beige Cloak.",
+              "items": [
+                {
+                  "name": "Beige Cloak"
+                }
+              ]
+            },
+            {
+              "description": "Chaotic Good: Take a Tin of Paint.",
+              "items": [
+                {
+                  "name": "Tin of Paint"
+                }
+              ]
+            },
+            {
+              "description": "Chaotic Neutral: Take a Sedative (petty, 1 use).",
+              "items": [
+                {
+                  "name": "Sedative",
+                  "petty": true,
+                  "uses": 1
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "keywords": [
+        "classic-class",
+        "religious"
+      ],
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "attribution": {
+        "title": "Cleric",
+        "work": "Backgrounds for Cairn",
+        "authors": [
+          "Gordon McCormick"
+        ],
+        "copyright": "© Gordon McCormick",
+        "sourceUrl": "https://magisterical.itch.io/backgrounds-for-cairn",
+        "support": [
+          {
+            "label": "itch.io: Backgrounds for Cairn (pay what you want)",
+            "url": "https://magisterical.itch.io/backgrounds-for-cairn"
+          }
+        ],
+        "changes": "Transcribed from the PDF into structured data. Items, their stats, bonus gold and companions are recorded as fields; text formatting is not kept. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Cleric\" from Backgrounds for Cairn by Gordon McCormick (https://magisterical.itch.io/backgrounds-for-cairn), licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "cutpurse",
+      "name": "Cutpurse",
+      "source": "cairn-2e",
+      "description": "You live in the grey space between those who have power and those who don’t. You find opportunity where others see only chaos. With nimble fingers, you unburden both the richest merchant and the lowliest guard.",
+      "names": [
+        "Arlo",
+        "Lyra",
+        "Eamon",
+        "Salina",
+        "Elara",
+        "Freya",
+        "Bull",
+        "Sparrow",
+        "Ivy",
+        "Silas"
+      ],
+      "startingGold": "3d6",
+      "startingGear": [
+        {
+          "name": "Rations",
+          "uses": 3
+        },
+        {
+          "name": "Torch",
+          "uses": 3
+        },
+        {
+          "name": "Twin Daggers",
+          "damage": "d6+d6",
+          "bulky": true
+        },
+        {
+          "name": "Padded Leather",
+          "armor": 1
+        },
+        {
+          "name": "Lockpicks"
+        },
+        {
+          "name": "Black Outfit",
+          "petty": true
+        }
+      ],
+      "tables": [
+        {
+          "question": "What was your last big job?",
+          "die": "d6",
+          "options": [
+            {
+              "description": "A noble's summer home. The place was full of fancy wine (+20gp) but not much else. Take **Fence Cutters**.",
+              "bonusGold": 20,
+              "items": [
+                {
+                  "name": "Fence Cutters"
+                }
+              ]
+            },
+            {
+              "description": "A bank. (You were caught.) You bear a brand only visible by firelight, and anyone who sees the mark can ask you for a beer. Take **Retractable Wires**.",
+              "items": [
+                {
+                  "name": "Retractable Wires"
+                }
+              ]
+            },
+            {
+              "description": "A guild warehouse. Take a **Ladder** (_bulky_, 10ft) and **Blinding Powder** (1 use).",
+              "items": [
+                {
+                  "name": "Ladder",
+                  "bulky": true
+                },
+                {
+                  "name": "Blinding Powder",
+                  "uses": 1
+                }
+              ]
+            },
+            {
+              "description": "Moneylender. Someone beat you to the job but left behind a **Scroll** of _Arcane Eye_ (_petty_). _Arcane Eye_: You can see through a magical floating eyeball that flies around at your command.",
+              "items": [
+                {
+                  "name": "Scroll (Arcane Eye)",
+                  "spell": "Arcane Eye",
+                  "petty": true
+                }
+              ]
+            },
+            {
+              "description": "Constable's quarters. You escaped but left some friends behind. Take **Strong Silk Rope** (30ft) and a queasy feeling.",
+              "items": [
+                {
+                  "name": "Strong Silk Rope"
+                }
+              ]
+            },
+            {
+              "description": "A university. You were seen but not pursued. You still don't know why. Take **Smoke Pellets** (3 uses).",
+              "items": [
+                {
+                  "name": "Smoke Pellets",
+                  "uses": 3
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "question": "What helps you steal?",
+          "die": "d6",
+          "options": [
+            {
+              "description": "**Catring**: 2 charges. Climb up walls and fall safely. **Recharge**: Place the ring on a stray cat's tail.",
+              "items": [
+                {
+                  "name": "Catring",
+                  "charges": 2,
+                  "maxCharges": 2
+                }
+              ]
+            },
+            {
+              "description": "**Gildfinger**: 1 charge. A finger glove that mimics any mundane key. **Recharge**: Bundle it with at least 100gp for a night.",
+              "items": [
+                {
+                  "name": "Gildfinger",
+                  "charges": 1,
+                  "maxCharges": 1
+                }
+              ]
+            },
+            {
+              "description": "**Glimpse Glass**: 3 uses. A monocle that lets you see through walls or other obstructions. It shatters after the last use.",
+              "items": [
+                {
+                  "name": "Glimpse Glass",
+                  "uses": 3
+                }
+              ]
+            },
+            {
+              "description": "**Sweetwhistle**: 1 charge. Listeners hear a soft, familiar voice in the distance that they cannot resist following. **Recharge**: Lose a dear memory. (Describe it.)",
+              "items": [
+                {
+                  "name": "Sweetwhistle",
+                  "charges": 1,
+                  "maxCharges": 1
+                }
+              ]
+            },
+            {
+              "description": "**Vagrant's Veil**: 1 charge. Wear it to blend seamlessly into crowds, appearing as a simple pauper. **Recharge**: Donate the day's winnings to the poor. _Petty_",
+              "items": [
+                {
+                  "name": "Vagrant's Veil",
+                  "charges": 1,
+                  "maxCharges": 1
+                }
+              ]
+            },
+            {
+              "description": "**Reverse Teetotum**: 1 use. When spun, time skips backwards 30 seconds. Everyone remembers what happened.",
+              "items": [
+                {
+                  "name": "Reverse Teetotum",
+                  "uses": 1
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "keywords": [
+        "rogue",
+        "urban"
+      ],
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "attribution": {
+        "title": "Cutpurse",
+        "work": "Cairn Second Edition",
+        "authors": [
+          "Yochai Gal"
+        ],
+        "copyright": "© Yochai Gal",
+        "sourceUrl": "https://cairnrpg.com/second-edition/backgrounds/cutpurse/",
+        "support": [
+          {
+            "label": "Cairn Store: Player's Guide, Second Edition",
+            "url": "https://store.cairnrpg.com/products/cairn-players-guide-second-edition"
+          },
+          {
+            "label": "Cairn Store: Warden's Guide, Second Edition",
+            "url": "https://store.cairnrpg.com/products/cairn-wardens-guide-second-edition"
+          },
+          {
+            "label": "Print copies and PDFs (all stores)",
+            "url": "https://cairnrpg.com/second-edition/print-copies/"
+          }
+        ],
+        "changes": "Transcribed from the cairnrpg.com text into structured data. Items, their stats, bonus gold and companions are recorded as fields; three-column tables are joined into one description per option; links are removed. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Cutpurse\" from Cairn Second Edition by Yochai Gal (https://cairnrpg.com/second-edition/backgrounds/cutpurse/), licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "dwarf",
+      "name": "Dwarf",
+      "source": "backgrounds-for-cairn",
+      "description": "You hail from underneath the mountains, and have traveled to the surface realm far from your clan. You know the rocks as true friends, have a keen eye for battle, and know the songs of old.",
+      "names": [
+        "Thorvald",
+        "Flint",
+        "Denwarf",
+        "Grumski",
+        "Brigga",
+        "Fumblik",
+        "Thanegeld",
+        "Durin",
+        "Kilta",
+        "Norrbag"
+      ],
+      "startingGold": "3d6",
+      "startingGear": [
+        {
+          "name": "Rations",
+          "uses": 3
+        },
+        {
+          "name": "Torch",
+          "uses": 3
+        },
+        {
+          "name": "Brigandine",
+          "armor": 1,
+          "bulky": true
+        },
+        {
+          "name": "Well used Pewter Tankard"
+        },
+        {
+          "name": "Beard Comb",
+          "petty": true
+        },
+        {
+          "name": "Wooden Harp"
+        }
+      ],
+      "tables": [
+        {
+          "question": "What is special about your Axe (d8)?",
+          "die": "d6",
+          "options": [
+            {
+              "description": "It glows a pale blue in the presence of Goblins.",
+              "items": [
+                {
+                  "name": "Axe",
+                  "damage": "d8"
+                }
+              ]
+            },
+            {
+              "description": "It is a Giant Slayer (Enhanced damage against all types of Giants).",
+              "items": [
+                {
+                  "name": "Axe",
+                  "damage": "d8"
+                }
+              ]
+            },
+            {
+              "description": "It was forged with silver-ice (always stays at room temperature regardless of surroundings).",
+              "items": [
+                {
+                  "name": "Axe",
+                  "damage": "d8"
+                }
+              ]
+            },
+            {
+              "description": "It was bonded to you at birth (you never lose its grip).",
+              "items": [
+                {
+                  "name": "Axe",
+                  "damage": "d8"
+                }
+              ]
+            },
+            {
+              "description": "It contains an ancient spirit who whispers advice to you. They have your best interests at heart.",
+              "items": [
+                {
+                  "name": "Axe",
+                  "damage": "d8"
+                }
+              ]
+            },
+            {
+              "description": "It's not an axe, it's a Warhammer (d10, bulky) of the outcast clan.",
+              "items": [
+                {
+                  "name": "Warhammer",
+                  "damage": "d10",
+                  "bulky": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "question": "What heirloom did you bring from your clan?",
+          "die": "d6",
+          "options": [
+            {
+              "description": "A Tapping Hammer (petty).",
+              "items": [
+                {
+                  "name": "Tapping Hammer",
+                  "petty": true
+                }
+              ]
+            },
+            {
+              "description": "An expensive Gem (petty).",
+              "items": [
+                {
+                  "name": "Gem",
+                  "petty": true
+                }
+              ]
+            },
+            {
+              "description": "A Pressed Flower (petty) from a hill dwarf.",
+              "items": [
+                {
+                  "name": "Pressed Flower",
+                  "petty": true
+                }
+              ]
+            },
+            {
+              "description": "War Bagpipes.",
+              "items": [
+                {
+                  "name": "War Bagpipes"
+                }
+              ]
+            },
+            {
+              "description": "A Silver Dagger (d6 damage).",
+              "items": [
+                {
+                  "name": "Silver Dagger",
+                  "damage": "d6"
+                }
+              ]
+            },
+            {
+              "description": "A collection of colorful Beard Ties.",
+              "items": [
+                {
+                  "name": "Beard Ties"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "keywords": [
+        "classic-class",
+        "non-human",
+        "underground"
+      ],
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "attribution": {
+        "title": "Dwarf",
+        "work": "Backgrounds for Cairn",
+        "authors": [
+          "Gordon McCormick"
+        ],
+        "copyright": "© Gordon McCormick",
+        "sourceUrl": "https://magisterical.itch.io/backgrounds-for-cairn",
+        "support": [
+          {
+            "label": "itch.io: Backgrounds for Cairn (pay what you want)",
+            "url": "https://magisterical.itch.io/backgrounds-for-cairn"
+          }
+        ],
+        "changes": "Transcribed from the PDF into structured data. Items, their stats, bonus gold and companions are recorded as fields; text formatting is not kept. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Dwarf\" from Backgrounds for Cairn by Gordon McCormick (https://magisterical.itch.io/backgrounds-for-cairn), licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "elf",
+      "name": "Elf",
+      "source": "backgrounds-for-cairn",
+      "description": "Long have you lived in the safety of the elven woods, but now you have ventured into the lands beyond. You see the beauty in all of nature, and are a champion of life itself.",
+      "names": [
+        "Erewan",
+        "Alleria",
+        "Eridan",
+        "Elora",
+        "Glorfangdon",
+        "Tanis",
+        "Doriath",
+        "Larian",
+        "Osian",
+        "Mallawar"
+      ],
+      "startingGold": "3d6",
+      "startingGear": [
+        {
+          "name": "Elven Rations",
+          "uses": 6
+        },
+        {
+          "name": "Torch",
+          "uses": 3
+        },
+        {
+          "name": "Gambeson",
+          "armor": 1
+        },
+        {
+          "name": "Beautiful Headband",
+          "petty": true
+        },
+        {
+          "name": "Bow",
+          "damage": "d6",
+          "bulky": true
+        },
+        {
+          "name": "Feather light sword",
+          "damage": "d8"
+        }
+      ],
+      "tables": [
+        {
+          "question": "What changed you in a previous age of the world?",
+          "die": "d6",
+          "options": [
+            {
+              "description": "You fought against beasts of flame and shadow. You can sense a demonic presence regardless of its form."
+            },
+            {
+              "description": "You were trapped at the top of a wizard's tower. You have no fear of heights and can easily sleep anywhere."
+            },
+            {
+              "description": "You were tricked into helping forge an evil relic. You can sense cursed objects by placing your hand near them."
+            },
+            {
+              "description": "You lived for centuries with a family of werebears. You can speak the language of bears and know their ancient customs."
+            },
+            {
+              "description": "You became a student of the celestial wonders. By spending three nights observing and talking to the stars you can reveal a new Omen."
+            },
+            {
+              "description": "You were betrayed by the ancestor of one of the other characters. You have a mystical bond to the betrayers descendants and can sense when they are in danger."
+            }
+          ]
+        },
+        {
+          "question": "What do you see with your elf eyes?",
+          "die": "d6",
+          "options": [
+            {
+              "description": "You can see clearly in starlight as if it were day."
+            },
+            {
+              "description": "You can see footprints or animal tracks and know who made them and when."
+            },
+            {
+              "description": "You can see the deception in a swindler’s eyes."
+            },
+            {
+              "description": "You can see through the rain, even in a thunderstorm."
+            },
+            {
+              "description": "If you look at an object for long enough, you can see in your mind's eye who last held it."
+            },
+            {
+              "description": "You can see the natural life span of creatures younger than you."
+            }
+          ]
+        }
+      ],
+      "keywords": [
+        "classic-class",
+        "non-human",
+        "wilderness"
+      ],
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "attribution": {
+        "title": "Elf",
+        "work": "Backgrounds for Cairn",
+        "authors": [
+          "Gordon McCormick"
+        ],
+        "copyright": "© Gordon McCormick",
+        "sourceUrl": "https://magisterical.itch.io/backgrounds-for-cairn",
+        "support": [
+          {
+            "label": "itch.io: Backgrounds for Cairn (pay what you want)",
+            "url": "https://magisterical.itch.io/backgrounds-for-cairn"
+          }
+        ],
+        "changes": "Transcribed from the PDF into structured data. Items, their stats, bonus gold and companions are recorded as fields; text formatting is not kept. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Elf\" from Backgrounds for Cairn by Gordon McCormick (https://magisterical.itch.io/backgrounds-for-cairn), licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "fieldwarden",
+      "name": "Fieldwarden",
+      "source": "cairn-2e",
+      "description": "Protectors of the harvest, defense against pests, thieves, and beasts. A position of great honor, while it lasts: many guardians do not live out their natural lives. Roll a second time on the **Bonds** table.",
+      "names": [
+        "Seed",
+        "Thresh",
+        "Dibber",
+        "Sow",
+        "Stalk",
+        "Harrow",
+        "Cobb",
+        "Flax",
+        "Briar",
+        "Rye"
+      ],
+      "startingGold": "3d6",
+      "startingGear": [
+        {
+          "name": "Rations",
+          "uses": 3
+        },
+        {
+          "name": "Torch",
+          "uses": 3
+        },
+        {
+          "name": "Brigandine",
+          "armor": 1,
+          "bulky": true
+        },
+        {
+          "name": "Sling",
+          "damage": "d6"
+        },
+        {
+          "name": "Hand Axe",
+          "damage": "d6"
+        },
+        {
+          "name": "Repellent",
+          "uses": 3,
+          "tags": [
+            "pick the type"
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "question": "What got the better of you?",
+          "die": "d6",
+          "options": [
+            {
+              "description": "A voracious swarm of pests that swallowed crops and animals alike. With nothing to defend, you left. Take **Gale Seed Extract** (3 uses). Ingesting it lets you sprint with a speed four times your regular rate. Afterward you add two **Fatigue**.",
+              "items": [
+                {
+                  "name": "Gale Seed Extract",
+                  "uses": 3
+                }
+              ]
+            },
+            {
+              "description": "A crop spirit, angered by a poor tithing. The fires consumed nearly everything, and afterward you were able to gather a pouch of **Fireseeds** (d8, _blast_, 4 uses).",
+              "items": [
+                {
+                  "name": "Fireseeds",
+                  "damage": "d8",
+                  "blast": true,
+                  "uses": 4
+                }
+              ]
+            },
+            {
+              "description": "An antlered, toothy demon that nearly ended you. Take a blood-stained **Bone Knife** (d6). On **Critical Damage**, its next attack becomes _enhanced_ from contact with blood.",
+              "items": [
+                {
+                  "name": "Bone Knife",
+                  "damage": "d6"
+                }
+              ]
+            },
+            {
+              "description": "_The Withering_, a type of stem rot from the **Roots**. Take a **Diseased Crop** (6 uses) that quickly decays any plant it touches.",
+              "items": [
+                {
+                  "name": "Diseased Crop",
+                  "uses": 6
+                }
+              ]
+            },
+            {
+              "description": "Wolves, or so you thought. You are now a **Werewolf** [8 HP, 15 STR, 14 DEX, claws (d6+d6), bite (d8)]. Your WIL remains the same. You can _turn_ at will (once per day) but must make a WIL save to revert. Anyone left alive from your attacks must make a WIL save to avoid infection."
+            },
+            {
+              "description": "Crop thieves. Not all of them survived, but you were outnumbered. Start with +d4 HP and a **Cusped Falchion** (d8).",
+              "items": [
+                {
+                  "name": "Cusped Falchion",
+                  "damage": "d8"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "question": "What tool saved your life?",
+          "die": "d6",
+          "options": [
+            {
+              "description": "**Bloodvine Whip**: d8 damage. On **Critical Damage**, it drains the target's blood, granting the weapon's next attack the _blast_ quality",
+              "items": [
+                {
+                  "name": "Bloodvine Whip",
+                  "damage": "d8"
+                }
+              ]
+            },
+            {
+              "description": "**Clatter Keeper**: A hand-cranked device that emits a loud noise, frightening away most creatures.",
+              "items": [
+                {
+                  "name": "Clatter Keeper"
+                }
+              ]
+            },
+            {
+              "description": "**Sun Stick**: Provides ample warmth and light for up to one hour. **Recharge**: Leave in heavy sunlight for a full day. 1 use.",
+              "items": [
+                {
+                  "name": "Sun Stick",
+                  "uses": 1
+                }
+              ]
+            },
+            {
+              "description": "**Root Tether**: When thrown, binds a creature as large as a wolf to the soil for a short time.",
+              "items": [
+                {
+                  "name": "Root Tether"
+                }
+              ]
+            },
+            {
+              "description": "**Greenwhistle**: A small flute that calms plants, making passage through areas heavy with plant life a bit easier.",
+              "items": [
+                {
+                  "name": "Greenwhistle"
+                }
+              ]
+            },
+            {
+              "description": "**Everbloom Band**: A circlet adorned with flowers that never wilt. On **Critical Damage**, the flowers dissolve into dust, but you act as if your save succeeded (STR loss still occurs).",
+              "items": [
+                {
+                  "name": "Everbloom Band"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "keywords": [
+        "martial",
+        "rural"
+      ],
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "attribution": {
+        "title": "Fieldwarden",
+        "work": "Cairn Second Edition",
+        "authors": [
+          "Yochai Gal"
+        ],
+        "copyright": "© Yochai Gal",
+        "sourceUrl": "https://cairnrpg.com/second-edition/backgrounds/fieldwarden/",
+        "support": [
+          {
+            "label": "Cairn Store: Player's Guide, Second Edition",
+            "url": "https://store.cairnrpg.com/products/cairn-players-guide-second-edition"
+          },
+          {
+            "label": "Cairn Store: Warden's Guide, Second Edition",
+            "url": "https://store.cairnrpg.com/products/cairn-wardens-guide-second-edition"
+          },
+          {
+            "label": "Print copies and PDFs (all stores)",
+            "url": "https://cairnrpg.com/second-edition/print-copies/"
+          }
+        ],
+        "changes": "Transcribed from the cairnrpg.com text into structured data. Items, their stats, bonus gold and companions are recorded as fields; three-column tables are joined into one description per option; links are removed. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Fieldwarden\" from Cairn Second Edition by Yochai Gal (https://cairnrpg.com/second-edition/backgrounds/fieldwarden/), licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "fighter",
+      "name": "Fighter",
+      "source": "backgrounds-for-cairn",
+      "description": "You have studied combat and know the ways of war. Many look to you for protection, and you do not flinch from a fight.",
+      "names": [
+        "Thincol",
+        "Caramon",
+        "Allonrik",
+        "Barbadossa",
+        "Kitiara",
+        "Sonja",
+        "Darkblade",
+        "Sturm",
+        "Ephiny",
+        "Scathach"
+      ],
+      "startingGold": "3d6",
+      "startingGear": [
+        {
+          "name": "Rations",
+          "uses": 3
+        },
+        {
+          "name": "Torch",
+          "uses": 3
+        },
+        {
+          "name": "Chainmail",
+          "armor": 2,
+          "bulky": true
+        },
+        {
+          "name": "Sword",
+          "damage": "d8"
+        },
+        {
+          "name": "10’ Pole",
+          "bulky": true
+        },
+        {
+          "name": "Letters from home",
+          "petty": true
+        }
+      ],
+      "tables": [
+        {
+          "question": "Which war did you fight in?",
+          "die": "d6",
+          "options": [
+            {
+              "description": "You defended your homeland against an invading army. Take a Fancy Medal (petty).",
+              "items": [
+                {
+                  "name": "Fancy Medal",
+                  "petty": true
+                }
+              ]
+            },
+            {
+              "description": "You were sent to a distant land to fight against an unknown enemy. Take a Stolen Trinket (petty).",
+              "items": [
+                {
+                  "name": "Stolen Trinket",
+                  "petty": true
+                }
+              ]
+            },
+            {
+              "description": "You fought in a battle between wizards who delved into a frozen city. Take a Fur Cloak of a Winterwolf.",
+              "items": [
+                {
+                  "name": "Fur Cloak of a Winterwolf"
+                }
+              ]
+            },
+            {
+              "description": "You fought alongside Elven warriors against the sadistic serpent-people. Take an Elven Rope (can be retrieved from being anchored with a small tug).",
+              "items": [
+                {
+                  "name": "Elven Rope"
+                }
+              ]
+            },
+            {
+              "description": "You fought alongside noble serpent-people against the cruel invading Elves. Take a Vial of Paralyzing Poison (1 use).",
+              "items": [
+                {
+                  "name": "Vial of Paralyzing Poison",
+                  "uses": 1
+                }
+              ]
+            },
+            {
+              "description": "You fought in the Edition Wars under General Thaco. Take a Hacked Shield (+1 Armor, can be sundered to avoid damage from an attack).",
+              "items": [
+                {
+                  "name": "Hacked Shield",
+                  "armor": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "question": "What title do you hold?",
+          "die": "d6",
+          "options": [
+            {
+              "description": "Veteran: You fight exceptionally well in a group of your comrades."
+            },
+            {
+              "description": "Warrior: You fight exceptionally well on your own."
+            },
+            {
+              "description": "Swordsman: You never lose your grip on your sword."
+            },
+            {
+              "description": "Hero: Bards make songs of your exploits. They say you are as strong as four of your enemies."
+            },
+            {
+              "description": "Swashbuckler: You are trained in disarming your opponents."
+            },
+            {
+              "description": "Myrmidon: Your loyalty is unquestionable."
+            }
+          ]
+        }
+      ],
+      "keywords": [
+        "classic-class",
+        "martial"
+      ],
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "attribution": {
+        "title": "Fighter",
+        "work": "Backgrounds for Cairn",
+        "authors": [
+          "Gordon McCormick"
+        ],
+        "copyright": "© Gordon McCormick",
+        "sourceUrl": "https://magisterical.itch.io/backgrounds-for-cairn",
+        "support": [
+          {
+            "label": "itch.io: Backgrounds for Cairn (pay what you want)",
+            "url": "https://magisterical.itch.io/backgrounds-for-cairn"
+          }
+        ],
+        "changes": "Transcribed from the PDF into structured data. Items, their stats, bonus gold and companions are recorded as fields; text formatting is not kept. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Fighter\" from Backgrounds for Cairn by Gordon McCormick (https://magisterical.itch.io/backgrounds-for-cairn), licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "fletchwind",
+      "name": "Fletchwind",
+      "source": "cairn-2e",
+      "description": "You strike from afar, but that does not make you a coward. You are a musician, the song of your bowstring naught but a warning, singing the silent promise of a quick death.",
+      "names": [
+        "Flint",
+        "Feather",
+        "Crier",
+        "Thunder",
+        "Falcon",
+        "Pluck",
+        "Needle",
+        "Warsong",
+        "Hawk",
+        "Cai"
+      ],
+      "startingGold": "3d6",
+      "startingGear": [
+        {
+          "name": "Rations",
+          "uses": 3
+        },
+        {
+          "name": "Torch",
+          "uses": 3
+        },
+        {
+          "name": "Serrated Knife",
+          "damage": "d6"
+        },
+        {
+          "name": "Boiled Leather",
+          "armor": 1
+        },
+        {
+          "name": "Heartroot Salve",
+          "uses": 1,
+          "tags": [
+            "restores 1d4 STR"
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "question": "How did you earn your bow?",
+          "die": "d6",
+          "options": [
+            {
+              "description": "**War**. If you are first to attack, your bow gains the _blast_ property for the first round."
+            },
+            {
+              "description": "**Falconry**. You keep a falcon [3 hp, 5 STR, 16 DEX, 4 WIL, claws (d6+d6), bite (d8)]. It only eats live game.",
+              "containers": [
+                {
+                  "name": "Falcon",
+                  "slots": 0,
+                  "kind": "pet"
+                }
+              ]
+            },
+            {
+              "description": "**Hunting**. When taking the Supply action, your ability to secure **Rations** increases by **one step** (e.g. 1d4 becomes 1d6)."
+            },
+            {
+              "description": "**Tournaments**. Attacks with your bow are _enhanced_ if the target is immobile."
+            },
+            {
+              "description": "**Training**. If you are the first to attack, melee attacks against you are _impaired_ until you take STR damage."
+            },
+            {
+              "description": "**Scouting**. When taking the Travel action, your presence decreases the chance of getting lost by one step (e.g. 4-in-6 becomes 3-in-6)."
+            }
+          ]
+        },
+        {
+          "question": "What kind of wood is your bow made from?",
+          "die": "d6",
+          "options": [
+            {
+              "description": "**Western Yew** (d6, _bulky_). Can be wielded as a blunt weapon (d6). Noisy.",
+              "items": [
+                {
+                  "name": "Western Yew",
+                  "damage": "d6",
+                  "bulky": true
+                }
+              ]
+            },
+            {
+              "description": "**Sessile Oak** (d8, _bulky_). Slams into targets. On **Critical Damage** something is torn off.",
+              "items": [
+                {
+                  "name": "Sessile Oak",
+                  "damage": "d8",
+                  "bulky": true
+                }
+              ]
+            },
+            {
+              "description": "**Stone Pine** (d6, _bulky_). Produces one use of **Sticky Sap** per day. The sap is highly explosive.",
+              "items": [
+                {
+                  "name": "Stone Pine",
+                  "damage": "d6",
+                  "bulky": true
+                }
+              ]
+            },
+            {
+              "description": "**White Ash** (d6, _bulky_). Can be used in place of a shield in melee combat (+1 Armor).",
+              "items": [
+                {
+                  "name": "White Ash",
+                  "damage": "d6",
+                  "bulky": true
+                }
+              ]
+            },
+            {
+              "description": "**Striped Bamboo** (d6). Collapsible, it only requires one slot (but still requires both hands).",
+              "items": [
+                {
+                  "name": "Striped Bamboo",
+                  "damage": "d6"
+                }
+              ]
+            },
+            {
+              "description": "**Wych Elm** (d6, _bulky_). Protects the bearer from poisons and toxins, so long as they are holding it.",
+              "items": [
+                {
+                  "name": "Wych Elm",
+                  "damage": "d6",
+                  "bulky": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "keywords": [
+        "hunter",
+        "martial"
+      ],
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "attribution": {
+        "title": "Fletchwind",
+        "work": "Cairn Second Edition",
+        "authors": [
+          "Yochai Gal"
+        ],
+        "copyright": "© Yochai Gal",
+        "sourceUrl": "https://cairnrpg.com/second-edition/backgrounds/fletchwind/",
+        "support": [
+          {
+            "label": "Cairn Store: Player's Guide, Second Edition",
+            "url": "https://store.cairnrpg.com/products/cairn-players-guide-second-edition"
+          },
+          {
+            "label": "Cairn Store: Warden's Guide, Second Edition",
+            "url": "https://store.cairnrpg.com/products/cairn-wardens-guide-second-edition"
+          },
+          {
+            "label": "Print copies and PDFs (all stores)",
+            "url": "https://cairnrpg.com/second-edition/print-copies/"
+          }
+        ],
+        "changes": "Transcribed from the cairnrpg.com text into structured data. Items, their stats, bonus gold and companions are recorded as fields; three-column tables are joined into one description per option; links are removed. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Fletchwind\" from Cairn Second Edition by Yochai Gal (https://cairnrpg.com/second-edition/backgrounds/fletchwind/), licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "foundling",
+      "name": "Foundling",
+      "source": "cairn-2e",
+      "description": "An odd birthmark, a strange smell: somehow, the touch of _elsewhere_ still lingers. Wherever you are, you have trouble fitting in. Roll on the **Omens** table (even if you're not the youngest player), but keep the results private for now.",
+      "names": [
+        "Faunus",
+        "Snowdrop",
+        "Wisp",
+        "Silverdew",
+        "Brim",
+        "Solstice",
+        "Steeleye",
+        "Artea",
+        "Gossamer",
+        "Hazel"
+      ],
+      "startingGold": "3d6",
+      "startingGear": [
+        {
+          "name": "Rations",
+          "uses": 3
+        },
+        {
+          "name": "Torch",
+          "uses": 3
+        },
+        {
+          "name": "Salt Pouch"
+        },
+        {
+          "name": "Heirloom Amulet",
+          "petty": true,
+          "tags": [
+            "glows in the presence of magic"
+          ]
+        },
+        {
+          "name": "Sling",
+          "damage": "d6"
+        },
+        {
+          "name": "Dagger",
+          "damage": "d6"
+        }
+      ],
+      "tables": [
+        {
+          "question": "Who took you in?",
+          "die": "d6",
+          "options": [
+            {
+              "description": "An old hunter. You were both quite happy, until it all ended. Take a **Weathered Longbow** (d8, _bulky_) and a **Leather Jerkin** (1 Armor).",
+              "items": [
+                {
+                  "name": "Weathered Longbow",
+                  "damage": "d8",
+                  "bulky": true
+                },
+                {
+                  "name": "Leather Jerkin",
+                  "armor": 1
+                }
+              ]
+            },
+            {
+              "description": "A wizened apothecary, who taught you the healing arts but maintained a clinical detachment. Take a **Healing Unguent** (restores d4 STR, 1 use).",
+              "items": [
+                {
+                  "name": "Healing Unguent",
+                  "uses": 1
+                }
+              ]
+            },
+            {
+              "description": "A druid, who taught you the language of trees. When it came time to , you took with you only a **Gnarled Staff** (d8) and left a promise that one day you would return.",
+              "items": [
+                {
+                  "name": "Gnarled Staff",
+                  "damage": "d8"
+                }
+              ]
+            },
+            {
+              "description": "A gruff blacksmith from a sleepy river town. You were always kept at arm's length. Now the forge is cold, and you've moved on. Take a **Smith's Apron** (_petty_) and a set of **Oft-mended Chain Mail** (2 Armor, _bulky_).",
+              "items": [
+                {
+                  "name": "Smith's Apron",
+                  "petty": true
+                },
+                {
+                  "name": "Oft-mended Chain Mail",
+                  "armor": 2,
+                  "bulky": true
+                }
+              ]
+            },
+            {
+              "description": "A troupe of traveling entertainers. For a time, they were like family to you. One day you woke up and they were gone with no explanation. Take a **Storybook**, a **Dagger** (d6), and some burning questions.",
+              "items": [
+                {
+                  "name": "Storybook"
+                },
+                {
+                  "name": "Dagger",
+                  "damage": "d6"
+                }
+              ]
+            },
+            {
+              "description": "The monks of a secluded forest monastery. When their rules became too strict, and you snuck away. Take a **Monk's Habit** (warm, _petty_) and a **Spellbook** of _Control Plants_. Control Plants: Nearby plants and trees obey you and gain the ability to move at a slow pace. _Leaves grow along the spine, and it smells faintly of decay._",
+              "items": [
+                {
+                  "name": "Monk's Habit",
+                  "petty": true
+                },
+                {
+                  "name": "Spellbook (Control Plants)",
+                  "spell": "Control Plants"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "question": "What keeps bad tidings at bay?",
+          "die": "d6",
+          "options": [
+            {
+              "description": "**Pipeweed**: Your good luck charm. Conversations tend to flow more easily after a smoke. 6 uses.",
+              "items": [
+                {
+                  "name": "Pipeweed",
+                  "uses": 6
+                }
+              ]
+            },
+            {
+              "description": "**Stink Jar**: Shattering this jar releases an odor so foul all nearby must make a STR save or immediately vomit. 1 use.",
+              "items": [
+                {
+                  "name": "Stink Jar",
+                  "uses": 1
+                }
+              ]
+            },
+            {
+              "description": "**Ivy Worm**: A green worm often mistaken for a weed. Swallowed whole, it absorbs any toxins or rot in the body before exiting through the usual way.",
+              "items": [
+                {
+                  "name": "Ivy Worm"
+                }
+              ]
+            },
+            {
+              "description": "**Dream Stone**: A smooth blue stone that helps recall dreams more clearly. Overuse can cause dream-addiction.",
+              "items": [
+                {
+                  "name": "Dream Stone"
+                }
+              ]
+            },
+            {
+              "description": "**Drowning Rod**: A finger-sized wooden stick that doubles in size each time it is fully submerged in water. It does not shrink down again.",
+              "items": [
+                {
+                  "name": "Drowning Rod"
+                }
+              ]
+            },
+            {
+              "description": "**Rabbit's Foot**: You were wearing it when they found you. They say it is the foot of she who left you and that it protects you from witch magic. _Petty_.",
+              "items": [
+                {
+                  "name": "Rabbit's Foot",
+                  "petty": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "keywords": [
+        "otherworldly"
+      ],
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "attribution": {
+        "title": "Foundling",
+        "work": "Cairn Second Edition",
+        "authors": [
+          "Yochai Gal"
+        ],
+        "copyright": "© Yochai Gal",
+        "sourceUrl": "https://cairnrpg.com/second-edition/backgrounds/foundling/",
+        "support": [
+          {
+            "label": "Cairn Store: Player's Guide, Second Edition",
+            "url": "https://store.cairnrpg.com/products/cairn-players-guide-second-edition"
+          },
+          {
+            "label": "Cairn Store: Warden's Guide, Second Edition",
+            "url": "https://store.cairnrpg.com/products/cairn-wardens-guide-second-edition"
+          },
+          {
+            "label": "Print copies and PDFs (all stores)",
+            "url": "https://cairnrpg.com/second-edition/print-copies/"
+          }
+        ],
+        "changes": "Transcribed from the cairnrpg.com text into structured data. Items, their stats, bonus gold and companions are recorded as fields; three-column tables are joined into one description per option; links are removed. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Foundling\" from Cairn Second Edition by Yochai Gal (https://cairnrpg.com/second-edition/backgrounds/foundling/), licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "fungal-forager",
+      "name": "Fungal Forager",
+      "source": "cairn-2e",
+      "description": "You follow the whisperings of the deep earth, the rhythmic pulse of the mycelium forest that grows beneath the surface. The dark holds no terror for you. Also, you really love mushrooms.",
+      "names": [
+        "Unther",
+        "Woozy",
+        "Hilda",
+        "Current",
+        "Leif",
+        "Ratan",
+        "Mourella",
+        "Lal",
+        "Per",
+        "Madrigal"
+      ],
+      "startingGold": "3d6",
+      "startingGear": [
+        {
+          "name": "Rations",
+          "uses": 3
+        },
+        {
+          "name": "Sharpened Trowel",
+          "damage": "d6"
+        },
+        {
+          "name": "Candle Helmet",
+          "armor": 1,
+          "uses": 6,
+          "tags": [
+            "dim"
+          ]
+        },
+        {
+          "name": "Rope (25ft)"
+        },
+        {
+          "name": "Metal Pail"
+        }
+      ],
+      "tables": [
+        {
+          "question": "What strange fungus did you discover?",
+          "die": "d6",
+          "options": [
+            {
+              "description": "**Shrieking Trumpet**. When exposed to light, it screams so loudly that all nearby attacks (including your own) are _impaired_. 2 uses.",
+              "items": [
+                {
+                  "name": "Shrieking Trumpet",
+                  "uses": 2
+                }
+              ]
+            },
+            {
+              "description": "**Torch Fungus**. When crushed, it creates a cold blue light for a short while. 2 uses.",
+              "items": [
+                {
+                  "name": "Torch Fungus",
+                  "uses": 2
+                }
+              ]
+            },
+            {
+              "description": "**Murderous Truffle**. Pungent, highly toxic, and very rare (worth 50gp to assassins). Illegal pretty much everywhere. 1 use.",
+              "items": [
+                {
+                  "name": "Murderous Truffle",
+                  "uses": 1
+                }
+              ]
+            },
+            {
+              "description": "**Hellcap**. Exposure to its aroma causes intense nausea and vomiting. Either way, it clears the room. Bottled (1 use).",
+              "items": [
+                {
+                  "name": "Hellcap",
+                  "uses": 1
+                }
+              ]
+            },
+            {
+              "description": "**Sproutcup**. Ingest to shrink down to the size of a mouse. (Your belongings stay the same size.) You return to normal size within the hour, often in fits and starts. 1 use.",
+              "items": [
+                {
+                  "name": "Sproutcup",
+                  "uses": 1
+                }
+              ]
+            },
+            {
+              "description": "**Rootflower**. A white fungus found only on corpses deep underground. Ingest to restore d6 WIL. You will dream of the dead and their stories. 1 use.",
+              "items": [
+                {
+                  "name": "Rootflower",
+                  "uses": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "question": "What keeps you sane, even in utter darkness?",
+          "die": "d6",
+          "options": [
+            {
+              "description": "**Glowsnail**: Casts a soft, bioluminescent light. Feeds on one ration every two days.",
+              "items": [
+                {
+                  "name": "Glowsnail"
+                }
+              ]
+            },
+            {
+              "description": "**Silk Moth Shawl**: A weatherproof blanket, it can also douse a fire without being damaged.",
+              "items": [
+                {
+                  "name": "Silk Moth Shawl"
+                }
+              ]
+            },
+            {
+              "description": "**Milkflower**: A gentle stimulant. Chewing it makes you immune to _panic_ for the next hour. 3 uses.",
+              "items": [
+                {
+                  "name": "Milkflower",
+                  "uses": 3
+                }
+              ]
+            },
+            {
+              "description": "**Luxcompass**: Hums softly as it moves closer to the Sun. Eventually the noise becomes unbearably loud.",
+              "items": [
+                {
+                  "name": "Luxcompass"
+                }
+              ]
+            },
+            {
+              "description": "**Sloth-Tarp**: A tough and weatherproof fabric, useful for hanging off trees. When inside, you have +1 Armor.",
+              "items": [
+                {
+                  "name": "Sloth-Tarp",
+                  "armor": 1
+                }
+              ]
+            },
+            {
+              "description": "**Miner's Grease**: Great for dislodging a gem, tool, or limb from a tight crack. Highly explosive. 3 uses.",
+              "items": [
+                {
+                  "name": "Miner's Grease",
+                  "uses": 3
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "keywords": [
+        "underground"
+      ],
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "attribution": {
+        "title": "Fungal Forager",
+        "work": "Cairn Second Edition",
+        "authors": [
+          "Yochai Gal"
+        ],
+        "copyright": "© Yochai Gal",
+        "sourceUrl": "https://cairnrpg.com/second-edition/backgrounds/fungal-forager/",
+        "support": [
+          {
+            "label": "Cairn Store: Player's Guide, Second Edition",
+            "url": "https://store.cairnrpg.com/products/cairn-players-guide-second-edition"
+          },
+          {
+            "label": "Cairn Store: Warden's Guide, Second Edition",
+            "url": "https://store.cairnrpg.com/products/cairn-wardens-guide-second-edition"
+          },
+          {
+            "label": "Print copies and PDFs (all stores)",
+            "url": "https://cairnrpg.com/second-edition/print-copies/"
+          }
+        ],
+        "changes": "Transcribed from the cairnrpg.com text into structured data. Items, their stats, bonus gold and companions are recorded as fields; three-column tables are joined into one description per option; links are removed. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Fungal Forager\" from Cairn Second Edition by Yochai Gal (https://cairnrpg.com/second-edition/backgrounds/fungal-forager/), licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "greenwise",
+      "name": "Greenwise",
+      "source": "cairn-2e",
+      "description": "You delve deep into the **Wood**, prying its secrets from between rough boughs and whispering leaves. To this verdant kingdom, you are no mere scholar but its confidant as well.",
+      "names": [
+        "Gunther",
+        "Moss",
+        "Fern",
+        "Lichen",
+        "Root",
+        "Willow",
+        "Sage",
+        "Yarrow",
+        "Rowan",
+        "Ash"
+      ],
+      "startingGold": "3d6",
+      "startingGear": [
+        {
+          "name": "Rations",
+          "uses": 3
+        },
+        {
+          "name": "Torch",
+          "uses": 3
+        },
+        {
+          "name": "Iron Pot"
+        },
+        {
+          "name": "Root Knife",
+          "damage": "d6"
+        },
+        {
+          "name": "Healing Salve",
+          "uses": 1,
+          "tags": [
+            "restore 1d4 STR"
+          ]
+        },
+        {
+          "name": "Twine Bauble",
+          "petty": true,
+          "tags": [
+            "Ward once per day",
+            "Ward: A silver circle 50ft across appears on the ground. Choose one species that cannot cross it."
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "question": "How has the Wood failed you ?",
+          "die": "d6",
+          "options": [
+            {
+              "description": "An ill-tempered forest spirit cursed you for stealing, marking you as an enemy of their kind. Take a **Bezoar Stone**. Ingesting it cures any poison (1 use, unless retrieved).",
+              "items": [
+                {
+                  "name": "Bezoar Stone",
+                  "uses": 1
+                }
+              ]
+            },
+            {
+              "description": "A close friend disappeared into the forest. Now you see their face in any tea you brew. Take a **Soporific Concoction** (3 uses).",
+              "items": [
+                {
+                  "name": "Soporific Concoction",
+                  "uses": 3
+                }
+              ]
+            },
+            {
+              "description": "You were poisoned, losing your sense of taste and smell. You can now withstand noxious fumes and always carry **Antitoxin** (2 uses).",
+              "items": [
+                {
+                  "name": "Antitoxin",
+                  "uses": 2
+                }
+              ]
+            },
+            {
+              "description": "Your radical experiments turned your skin green, and you now gain nourishment as a plant. You don't need **Rations**, but a day without sufficient sunlight and water leaves you _deprived_."
+            },
+            {
+              "description": "Your impressive corpseflower won a local contest then promptly killed a judge. You fled, but not without the **Prize Money (100gp)** and a warrant for your arrest.",
+              "bonusGold": 100
+            },
+            {
+              "description": "You created a restorative tincture that also causes accidental infertility. Take a **Healing Potion** that completely restores STR. Only you know of its unintended side-effects.",
+              "items": [
+                {
+                  "name": "Healing Potion",
+                  "uses": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "question": "What keeps you safe while in the Wood?",
+          "die": "d6",
+          "options": [
+            {
+              "description": "**Amadou**: A vermilion fungus that catches fire quite easily. 3 uses.",
+              "items": [
+                {
+                  "name": "Amadou",
+                  "uses": 3
+                }
+              ]
+            },
+            {
+              "description": "**Delphinium**: Breathe water for up to one hour. 1 use, but can be divided into fractional doses.",
+              "items": [
+                {
+                  "name": "Delphinium",
+                  "uses": 1
+                }
+              ]
+            },
+            {
+              "description": "**Tacky Stalk**: A woody reed that hardens into a permanent adhesive when chewed. 2 uses.",
+              "items": [
+                {
+                  "name": "Tacky Stalk",
+                  "uses": 2
+                }
+              ]
+            },
+            {
+              "description": "**Wisp Lantern**: Caged in wrought iron, provides a dim light so long as the wisp is able to feed on nearby pain and fear.",
+              "items": [
+                {
+                  "name": "Wisp Lantern"
+                }
+              ]
+            },
+            {
+              "description": "**Seed Bomb**: A canvas sack filled with seeds that explode on impact. d6 damage (_blast_, 3 uses).",
+              "items": [
+                {
+                  "name": "Seed Bomb",
+                  "blast": true,
+                  "uses": 3
+                }
+              ]
+            },
+            {
+              "description": "**Briarvine**: Entangles any creature up to horse size (STR to break free). Reusable.",
+              "items": [
+                {
+                  "name": "Briarvine"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "keywords": [
+        "scholar",
+        "wilderness"
+      ],
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "attribution": {
+        "title": "Greenwise",
+        "work": "Cairn Second Edition",
+        "authors": [
+          "Yochai Gal"
+        ],
+        "copyright": "© Yochai Gal",
+        "sourceUrl": "https://cairnrpg.com/second-edition/backgrounds/greenwise/",
+        "support": [
+          {
+            "label": "Cairn Store: Player's Guide, Second Edition",
+            "url": "https://store.cairnrpg.com/products/cairn-players-guide-second-edition"
+          },
+          {
+            "label": "Cairn Store: Warden's Guide, Second Edition",
+            "url": "https://store.cairnrpg.com/products/cairn-wardens-guide-second-edition"
+          },
+          {
+            "label": "Print copies and PDFs (all stores)",
+            "url": "https://cairnrpg.com/second-edition/print-copies/"
+          }
+        ],
+        "changes": "Transcribed from the cairnrpg.com text into structured data. Items, their stats, bonus gold and companions are recorded as fields; three-column tables are joined into one description per option; links are removed. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Greenwise\" from Cairn Second Edition by Yochai Gal (https://cairnrpg.com/second-edition/backgrounds/greenwise/), licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "half-witch",
+      "name": "Half Witch",
+      "source": "cairn-2e",
+      "description": "Born of both the mortal world and the unseen, you are an enigma to some and feared by many. Yours is the tale of what happens when two worlds collide.",
+      "names": [
+        "Solena",
+        "Veles",
+        "Bryn",
+        "Sabine",
+        "Razvan",
+        "Rowena",
+        "Galen",
+        "Nyx",
+        "Vex",
+        "Iwan"
+      ],
+      "startingGold": "3d6",
+      "startingGear": [
+        {
+          "name": "Rations",
+          "uses": 3
+        },
+        {
+          "name": "Torch",
+          "uses": 3
+        },
+        {
+          "name": "Spellbook (Thicket)",
+          "spell": "Thicket",
+          "description": "A thicket of trees and dense brush up to 50ft wide suddenly sprouts up. _Wrapped in vines that must be destroyed again with each use._"
+        },
+        {
+          "name": "Iron Dagger",
+          "damage": "d6"
+        },
+        {
+          "name": "Herbs Pouch",
+          "uses": 3,
+          "tags": [
+            "restore 1 STR"
+          ]
+        },
+        {
+          "name": "Ghillie Suit"
+        }
+      ],
+      "tables": [
+        {
+          "question": "What did you bring back from the Unseelie Court?",
+          "die": "d6",
+          "options": [
+            {
+              "description": "A **Black Rose Fiddle** (_bulky_). Its music causes intense sadness and immobility in nearby mortals. (Others are merely fascinated.) You don't know how to play.",
+              "items": [
+                {
+                  "name": "Black Rose Fiddle",
+                  "bulky": true
+                }
+              ]
+            },
+            {
+              "description": "**Paper legs**. You are extremely light, and can fall a few stories without getting hurt. Try to avoid tearing them or getting them wet.",
+              "items": [
+                {
+                  "name": "Paper Legs"
+                }
+              ]
+            },
+            {
+              "description": "A **Living Nightmare** that dwells within you but manifests whenever you are in danger. It has your same **Attributes** and **HP** and attacks with claws (d8+d8). It disappears on **Critical Damage** (take 1d4 WIL damage), re-appearing again on the next full moon.",
+              "items": [
+                {
+                  "name": "Living Nightmare"
+                }
+              ]
+            },
+            {
+              "description": "A **Raven Familiar** [8 HP, 3 STR, 11 DEX, 13 WIL, beak, (d6)]. It speaks as an intelligent being and is entirely devoted to you.",
+              "containers": [
+                {
+                  "name": "Raven Familiar",
+                  "slots": 0,
+                  "kind": "pet"
+                }
+              ]
+            },
+            {
+              "description": "A **Briar Thorn**. It can pierce any organic material (quite painfully) but when removed leaves no trace of the intrusion.",
+              "items": [
+                {
+                  "name": "Briar Thorn"
+                }
+              ]
+            },
+            {
+              "description": "A Fae creature's **True Name**. Use it to summon its owner for an act of great service, but only once. It could also fetch a hefty price, from the right buyer."
+            }
+          ]
+        },
+        {
+          "question": "What concoction do you carry, and what rare ingredients did you gather to make it?",
+          "die": "d6",
+          "options": [
+            {
+              "description": "**Rebirth Ash**: Remnants of a bark spirit. Sprinkle to reignite a fire that has died or return to life a creature that has died only moments before. 3 uses.",
+              "items": [
+                {
+                  "name": "Rebirth Ash",
+                  "uses": 3
+                }
+              ]
+            },
+            {
+              "description": "**Glamour Feather**: Plume of a firebird. Can make any creature appear convincingly as someone (or something) else. 1 use.",
+              "items": [
+                {
+                  "name": "Glamour Feather",
+                  "uses": 1
+                }
+              ]
+            },
+            {
+              "description": "**Hawthorn Seed**: An acorn from the other side, gathered on the spring equinox. When planted, it sprouts a luxurious shelter, collapsing at moonrise the next day. 1 use.",
+              "items": [
+                {
+                  "name": "Hawthorn Seed",
+                  "uses": 1
+                }
+              ]
+            },
+            {
+              "description": "**Stonetree Sap**: Sap obtained in exchange for blood. Hardens when rubbed on any surface (+1 Armor). 3 uses.",
+              "items": [
+                {
+                  "name": "Stonetree Sap",
+                  "armor": 1,
+                  "uses": 3
+                }
+              ]
+            },
+            {
+              "description": "**Nightdust Powder**: Made from the ritual burning of six owls. When tossed in the air, day turns to night for a short while. 2 uses.",
+              "items": [
+                {
+                  "name": "Nightdust Powder",
+                  "uses": 2
+                }
+              ]
+            },
+            {
+              "description": "**Hex Stone**: Gathered from a river that flows from the _other side_. Removed from its iron tin, it can absorb the effects of an active magical effect. If destroyed, the magic is released. 1 use.",
+              "items": [
+                {
+                  "name": "Hex Stone",
+                  "uses": 1
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "keywords": [
+        "otherworldly",
+        "spellcaster"
+      ],
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "attribution": {
+        "title": "Half Witch",
+        "work": "Cairn Second Edition",
+        "authors": [
+          "Yochai Gal"
+        ],
+        "copyright": "© Yochai Gal",
+        "sourceUrl": "https://cairnrpg.com/second-edition/backgrounds/half-witch/",
+        "support": [
+          {
+            "label": "Cairn Store: Player's Guide, Second Edition",
+            "url": "https://store.cairnrpg.com/products/cairn-players-guide-second-edition"
+          },
+          {
+            "label": "Cairn Store: Warden's Guide, Second Edition",
+            "url": "https://store.cairnrpg.com/products/cairn-wardens-guide-second-edition"
+          },
+          {
+            "label": "Print copies and PDFs (all stores)",
+            "url": "https://cairnrpg.com/second-edition/print-copies/"
+          }
+        ],
+        "changes": "Transcribed from the cairnrpg.com text into structured data. Items, their stats, bonus gold and companions are recorded as fields; three-column tables are joined into one description per option; links are removed. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Half Witch\" from Cairn Second Edition by Yochai Gal (https://cairnrpg.com/second-edition/backgrounds/half-witch/), licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "halfling",
+      "name": "Halfling",
+      "source": "backgrounds-for-cairn",
+      "description": "Adventure, excitement, most halflings do not crave these things but you are different! Some spirit drives you to seek out new experiences in the wide world far from the safety of home.",
+      "names": [
+        "Ranon",
+        "Mims",
+        "Loberlin",
+        "Jaervosz",
+        "Pumpkin",
+        "Dehlia",
+        "Erinis",
+        "Gretchin",
+        "Lobelia",
+        "Bungo"
+      ],
+      "startingGold": "3d6",
+      "startingGear": [
+        {
+          "name": "Rations",
+          "uses": 6
+        },
+        {
+          "name": "Torch",
+          "uses": 3
+        },
+        {
+          "name": "Sling",
+          "damage": "d6"
+        },
+        {
+          "name": "Cudgel",
+          "damage": "d6"
+        },
+        {
+          "name": "Rope"
+        },
+        {
+          "name": "Smoking Pipe and pipeweed",
+          "uses": 6
+        }
+      ],
+      "tables": [
+        {
+          "question": "How are you different to the stay at home halflings?",
+          "die": "d6",
+          "options": [
+            {
+              "description": "You have no fear, and terror is an alien concept to you."
+            },
+            {
+              "description": "You always wanted to see the deep woods after an encounter with a forest spirit when you were young. Take a Faery Mark on your hand or face."
+            },
+            {
+              "description": "You were friends with a wizard who disappeared and one day you will find them again. Take a Scroll of Mirrorwalk (petty).",
+              "items": [
+                {
+                  "name": "Scroll (Mirrorwalk)",
+                  "spell": "Mirrorwalk",
+                  "petty": true
+                }
+              ]
+            },
+            {
+              "description": "You were found as a babe during a magical storm. Any magic has a 2 in 6 chance of not affecting you."
+            },
+            {
+              "description": "You long for battle as in the tales of the tall folk. Take a Boar Spear (d10 bulky)",
+              "items": [
+                {
+                  "name": "Boar Spear",
+                  "damage": "d10",
+                  "bulky": true
+                }
+              ]
+            },
+            {
+              "description": "You are addicted to stealing coins and jewels. You don't care to keep them, but you have to collect them all... Take an extra 3d6 Gold."
+            }
+          ]
+        },
+        {
+          "question": "What home comfort did you bring with you?",
+          "die": "d6",
+          "options": [
+            {
+              "description": "A Cooking Pot that doubles as a helmet (+1 Armor).",
+              "items": [
+                {
+                  "name": "Cooking Pot",
+                  "armor": 1
+                }
+              ]
+            },
+            {
+              "description": "A Shield (+1 Armor) with attachable legs to turn it into a functioning table.",
+              "items": [
+                {
+                  "name": "Shield",
+                  "armor": 1
+                }
+              ]
+            },
+            {
+              "description": "Powdered Lemon Drink (petty, restores d4 STR).",
+              "items": [
+                {
+                  "name": "Powdered Lemon Drink",
+                  "petty": true
+                }
+              ]
+            },
+            {
+              "description": "Granny’s Hot Tea Cup - liquid inside never cools.",
+              "items": [
+                {
+                  "name": "Granny's Hot Tea Cup"
+                }
+              ]
+            },
+            {
+              "description": "Old Fletch's Pillow - creates a zone of silence around the head of anyone laying on it.",
+              "items": [
+                {
+                  "name": "Old Fletch's Pillow"
+                }
+              ]
+            },
+            {
+              "description": "A Bag of Marbles (petty), including one which soothes the mind if played with.",
+              "items": [
+                {
+                  "name": "Bag of Marbles",
+                  "petty": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "keywords": [
+        "classic-class",
+        "non-human"
+      ],
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "attribution": {
+        "title": "Halfling",
+        "work": "Backgrounds for Cairn",
+        "authors": [
+          "Gordon McCormick"
+        ],
+        "copyright": "© Gordon McCormick",
+        "sourceUrl": "https://magisterical.itch.io/backgrounds-for-cairn",
+        "support": [
+          {
+            "label": "itch.io: Backgrounds for Cairn (pay what you want)",
+            "url": "https://magisterical.itch.io/backgrounds-for-cairn"
+          }
+        ],
+        "changes": "Transcribed from the PDF into structured data. Items, their stats, bonus gold and companions are recorded as fields; text formatting is not kept. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Halfling\" from Backgrounds for Cairn by Gordon McCormick (https://magisterical.itch.io/backgrounds-for-cairn), licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "hexenbane",
+      "name": "Hexenbane",
+      "source": "cairn-2e",
+      "description": "You are a mere digit on the unerring hand of justice. You go where others fear to tread, unyielding and unbroken.",
+      "names": [
+        "Percival",
+        "Felix",
+        "Isolde",
+        "Wolfram",
+        "Aldric",
+        "Eira",
+        "Oswin",
+        "Ivor",
+        "Brunhilda",
+        "Beatrix"
+      ],
+      "startingGold": "3d6",
+      "startingGear": [
+        {
+          "name": "Rations",
+          "uses": 3
+        },
+        {
+          "name": "Torch",
+          "uses": 3
+        },
+        {
+          "name": "Vestments of the Order",
+          "petty": true
+        },
+        {
+          "name": "Blessed Tinctures"
+        },
+        {
+          "name": "Silver Knife",
+          "damage": "d6"
+        },
+        {
+          "name": "Crossbow",
+          "damage": "d8",
+          "bulky": true
+        }
+      ],
+      "tables": [
+        {
+          "question": "To which order do you belong?",
+          "die": "d6",
+          "options": [
+            {
+              "description": "**Order of the Crossroads**. Take a **Pocket Leyfinder**. It points to nearby ley lines and other sources of arcane power. If you lose it, the punishment is death.",
+              "items": [
+                {
+                  "name": "Pocket Leyfinder"
+                }
+              ]
+            },
+            {
+              "description": "**Order of the Bleeding Star**. Take a **Star-Iron Mace** (d8). It shines faintly in darkness and becomes very hot in the presence of witchcraft.",
+              "items": [
+                {
+                  "name": "Star-Iron Mace",
+                  "damage": "d8"
+                }
+              ]
+            },
+            {
+              "description": "**Order of the Glass Sigil**. Take a short sword (d8) and chainmail (2 Armor, _bulky_). You have contacts in most towns (the more rural, the better) willing to provide aid, food, or even weapons.",
+              "items": [
+                {
+                  "name": "Short sword",
+                  "damage": "d8"
+                },
+                {
+                  "name": "Chainmail",
+                  "armor": 2,
+                  "bulky": true
+                }
+              ]
+            },
+            {
+              "description": "**Order of the Blank Eye**. Take a **Voidglass Shard**. Peer through it to see invisible marks, creatures, and other magical effects. Lose the use of your eye for an hour afterwards (you are _deprived_).",
+              "items": [
+                {
+                  "name": "Voidglass Shard"
+                }
+              ]
+            },
+            {
+              "description": "**Order of Canaas**. Once per day, you can change into a wolf. Take a **Quicksilver Chain**. Without it, you are unable to shift back.",
+              "items": [
+                {
+                  "name": "Quicksilver Chain"
+                }
+              ]
+            },
+            {
+              "description": "**Order of the Silent Veil**. Take a **Quell Stone** (2 uses) wrapped in burlap. Extinguishes any nearby flames once exposed to air.",
+              "items": [
+                {
+                  "name": "Quell Stone",
+                  "uses": 2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "question": "What was your vow?",
+          "die": "d6",
+          "options": [
+            {
+              "description": "**Honesty**. Choose a **weapon type** (blunt, blade, etc). Attacks against you of this type are _impaired_. If your vow is broken, you lose d4 WIL."
+            },
+            {
+              "description": "**Poverty**. You carry the _Disassemble_ **Spellbook**. Only you can use it. If your vow is broken, it explodes (d12 STR damage). Disassemble: Any of your body parts may be detached and reattached at will, without causing pain or damage. You can still control them. _Regenerates any torn or defaced pages._",
+              "items": [
+                {
+                  "name": "Spellbook (Disassemble)",
+                  "spell": "Disassemble"
+                }
+              ]
+            },
+            {
+              "description": "**Selflessness**. You are immune to **mind-altering magical effects**, such as _charm_, _hatred_, _frenzy_, and so on. If you break this vow, you lose d6 WIL."
+            },
+            {
+              "description": "**Mercy**. Choose a **weapon type** (blunt, blade, etc). Attacks with this weapon are _enhanced_. If your vow is broken, you can never use that weapon type again."
+            },
+            {
+              "description": "**Charity**. Once per day you can shrug off a **Fatigue**. If your vow is ever broken, you permanently lose one inventory slot."
+            },
+            {
+              "description": "**Valor**. The first time you inflict **Critical Damage**, you receive +d4 HP, returning to the previous limit at the end of combat. If your vow is broken, you die."
+            }
+          ]
+        }
+      ],
+      "keywords": [
+        "martial",
+        "religious"
+      ],
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "attribution": {
+        "title": "Hexenbane",
+        "work": "Cairn Second Edition",
+        "authors": [
+          "Yochai Gal"
+        ],
+        "copyright": "© Yochai Gal",
+        "sourceUrl": "https://cairnrpg.com/second-edition/backgrounds/hexenbane/",
+        "support": [
+          {
+            "label": "Cairn Store: Player's Guide, Second Edition",
+            "url": "https://store.cairnrpg.com/products/cairn-players-guide-second-edition"
+          },
+          {
+            "label": "Cairn Store: Warden's Guide, Second Edition",
+            "url": "https://store.cairnrpg.com/products/cairn-wardens-guide-second-edition"
+          },
+          {
+            "label": "Print copies and PDFs (all stores)",
+            "url": "https://cairnrpg.com/second-edition/print-copies/"
+          }
+        ],
+        "changes": "Transcribed from the cairnrpg.com text into structured data. Items, their stats, bonus gold and companions are recorded as fields; three-column tables are joined into one description per option; links are removed. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Hexenbane\" from Cairn Second Edition by Yochai Gal (https://cairnrpg.com/second-edition/backgrounds/hexenbane/), licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "jongleur",
+      "name": "Jongleur",
+      "source": "cairn-2e",
+      "description": "What inspires the soul more than song, words, and spectacle? Why practice for years to master the arcane when you've already got real magic inside?",
+      "names": [
+        "Jax",
+        "Selene",
+        "Baladria",
+        "Ada",
+        "Mort",
+        "Saylor",
+        "Tripp",
+        "Lantos",
+        "Echo",
+        "Jubilo"
+      ],
+      "startingGold": "3d6",
+      "startingGear": [
+        {
+          "name": "Rations",
+          "uses": 3
+        },
+        {
+          "name": "Torch",
+          "uses": 3
+        },
+        {
+          "name": "Costume"
+        },
+        {
+          "name": "Simple Instrument (Pipes, Lute, etc.)"
+        },
+        {
+          "name": "Lucky Jerkin",
+          "armor": 1
+        },
+        {
+          "name": "Sling",
+          "damage": "d6"
+        }
+      ],
+      "tables": [
+        {
+          "question": "What happened at your final performance?",
+          "die": "d6",
+          "options": [
+            {
+              "description": "Despite your training in the deadly arts, an actor died and you were blamed. Take a light-weight **Rapier** (d6) and a false identity.",
+              "items": [
+                {
+                  "name": "Rapier",
+                  "damage": "d6"
+                }
+              ]
+            },
+            {
+              "description": "The crowd loved your catchy tune about a noble and his romantic failings. The noble in question, not so much. Take the _Read Mind_ **Spellbook** and a warrant for your arrest. Read Mind: You can hear the surface thoughts of nearby creatures. _Long-term possession can cause the reader to mistake the thoughts of others as their own._",
+              "items": [
+                {
+                  "name": "Read Mind Spellbook"
+                }
+              ]
+            },
+            {
+              "description": "Your debut composition reduced the audience to a gibbering mess, murmuring of bright creatures descending from the night sky. Later you noticed that the notes resembled stellar constellations. Take a **Book On Astronomy**, and a lot of questions.",
+              "items": [
+                {
+                  "name": "Book On Astronomy"
+                }
+              ]
+            },
+            {
+              "description": "You mocked a forgotten trickster god and were cursed for it. You speak only in perfect rhyme. Ironically, this has only made you more popular among your peers. Take a **Thesaurus** (20gp). Without it, you are _deprived_.",
+              "items": [
+                {
+                  "name": "Thesaurus"
+                }
+              ]
+            },
+            {
+              "description": "You were scarred in an on-stage accident. The crowd cheered, thinking it was part of the act. Take well-worn **Stage Mail** (1 Armor), a memorable scar, and a fear of applause.",
+              "items": [
+                {
+                  "name": "Stage Mail",
+                  "armor": 1
+                }
+              ]
+            },
+            {
+              "description": "Your respectable puppeteering skills were matched only by your mimicry. You were so good you were branded a witch (literally) and banished. Take an **Uncanny Hand-Puppet** and a **Rabbit Skull** (_petty_) that protects against charms.",
+              "items": [
+                {
+                  "name": "Uncanny Hand-Puppet"
+                },
+                {
+                  "name": "Rabbit Skull",
+                  "petty": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "question": "What trinket were you unable to leave behind?",
+          "die": "d6",
+          "options": [
+            {
+              "description": "**False Cuffs**: Comfortable, realistic-looking cuffs. Only you know the trick to get out of them.",
+              "items": [
+                {
+                  "name": "False Cuffs"
+                }
+              ]
+            },
+            {
+              "description": "**Pocket Theatre**: A set of small puppets and a folding stage. Good for quick distractions.",
+              "items": [
+                {
+                  "name": "Pocket Theatre"
+                }
+              ]
+            },
+            {
+              "description": "**Ghost Violin**: A dark-gray violin that plays a haunting tune, mirrored by an invisible, distant twin.",
+              "items": [
+                {
+                  "name": "Ghost Violin"
+                }
+              ]
+            },
+            {
+              "description": "**Tragic Tales**: Banned in proper company, this book becomes less bawdy and more harrowing towards the end. Worth **100gp**.",
+              "items": [
+                {
+                  "name": "Tragic Tales"
+                }
+              ]
+            },
+            {
+              "description": "**Mythos Mask**: A plaster mask that allows one to take on a monster's countenance. Once it comes off, add a **Fatigue**.",
+              "items": [
+                {
+                  "name": "Mythos Mask"
+                }
+              ]
+            },
+            {
+              "description": "**Rebreak Glass**: A wine flute that can be broken multiple times, reforming after 24 hours. Makes a really loud noise.",
+              "items": [
+                {
+                  "name": "Rebreak Glass"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "keywords": [
+        "entertainer"
+      ],
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "attribution": {
+        "title": "Jongleur",
+        "work": "Cairn Second Edition",
+        "authors": [
+          "Yochai Gal"
+        ],
+        "copyright": "© Yochai Gal",
+        "sourceUrl": "https://cairnrpg.com/second-edition/backgrounds/jongleur/",
+        "support": [
+          {
+            "label": "Cairn Store: Player's Guide, Second Edition",
+            "url": "https://store.cairnrpg.com/products/cairn-players-guide-second-edition"
+          },
+          {
+            "label": "Cairn Store: Warden's Guide, Second Edition",
+            "url": "https://store.cairnrpg.com/products/cairn-wardens-guide-second-edition"
+          },
+          {
+            "label": "Print copies and PDFs (all stores)",
+            "url": "https://cairnrpg.com/second-edition/print-copies/"
+          }
+        ],
+        "changes": "Transcribed from the cairnrpg.com text into structured data. Items, their stats, bonus gold and companions are recorded as fields; three-column tables are joined into one description per option; links are removed. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Jongleur\" from Cairn Second Edition by Yochai Gal (https://cairnrpg.com/second-edition/backgrounds/jongleur/), licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "kettlewright",
+      "name": "Kettlewright",
+      "source": "cairn-2e",
+      "description": "You are known by the smell of molten metal and the jingle of tin. You are no mere merchant but an artisan of fire and metal.",
+      "names": [
+        "Fergus",
+        "Eon",
+        "Bram",
+        "Idris",
+        "Hester",
+        "Darragh",
+        "Seren",
+        "Rónán",
+        "Berek",
+        "Lorenz"
+      ],
+      "startingGold": "3d6",
+      "startingGear": [
+        {
+          "name": "Rations",
+          "uses": 3
+        },
+        {
+          "name": "Torch",
+          "uses": 3
+        },
+        {
+          "name": "Pincers"
+        },
+        {
+          "name": "Roll of Tin"
+        },
+        {
+          "name": "Gloves",
+          "petty": true
+        },
+        {
+          "name": "Hammer",
+          "damage": "d6"
+        }
+      ],
+      "tables": [
+        {
+          "question": "What is your trade?",
+          "die": "d6",
+          "options": [
+            {
+              "description": "You build small contraptions for local guilds (and don't ask too many questions). Take an extra 40gp and a wanted poster with your face on it. Given time and materials, you can open almost any door or vault.",
+              "bonusGold": 40
+            },
+            {
+              "description": "You deal in home goods and tools, hawking your wares to townspeople across the lands. Take 20gp worth of items from the gear table. You are fluent in the _Traveler's Cant_.",
+              "gearBudget": 20
+            },
+            {
+              "description": "You were a military smelter, before peace destroyed your livelihood. Take a **smelting hammer** (d10, _bulky_) and a **tin helm** (+1 Armor). Given time and adequate materials, you can repair armor.",
+              "items": [
+                {
+                  "name": "Smelting Hammer",
+                  "damage": "d10",
+                  "bulky": true
+                },
+                {
+                  "name": "Tin Helm",
+                  "armor": 1
+                }
+              ]
+            },
+            {
+              "description": "You sell rare and quality items to monasteries and nobles alike. Take a **Spyglass**, a **Necklace** (_petty_) worth 20gp, and a **Scroll** of Mirrorwalk (_petty_).",
+              "items": [
+                {
+                  "name": "Spyglass"
+                },
+                {
+                  "name": "Necklace",
+                  "petty": true
+                },
+                {
+                  "name": "Scroll (Mirrorwalk)",
+                  "spell": "Mirrorwalk",
+                  "petty": true
+                }
+              ]
+            },
+            {
+              "description": "You offer protection as a service, quietly watching for threats as money exchanges hands. You start with **+d4 HP**, and carry a **Long Sword** (d10, _bulky_) and a **Gambeson** (+1 Armor).",
+              "items": [
+                {
+                  "name": "Long Sword",
+                  "damage": "d10",
+                  "bulky": true
+                },
+                {
+                  "name": "Gambeson",
+                  "armor": 1
+                }
+              ]
+            },
+            {
+              "description": "You scavenge raw tin and iron from battlefields, pulling teeth from still-twitching corpses. Start with a young **Donkey** (+4 slots, slow), a **Crossbow** (d8 damage, _bulky_), and a **Saw** (d6).",
+              "items": [
+                {
+                  "name": "Crossbow",
+                  "damage": "d8",
+                  "bulky": true
+                },
+                {
+                  "name": "Saw",
+                  "damage": "d6"
+                }
+              ],
+              "containers": [
+                {
+                  "name": "Donkey",
+                  "slots": 4,
+                  "kind": "mount",
+                  "description": "slow"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "question": "What never fails to get you out of trouble?",
+          "die": "d6",
+          "options": [
+            {
+              "description": "**Fire Eggs**: Six small pellets made of sea salt, wood, and crockery-dust. They explode at low heat (d8, _blast_) but the flames dissipate quickly.",
+              "items": [
+                {
+                  "name": "Fire Eggs",
+                  "damage": "d8",
+                  "blast": true
+                }
+              ]
+            },
+            {
+              "description": "**Black Tar**: Versatile: both sticky and highly flammable. 3 uses.",
+              "items": [
+                {
+                  "name": "Black Tar",
+                  "uses": 3
+                }
+              ]
+            },
+            {
+              "description": "**Spiked Boots**: Cracks heads (d8) as easily as it does ice and muck. Travel is also a bit slower, but easier.",
+              "items": [
+                {
+                  "name": "Spiked Boots",
+                  "damage": "d8"
+                }
+              ]
+            },
+            {
+              "description": "**Tinker's Paste**: Seals shut any fist-sized opening. 3 uses.",
+              "items": [
+                {
+                  "name": "Tinker's Paste",
+                  "uses": 3
+                }
+              ]
+            },
+            {
+              "description": "**Fireworks**: A dazzling albeit dangerous display. Enough explosive material to blow off a finger or three. 2 uses remain.",
+              "items": [
+                {
+                  "name": "Fireworks",
+                  "uses": 2
+                }
+              ]
+            },
+            {
+              "description": "**Carrion Cat**: A clever pet, small enough to hide in your pack (_bulky_), but strong enough to scare off smaller predators. Requires one **Ration** a day, and it must be meat.",
+              "items": [
+                {
+                  "name": "Carrion Cat",
+                  "bulky": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "keywords": [
+        "artisan"
+      ],
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "attribution": {
+        "title": "Kettlewright",
+        "work": "Cairn Second Edition",
+        "authors": [
+          "Yochai Gal"
+        ],
+        "copyright": "© Yochai Gal",
+        "sourceUrl": "https://cairnrpg.com/second-edition/backgrounds/kettlewright/",
+        "support": [
+          {
+            "label": "Cairn Store: Player's Guide, Second Edition",
+            "url": "https://store.cairnrpg.com/products/cairn-players-guide-second-edition"
+          },
+          {
+            "label": "Cairn Store: Warden's Guide, Second Edition",
+            "url": "https://store.cairnrpg.com/products/cairn-wardens-guide-second-edition"
+          },
+          {
+            "label": "Print copies and PDFs (all stores)",
+            "url": "https://cairnrpg.com/second-edition/print-copies/"
+          }
+        ],
+        "changes": "Transcribed from the cairnrpg.com text into structured data. Items, their stats, bonus gold and companions are recorded as fields; three-column tables are joined into one description per option; links are removed. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Kettlewright\" from Cairn Second Edition by Yochai Gal (https://cairnrpg.com/second-edition/backgrounds/kettlewright/), licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "magic-user",
+      "name": "Magic-User",
+      "source": "backgrounds-for-cairn",
+      "description": "You study the powers of magic and the secret ways of the world. Spellbooks are your obsession.",
+      "names": [
+        "Bargle",
+        "Dalamar",
+        "Fistandandiddlyitus",
+        "Eriadna",
+        "Teriak",
+        "Skarda",
+        "Teldon",
+        "Presto",
+        "Sadira",
+        "Kareena"
+      ],
+      "startingGold": "3d6",
+      "startingGear": [
+        {
+          "name": "Rations",
+          "uses": 3
+        },
+        {
+          "name": "Torch",
+          "uses": 3
+        },
+        {
+          "name": "Dagger",
+          "damage": "d6"
+        },
+        {
+          "name": "The Detect Magic Spellbook",
+          "spell": "Detect Magic"
+        },
+        {
+          "name": "Parchment",
+          "uses": 3
+        },
+        {
+          "name": "Chalk",
+          "petty": true
+        }
+      ],
+      "tables": [
+        {
+          "question": "What is your area of magical study?",
+          "die": "d6",
+          "options": [
+            {
+              "description": "Abjuration: Take a Bag of Powdered Iron and Silver (petty).",
+              "items": [
+                {
+                  "name": "Bag of Powdered Iron and Silver",
+                  "petty": true
+                }
+              ]
+            },
+            {
+              "description": "Divination: Take a Crytal Prism (petty).",
+              "items": [
+                {
+                  "name": "Crytal Prism",
+                  "petty": true
+                }
+              ]
+            },
+            {
+              "description": "Evocation: Take a Glass Rod (petty) and a Piece of Fur (petty).",
+              "items": [
+                {
+                  "name": "Glass Rod",
+                  "petty": true
+                },
+                {
+                  "name": "Piece of Fur",
+                  "petty": true
+                }
+              ]
+            },
+            {
+              "description": "Illusion: Take an Eyelash encased in gum arabic (petty).",
+              "items": [
+                {
+                  "name": "Eyelash encased in gum arabic",
+                  "petty": true
+                }
+              ]
+            },
+            {
+              "description": "Necromancy: Take a Bag of Rat Skulls.",
+              "items": [
+                {
+                  "name": "Bag of Rat Skulls"
+                }
+              ]
+            },
+            {
+              "description": "All Magic: Take a Crystal Staff.",
+              "items": [
+                {
+                  "name": "Crystal Staff"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "question": "What title do you hold?",
+          "die": "d6",
+          "options": [
+            {
+              "description": "Medium: Take the Raise Spirit Spellbook.",
+              "items": [
+                {
+                  "name": "Spellbook (Raise Spirit)",
+                  "spell": "Raise Spirit"
+                }
+              ]
+            },
+            {
+              "description": "Seer: Take the Arcane Eye Spellbook.",
+              "items": [
+                {
+                  "name": "Spellbook (Arcane Eye)",
+                  "spell": "Arcane Eye"
+                }
+              ]
+            },
+            {
+              "description": "Conjurer: Take the Flare Spellbook.",
+              "items": [
+                {
+                  "name": "Spellbook (Flare)",
+                  "spell": "Flare"
+                }
+              ]
+            },
+            {
+              "description": "Theurgist: Take the Shield Spellbook.",
+              "items": [
+                {
+                  "name": "Spellbook (Shield)",
+                  "spell": "Shield"
+                }
+              ]
+            },
+            {
+              "description": "Magician: Take the Charm Spellbook.",
+              "items": [
+                {
+                  "name": "Spellbook (Charm)",
+                  "spell": "Charm"
+                }
+              ]
+            },
+            {
+              "description": "Enchanter: Take the Sleep Spellbook.",
+              "items": [
+                {
+                  "name": "Spellbook (Sleep)",
+                  "spell": "Sleep"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "keywords": [
+        "classic-class",
+        "scholar",
+        "spellcaster"
+      ],
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "attribution": {
+        "title": "Magic-User",
+        "work": "Backgrounds for Cairn",
+        "authors": [
+          "Gordon McCormick"
+        ],
+        "copyright": "© Gordon McCormick",
+        "sourceUrl": "https://magisterical.itch.io/backgrounds-for-cairn",
+        "support": [
+          {
+            "label": "itch.io: Backgrounds for Cairn (pay what you want)",
+            "url": "https://magisterical.itch.io/backgrounds-for-cairn"
+          }
+        ],
+        "changes": "Transcribed from the PDF into structured data. Items, their stats, bonus gold and companions are recorded as fields; text formatting is not kept. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Magic-User\" from Backgrounds for Cairn by Gordon McCormick (https://magisterical.itch.io/backgrounds-for-cairn), licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "marchguard",
+      "name": "Marchguard",
+      "source": "cairn-2e",
+      "description": "Bound by blood Oath to patrol the border and protect the realm. Once sworn, the Oath cannot be broken. The Guard always finds their own.",
+      "names": [
+        "Gann",
+        "Light",
+        "Saoirse",
+        "Frost",
+        "Thorn",
+        "Reed",
+        "Dirk",
+        "Ragnar",
+        "Brie",
+        "Aasim"
+      ],
+      "startingGold": "3d6",
+      "startingGear": [
+        {
+          "name": "Rations",
+          "uses": 3
+        },
+        {
+          "name": "Lantern"
+        },
+        {
+          "name": "Oil Can",
+          "uses": 6
+        },
+        {
+          "name": "Long Sword",
+          "damage": "d10",
+          "bulky": true
+        },
+        {
+          "name": "Boiled Leather",
+          "armor": 1
+        }
+      ],
+      "tables": [
+        {
+          "question": "Why did you take the Oath?",
+          "die": "d6",
+          "options": [
+            {
+              "description": "Your family has a long tradition of serving, and you were trained from an early age on how to survive in the wild. When taking the Supply action, your yield increases by one step (e.g. 1d4 > 1d6)."
+            },
+            {
+              "description": "As a convict, the Oath was simply a means of avoiding punishment. Take a set of **Lockpicks** and the **Key** (_petty_) to a safehouse.",
+              "items": [
+                {
+                  "name": "Lockpicks"
+                },
+                {
+                  "name": "Safehouse Key",
+                  "petty": true
+                }
+              ]
+            },
+            {
+              "description": "Noble-born, you joined to escape family trouble. Take a **Goosefelt Tarp** (fits two) that you stole before leaving home.",
+              "items": [
+                {
+                  "name": "Goosefelt Tarp"
+                }
+              ]
+            },
+            {
+              "description": "When your family lost everything, you took the Oath to avoid becoming a burden. Take extra **Rations** (3 uses) and a brace of **Throwing Knives** (d6).",
+              "items": [
+                {
+                  "name": "Rations",
+                  "uses": 3
+                },
+                {
+                  "name": "Throwing Knives",
+                  "damage": "d6"
+                }
+              ]
+            },
+            {
+              "description": "Your life was saved by a member of the **Marchguard**, and you were inspired to join their ranks. Take a **Snare Trap** and a **Sketchbook** filled with detailed drawings.",
+              "items": [
+                {
+                  "name": "Snare Trap"
+                },
+                {
+                  "name": "Sketchbook"
+                }
+              ]
+            },
+            {
+              "description": "You were in a dark place and decided that your life needed a little direction. You're still not so sure it was the right choice. Take an **Oilskin Coat** and **Mapping Paper**.",
+              "items": [
+                {
+                  "name": "Oilskin Coat"
+                },
+                {
+                  "name": "Mapping Paper"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "question": "What do you carry as proof of your Oath?",
+          "die": "d6",
+          "options": [
+            {
+              "description": "**Impressive Pin**: A metal badge of honor from the Guard. It can open doors but leaves a trail. _Petty_.",
+              "items": [
+                {
+                  "name": "Impressive Pin",
+                  "petty": true
+                }
+              ]
+            },
+            {
+              "description": "**Oath Compass**: Points not towards North, but instead to the nearest member of the Guard. It also lets you know when they're getting close.",
+              "items": [
+                {
+                  "name": "Oath Compass"
+                }
+              ]
+            },
+            {
+              "description": "**Pullstones**: Two jet-black stones. When separated, the stones will always roll toward one another.",
+              "items": [
+                {
+                  "name": "Pullstones"
+                }
+              ]
+            },
+            {
+              "description": "**Fireflask**: Highly alcoholic, yet strangely delicious. When thrown, it creates a wall of flames 10ft high that burns out after a few minutes. 1 use.",
+              "items": [
+                {
+                  "name": "Fireflask",
+                  "uses": 1
+                }
+              ]
+            },
+            {
+              "description": "**Pain Band**: Touch an injured creature to transfer their wounds to you. (Exchange their lost STR with your own.) **Recharge**: Wear the ring while in perfect health. You will lose 1 STR, permanently. _Petty_.",
+              "items": [
+                {
+                  "name": "Pain Band",
+                  "petty": true,
+                  "uses": 1
+                }
+              ]
+            },
+            {
+              "description": "**Poacher's Woe**: Strongly-scented arrows (3 uses). The scent is powerful enough to track with ease.",
+              "items": [
+                {
+                  "name": "Poacher's Woe",
+                  "uses": 3
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "keywords": [
+        "authority",
+        "martial"
+      ],
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "attribution": {
+        "title": "Marchguard",
+        "work": "Cairn Second Edition",
+        "authors": [
+          "Yochai Gal"
+        ],
+        "copyright": "© Yochai Gal",
+        "sourceUrl": "https://cairnrpg.com/second-edition/backgrounds/marchguard/",
+        "support": [
+          {
+            "label": "Cairn Store: Player's Guide, Second Edition",
+            "url": "https://store.cairnrpg.com/products/cairn-players-guide-second-edition"
+          },
+          {
+            "label": "Cairn Store: Warden's Guide, Second Edition",
+            "url": "https://store.cairnrpg.com/products/cairn-wardens-guide-second-edition"
+          },
+          {
+            "label": "Print copies and PDFs (all stores)",
+            "url": "https://cairnrpg.com/second-edition/print-copies/"
+          }
+        ],
+        "changes": "Transcribed from the cairnrpg.com text into structured data. Items, their stats, bonus gold and companions are recorded as fields; three-column tables are joined into one description per option; links are removed. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Marchguard\" from Cairn Second Edition by Yochai Gal (https://cairnrpg.com/second-edition/backgrounds/marchguard/), licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "mountebank",
+      "name": "Mountebank",
+      "source": "cairn-2e",
+      "description": "Wits are your sharpest weapon, a facade your strongest shield. But when you do lose, you lose badly.",
+      "names": [
+        "Ambrose",
+        "Lucius",
+        "Beauregard",
+        "Cornelius",
+        "Aria",
+        "Toph",
+        "Indigo",
+        "Delphine",
+        "Solene",
+        "Noa"
+      ],
+      "startingGold": "3d6",
+      "startingGear": [
+        {
+          "name": "Rations",
+          "uses": 3
+        },
+        {
+          "name": "Torch",
+          "uses": 3
+        },
+        {
+          "name": "Trick Playing Cards"
+        },
+        {
+          "name": "Fancy Hat",
+          "petty": true
+        },
+        {
+          "name": "Cane Sword",
+          "damage": "d6"
+        }
+      ],
+      "containers": [
+        {
+          "name": "Cart",
+          "slots": 4,
+          "kind": "vehicle",
+          "description": "bulky when pulled"
+        }
+      ],
+      "tables": [
+        {
+          "question": "How was your fraud exposed?",
+          "die": "d6",
+          "options": [
+            {
+              "description": "Your \"patients\" kept reporting miraculous recoveries, despite your lack of training. Start with **Bandages** (3 uses) and a knack for healing.",
+              "items": [
+                {
+                  "name": "Bandages",
+                  "uses": 3
+                }
+              ]
+            },
+            {
+              "description": "After seducing a wealthy patron, their family hired a criminal gang to retrieve you. You got away and need to lay low. Start with **Beauty Cream**, 2 uses. Apply to appear irresistibly beautiful for the next 12 hours.",
+              "items": [
+                {
+                  "name": "Beauty Cream",
+                  "uses": 2
+                }
+              ]
+            },
+            {
+              "description": "You were a peddler of fake prophesies, but when one turned out to be true, it drew unwanted attention. Roll on the **Omens** table, but keep the result to yourself. Start with a concealable **Knife** (d6, _petty_).",
+              "items": [
+                {
+                  "name": "Knife",
+                  "damage": "d6",
+                  "petty": true
+                }
+              ]
+            },
+            {
+              "description": "Your latest stunt destroyed a priceless artifact and injured a dozen bystanders. Start with a **Captain's Uniform** (_petty_), a **Ceremonial Sword** (harmless, 60gp), and a **Bouquet of Flowers**.",
+              "items": [
+                {
+                  "name": "Captain's Uniform",
+                  "petty": true
+                },
+                {
+                  "name": "Ceremonial Sword"
+                },
+                {
+                  "name": "Bouquet of Flowers",
+                  "petty": true
+                }
+              ]
+            },
+            {
+              "description": "You were cursed by a hedgewitch for fooling some innocent village folk. Magic acts unpredictably in your hands (_WIL save to avoid disaster_). If you are the target of magic, the same applies to its wielder."
+            },
+            {
+              "description": "Your \"seances\" with the dead were in actuality a ruse involving a cleverly hidden spellbook of Auditory Illusion. Inevitably, a patron discovered your secret. Start with the **Spellbook** and a bundle of scarves. Auditory Illusion: You create illusory sounds that seem to come from a direction of your choice. _Produces random and occasionally inopportune sounds throughout the day_.",
+              "items": [
+                {
+                  "name": "Spellbook (Auditory Illusion)",
+                  "spell": "Auditory Illusion"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "question": "What keepsake could always identify you?",
+          "die": "d6",
+          "options": [
+            {
+              "description": "**Royal Crest**: Born into royalty, you chose a different life. The crest grants you access but also alerts your family of your whereabouts. _Petty_.",
+              "items": [
+                {
+                  "name": "Royal Crest",
+                  "petty": true
+                }
+              ]
+            },
+            {
+              "description": "**Miracle Oil**: A smelly, slippery concoction. 2 uses.",
+              "items": [
+                {
+                  "name": "Miracle Oil",
+                  "uses": 2
+                }
+              ]
+            },
+            {
+              "description": "**Surgeon's Soap**: A lye and ash block that makes skin temporarily transparent, revealing the anatomy within. 4 uses.",
+              "items": [
+                {
+                  "name": "Surgeon's Soap",
+                  "uses": 4
+                }
+              ]
+            },
+            {
+              "description": "**Goat Powder**: Derived from the placenta of a baby goat. Temporarily cures any affliction, but symptoms return within hours.",
+              "items": [
+                {
+                  "name": "Goat Powder"
+                }
+              ]
+            },
+            {
+              "description": "**Cursed Sapphire**: Worth **200gp**, it noticeably returns to your pocket shortly after you spend it. You can't seem to get rid of it.",
+              "items": [
+                {
+                  "name": "Cursed Sapphire"
+                }
+              ]
+            },
+            {
+              "description": "**Alchemical Tattoo**: A dog, cat, or bird that can leave your body on demand. It follows your commands to the best of its abilities and can pass its injuries (_as STR loss_) back onto you. _Petty_.",
+              "items": [
+                {
+                  "name": "Alchemical Tattoo",
+                  "petty": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "keywords": [
+        "entertainer",
+        "rogue"
+      ],
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "attribution": {
+        "title": "Mountebank",
+        "work": "Cairn Second Edition",
+        "authors": [
+          "Yochai Gal"
+        ],
+        "copyright": "© Yochai Gal",
+        "sourceUrl": "https://cairnrpg.com/second-edition/backgrounds/mountebank/",
+        "support": [
+          {
+            "label": "Cairn Store: Player's Guide, Second Edition",
+            "url": "https://store.cairnrpg.com/products/cairn-players-guide-second-edition"
+          },
+          {
+            "label": "Cairn Store: Warden's Guide, Second Edition",
+            "url": "https://store.cairnrpg.com/products/cairn-wardens-guide-second-edition"
+          },
+          {
+            "label": "Print copies and PDFs (all stores)",
+            "url": "https://cairnrpg.com/second-edition/print-copies/"
+          }
+        ],
+        "changes": "Transcribed from the cairnrpg.com text into structured data. Items, their stats, bonus gold and companions are recorded as fields; three-column tables are joined into one description per option; links are removed. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Mountebank\" from Cairn Second Edition by Yochai Gal (https://cairnrpg.com/second-edition/backgrounds/mountebank/), licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "outrider",
+      "name": "Outrider",
+      "source": "cairn-2e",
+      "description": "Your coin comes from escorting caravans, tracking fugitives, or lending your blade to a cause. You've been a savior, an executioner, a hero, and even a villain. Yours is not a solitary path, however: you'll always have your horse.",
+      "names": [
+        "Drake",
+        "Cyra",
+        "Keir",
+        "Darius",
+        "Valen",
+        "Rorik",
+        "Yara",
+        "Rui",
+        "Talon",
+        "Jory"
+      ],
+      "startingGold": "3d6",
+      "startingGear": [
+        {
+          "name": "Rations",
+          "uses": 3
+        },
+        {
+          "name": "Torch",
+          "uses": 3
+        },
+        {
+          "name": "Long Sword",
+          "damage": "d10",
+          "bulky": true
+        },
+        {
+          "name": "Leather Jerkin",
+          "armor": 1
+        },
+        {
+          "name": "Crossbow",
+          "damage": "d8",
+          "bulky": true
+        },
+        {
+          "name": "Spyglass"
+        }
+      ],
+      "tables": [
+        {
+          "question": "What personal code or principle do you uphold?",
+          "die": "d6",
+          "options": [
+            {
+              "description": "**No innocent blood**: No bystander will come to harm on your watch. Take a **Steadymade Buckler** (+1 Armor). While holding this shield, you cannot be moved so long as both feet are planted on firm ground.",
+              "items": [
+                {
+                  "name": "Steadymade Buckler",
+                  "armor": 1
+                }
+              ]
+            },
+            {
+              "description": "**Revere the tools of death**: Weapons are to be respected and maintained. Take a **Wyrmbone Whetstone**. Following a half-hour ritual sharpening, attacks with the weapon are _enhanced_ until STR damage is dealt.",
+              "items": [
+                {
+                  "name": "Wyrmbone Whetstone"
+                }
+              ]
+            },
+            {
+              "description": "**To the death, always**: You never back down from a fight, no matter the odds. Take a **Death-Whistle**, 1 charge. Its scream frightens away all who hear it (save WIL or flee). **Recharge**: Capture the final breath of a dying warrior.",
+              "items": [
+                {
+                  "name": "Death-Whistle",
+                  "charges": 1,
+                  "maxCharges": 1
+                }
+              ]
+            },
+            {
+              "description": "**Revere the dead**: Death is a journey we all take, and it deserves respect. Take an extra **30gp**. You always place two gold pieces on the eyelids of a slain foe. Somehow, you always find the coin.",
+              "bonusGold": 30
+            },
+            {
+              "description": "**Loyalty to the work**: Your word is your bond. Once you've accepted a job, you see it through to the end. Take a weathered **Tally Stick**. Once a vow is marked onto its face, the stick hardens (d8) until it is complete. The stick will snap in half if the vow is ever broken.",
+              "items": [
+                {
+                  "name": "Tally Stick"
+                }
+              ]
+            },
+            {
+              "description": "**Always pay your debts**: You always repay what you owe, whether in coin or in kind. You expect nothing less from all others. Take a **Blacked-Out Ledger**, then roll a second time on the **Bonds** table.",
+              "items": [
+                {
+                  "name": "Blacked-Out Ledger"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "question": "What breed is your horse?",
+          "die": "d6",
+          "options": [
+            {
+              "description": "**Heavy Destrier**: A beast built for war, an imposing creature. 8 HP, 1 Armor, hooves (d10+d10), +2 slots.",
+              "containers": [
+                {
+                  "name": "Heavy Destrier",
+                  "slots": 2,
+                  "kind": "mount"
+                }
+              ]
+            },
+            {
+              "description": "**Blacklegged Dandy**: Hardy and adaptable. **Tough** or **Perilous** terrain are one step easier. 6 HP. +4 slots.",
+              "containers": [
+                {
+                  "name": "Blacklegged Dandy",
+                  "slots": 4,
+                  "kind": "mount"
+                }
+              ]
+            },
+            {
+              "description": "**Rivertooth**: Impressively strong, capable of carrying heavy loads. 4 HP. +6 slots (only +2 slots if carrying two people).",
+              "containers": [
+                {
+                  "name": "Rivertooth",
+                  "slots": 6,
+                  "kind": "mount"
+                }
+              ]
+            },
+            {
+              "description": "**Piebald Cob**: Intelligent, it can understand simple commands and even has an instinct for danger. 6 HP. +4 slots.",
+              "containers": [
+                {
+                  "name": "Piebald Cob",
+                  "slots": 4,
+                  "kind": "mount"
+                }
+              ]
+            },
+            {
+              "description": "**Linden White**: Highly trained and agile, it can perform intricate maneuvers in a time of need (no DEX save to flee). 4 HP. +3 slots.",
+              "containers": [
+                {
+                  "name": "Linden White",
+                  "slots": 3,
+                  "kind": "mount"
+                }
+              ]
+            },
+            {
+              "description": "**Stray Fogger**: Wild but very fast (even in **Tough** terrain). Rides light. 4 HP. +2 slots.",
+              "containers": [
+                {
+                  "name": "Stray Fogger",
+                  "slots": 2,
+                  "kind": "mount"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "keywords": [
+        "animal-handler",
+        "martial",
+        "wayfarer"
+      ],
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "attribution": {
+        "title": "Outrider",
+        "work": "Cairn Second Edition",
+        "authors": [
+          "Yochai Gal"
+        ],
+        "copyright": "© Yochai Gal",
+        "sourceUrl": "https://cairnrpg.com/second-edition/backgrounds/outrider/",
+        "support": [
+          {
+            "label": "Cairn Store: Player's Guide, Second Edition",
+            "url": "https://store.cairnrpg.com/products/cairn-players-guide-second-edition"
+          },
+          {
+            "label": "Cairn Store: Warden's Guide, Second Edition",
+            "url": "https://store.cairnrpg.com/products/cairn-wardens-guide-second-edition"
+          },
+          {
+            "label": "Print copies and PDFs (all stores)",
+            "url": "https://cairnrpg.com/second-edition/print-copies/"
+          }
+        ],
+        "changes": "Transcribed from the cairnrpg.com text into structured data. Items, their stats, bonus gold and companions are recorded as fields; three-column tables are joined into one description per option; links are removed. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Outrider\" from Cairn Second Edition by Yochai Gal (https://cairnrpg.com/second-edition/backgrounds/outrider/), licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "prowler",
+      "name": "Prowler",
+      "source": "cairn-2e",
+      "description": "You are a specter in the night, a fleeting shadow that slips by its prey, unseen. Each kill is a test of cunning and animal determination, a contest between life and death. You know that one day you will lose. You look forward to it.",
+      "names": [
+        "Winda",
+        "Brielle",
+        "Theron",
+        "Chayse",
+        "Nuja",
+        "Dev",
+        "Raven",
+        "Arawan",
+        "Sable",
+        "Baruani"
+      ],
+      "startingGold": "3d6",
+      "startingGear": [
+        {
+          "name": "Rations",
+          "uses": 3
+        },
+        {
+          "name": "Torch",
+          "uses": 3
+        },
+        {
+          "name": "Tarp"
+        },
+        {
+          "name": "Boiled Leather",
+          "armor": 1
+        },
+        {
+          "name": "Short Sword",
+          "damage": "d6"
+        },
+        {
+          "name": "Spring-Loaded trap",
+          "tags": [
+            "4 STR damage"
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "question": "What did you last hunt?",
+          "die": "d6",
+          "options": [
+            {
+              "description": "A _mock firefly_, baiting water carriers with its glowing lure. Take an **Alchemical Limb** (d8, _petty_ when worn) to replace the one it tore off and an **Oil Can** (6 uses). The limb is immune to heat and poison. Needs to be oiled daily.",
+              "items": [
+                {
+                  "name": "Alchemical Limb",
+                  "damage": "d8"
+                },
+                {
+                  "name": "Oil Can",
+                  "uses": 6
+                }
+              ]
+            },
+            {
+              "description": "An _ice nettle_, trapping and draining sheep. You lost your commission when the fungus you introduced killed half the flock. Take a **Rime Seed** (1 use). It freezes any body of water, no matter the size. Don't eat it.",
+              "items": [
+                {
+                  "name": "Rime Seed",
+                  "uses": 1
+                }
+              ]
+            },
+            {
+              "description": "A _silver marsh crawler_ that killed someone close to you. You now carry its **Tooth** (_petty_) on a chain around your neck as a warning to others of its kind. _The tooth hums softly when something is stalking you_.",
+              "items": [
+                {
+                  "name": "Tooth",
+                  "petty": true
+                }
+              ]
+            },
+            {
+              "description": "A malicious _forest spirit_ that poisoned a homestead. You saved a **Heartseed** from the roots of a dying tree. (Plant it to create a new forest.) Also, take **Iron Bracers** (+1 Armor, _bulky_).",
+              "items": [
+                {
+                  "name": "Heartseed"
+                },
+                {
+                  "name": "Iron Bracers",
+                  "armor": 1,
+                  "bulky": true
+                }
+              ]
+            },
+            {
+              "description": "A _hollow wolf_ that had been frightening travelers. You took pity on the half-starved creature and nursed it back to health. Now it is loyal to you unto death. It is also a great tunneler. 5 HP, 11 STR, 13 DEX, 8 WIL, teeth (d6)."
+            },
+            {
+              "description": "An _azure warbler_. The gametes attract a sizeable profit, if properly extracted. You succeeded but left its nest to the wolves. Take a **Paring Knife** (d6), **an extra 20gp**, and a pang of regret.",
+              "bonusGold": 20,
+              "items": [
+                {
+                  "name": "Paring Knife",
+                  "damage": "d6"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "question": "What tool is always in your pack?",
+          "die": "d6",
+          "options": [
+            {
+              "description": "**Fermented Spirits**: Keeps you warm at the best of times and as an explosive at the worst. 3 Uses.",
+              "items": [
+                {
+                  "name": "Fermented Spirits",
+                  "uses": 3
+                }
+              ]
+            },
+            {
+              "description": "**Trail Shaker**: A noisy instrument that reveals nearby trails, even when deeply hidden.",
+              "items": [
+                {
+                  "name": "Trail Shaker"
+                }
+              ]
+            },
+            {
+              "description": "**Drowse Balm**: A wax bar. If boiled in water, the steam acts as a soporific agent.",
+              "items": [
+                {
+                  "name": "Drowse Balm"
+                }
+              ]
+            },
+            {
+              "description": "**Spike and Cord**: For traversing difficult terrain or for creating makeshift traps and structures.",
+              "items": [
+                {
+                  "name": "Spike and Cord"
+                }
+              ]
+            },
+            {
+              "description": "**Iron Rattle**: A noisemaker for distracting or scaring your quarry. Sounds convincingly like a snake.",
+              "items": [
+                {
+                  "name": "Iron Rattle"
+                }
+              ]
+            },
+            {
+              "description": "**Hardening Glue**: Makes any flat material (cloth, leather, sand) as hard as stone. Expensive (20gp a bottle, 3 uses).",
+              "items": [
+                {
+                  "name": "Hardening Glue",
+                  "uses": 3
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "keywords": [
+        "hunter",
+        "wilderness"
+      ],
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "attribution": {
+        "title": "Prowler",
+        "work": "Cairn Second Edition",
+        "authors": [
+          "Yochai Gal"
+        ],
+        "copyright": "© Yochai Gal",
+        "sourceUrl": "https://cairnrpg.com/second-edition/backgrounds/prowler/",
+        "support": [
+          {
+            "label": "Cairn Store: Player's Guide, Second Edition",
+            "url": "https://store.cairnrpg.com/products/cairn-players-guide-second-edition"
+          },
+          {
+            "label": "Cairn Store: Warden's Guide, Second Edition",
+            "url": "https://store.cairnrpg.com/products/cairn-wardens-guide-second-edition"
+          },
+          {
+            "label": "Print copies and PDFs (all stores)",
+            "url": "https://cairnrpg.com/second-edition/print-copies/"
+          }
+        ],
+        "changes": "Transcribed from the cairnrpg.com text into structured data. Items, their stats, bonus gold and companions are recorded as fields; three-column tables are joined into one description per option; links are removed. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Prowler\" from Cairn Second Edition by Yochai Gal (https://cairnrpg.com/second-edition/backgrounds/prowler/), licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "rill-runner",
+      "name": "Rill Runner",
+      "source": "cairn-2e",
+      "description": "You sing the stories of rivers and lakes, your talents soothing friends and the elements alike. You've seen more than most, but somehow it never seems to be enough.",
+      "names": [
+        "Gale",
+        "Piper",
+        "Brook",
+        "Adair",
+        "Stone",
+        "Dale",
+        "Wren",
+        "Cliff",
+        "Rain",
+        "Robin"
+      ],
+      "startingGold": "3d6",
+      "startingGear": [
+        {
+          "name": "Rations",
+          "uses": 3
+        },
+        {
+          "name": "Torch",
+          "uses": 3
+        },
+        {
+          "name": "Water Shoes"
+        },
+        {
+          "name": "Brigandine",
+          "armor": 1,
+          "bulky": true
+        },
+        {
+          "name": "Compass"
+        },
+        {
+          "name": "Dagger",
+          "damage": "d6"
+        }
+      ],
+      "tables": [
+        {
+          "question": "What songs are you best known for?",
+          "die": "d6",
+          "options": [
+            {
+              "description": "_The Tinker's Two-Step_. A humorous fairy tale about a gift-giving traveler. Start with a **Reed Whistle**. Anyone in earshot must pass a WIL save to perform an act of violence.",
+              "items": [
+                {
+                  "name": "Reed Whistle"
+                }
+              ]
+            },
+            {
+              "description": "_The Sylph and Her Lover_. A bawdy tale of lost love. Start with a **Breeze Knot** (3 charges). Creates a strong breeze. **Recharge**: Tie it to a mast during a storm.",
+              "items": [
+                {
+                  "name": "Breeze Knot",
+                  "charges": 3,
+                  "maxCharges": 3
+                }
+              ]
+            },
+            {
+              "description": "_Harper's Devotion_. A sad, short tale about a musician that falls in love with a star. Start with a **Celestial Lute**. Reveals the constellations above, no matter the weather.",
+              "items": [
+                {
+                  "name": "Celestial Lute"
+                }
+              ]
+            },
+            {
+              "description": "_The Reed Fisher_. A celebrated song about a massive carp that always seems to get away. Begin with a spool of **River Twine** (5 uses). Each dip into the river guarantees a catch, though it might not be pleasant.",
+              "items": [
+                {
+                  "name": "River Twine",
+                  "uses": 5
+                }
+              ]
+            },
+            {
+              "description": "_Song of the Silver Stream_. A wordless lullaby that mimics flowing water. Take a **Stone Flute** that can calm almost any river.",
+              "items": [
+                {
+                  "name": "Stone Flute"
+                }
+              ]
+            },
+            {
+              "description": "_The Thrush and the Meadow_. A moody tale told in alternating chorus. Start with a **Feather Quill** (1 use, _petty_). A map drawn with this quill reveals the most expedient course between any two points.",
+              "items": [
+                {
+                  "name": "Feather Quill",
+                  "petty": true,
+                  "uses": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "question": "What pays your way across the land?",
+          "die": "d6",
+          "options": [
+            {
+              "description": "**Performance**: Performing at taverns always yields both room and board. Sometimes you even get tips! Start with an extra **10gp**.",
+              "bonusGold": 10
+            },
+            {
+              "description": "**Bodyguard**: You are a protector for those afraid to travel alone. Start with a **Rapier** (d8).",
+              "items": [
+                {
+                  "name": "Rapier",
+                  "damage": "d8"
+                }
+              ]
+            },
+            {
+              "description": "**Wares**: You buy low and sell high, always making just enough to get by. Take a **single item** worth **20gp** (or less) from the gear table.",
+              "bonusGold": 20
+            },
+            {
+              "description": "**Transport**: You deliver \"delicate\" packages throughout the lands. You have at least one contact in any major town."
+            },
+            {
+              "description": "**Sailor's Friend**: Over troubled waters and dangerous winds, you always make sure a ship reaches its destination. For you, passage is always free."
+            },
+            {
+              "description": "**Guide**: You shepherd caravans and travelers across water-soaked lands. Start a **map** (_petty_) relevant to your next journey.",
+              "items": [
+                {
+                  "name": "Map",
+                  "petty": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "keywords": [
+        "entertainer",
+        "waterborne",
+        "wayfarer"
+      ],
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "attribution": {
+        "title": "Rill Runner",
+        "work": "Cairn Second Edition",
+        "authors": [
+          "Yochai Gal"
+        ],
+        "copyright": "© Yochai Gal",
+        "sourceUrl": "https://cairnrpg.com/second-edition/backgrounds/rill-runner/",
+        "support": [
+          {
+            "label": "Cairn Store: Player's Guide, Second Edition",
+            "url": "https://store.cairnrpg.com/products/cairn-players-guide-second-edition"
+          },
+          {
+            "label": "Cairn Store: Warden's Guide, Second Edition",
+            "url": "https://store.cairnrpg.com/products/cairn-wardens-guide-second-edition"
+          },
+          {
+            "label": "Print copies and PDFs (all stores)",
+            "url": "https://cairnrpg.com/second-edition/print-copies/"
+          }
+        ],
+        "changes": "Transcribed from the cairnrpg.com text into structured data. Items, their stats, bonus gold and companions are recorded as fields; three-column tables are joined into one description per option; links are removed. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Rill Runner\" from Cairn Second Edition by Yochai Gal (https://cairnrpg.com/second-edition/backgrounds/rill-runner/), licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "scrivener",
+      "name": "Scrivener",
+      "source": "cairn-2e",
+      "description": "You copy ancient texts and illuminate manuscripts, recording the voices of the clever, the great, and the powerful. You will prove that the pen truly is mightier than the sword.",
+      "names": [
+        "Lazlo",
+        "Stilo",
+        "Akshara",
+        "Pisa",
+        "Ji-Yun",
+        "Kalamos",
+        "Hugo",
+        "Shui",
+        "Kalam",
+        "Julius"
+      ],
+      "startingGold": "3d6",
+      "startingGear": [
+        {
+          "name": "Rations",
+          "uses": 3
+        },
+        {
+          "name": "Torch",
+          "uses": 3
+        },
+        {
+          "name": "Quill & Ink"
+        },
+        {
+          "name": "Blank Book"
+        },
+        {
+          "name": "Awl",
+          "damage": "d6"
+        },
+        {
+          "name": "Badge",
+          "petty": true
+        }
+      ],
+      "tables": [
+        {
+          "question": "What work did you keep for yourself?",
+          "die": "d6",
+          "options": [
+            {
+              "description": "**The Wild Tongue**. A bundle of leather-bound scrolls. A seminal work, cataloging the hidden languages of beasts and how to understand them.",
+              "items": [
+                {
+                  "name": "The Wild Tongue"
+                }
+              ]
+            },
+            {
+              "description": "**The Silent Symphony**. Bound in fluorescent wrap. Very rare, it chronicles the subtle signs used by those employing invisibility magic.",
+              "items": [
+                {
+                  "name": "The Silent Symphony"
+                }
+              ]
+            },
+            {
+              "description": "**A Treatise on the Abyss**. A nondescript black book. An in-depth, largely theoretical text describing the **Roots**, as well as information about the location of a nearby **Gate**.",
+              "items": [
+                {
+                  "name": "A Treatise on the Abyss"
+                }
+              ]
+            },
+            {
+              "description": "**The Star Waltz**. A comet-shaped clasp bound in a fine leather cover. Detailed astronomical charts, celestial movements, and stellar festivals. Highly valued (100gp) for its usefulness to travelers.",
+              "items": [
+                {
+                  "name": "The Star Waltz"
+                }
+              ]
+            },
+            {
+              "description": "**The Cathedral and the Canopy**. Large-leaf binding over vellum. Nominally a children's storybook, the margins detail information about traveling, eating, and sleeping in the cloud forests.",
+              "items": [
+                {
+                  "name": "The Cathedral and the Canopy"
+                }
+              ]
+            },
+            {
+              "description": "**Garden of Glass**. Bound in the cover of another book. A heretical work, it describes the materials, procedures, and optimal locations required to open a **Gate**.",
+              "items": [
+                {
+                  "name": "Garden of Glass"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "question": "How do you transcribe sensitive information?",
+          "die": "d6",
+          "options": [
+            {
+              "description": "**Fib Ink**: Glows when used to write true statements but fades if used to write false ones.",
+              "items": [
+                {
+                  "name": "Fib Ink"
+                }
+              ]
+            },
+            {
+              "description": "**Cipher Stone**: A pair of sharp black stones. Each one decrypts any message written by the other.",
+              "items": [
+                {
+                  "name": "Cipher Stone"
+                }
+              ]
+            },
+            {
+              "description": "**Everquill**: A quill that writes on any surface. You still need ink. _Petty_.",
+              "items": [
+                {
+                  "name": "Everquill",
+                  "petty": true
+                }
+              ]
+            },
+            {
+              "description": "**Whisper Vial**: Whisper a message into the vial, and it will play it back to whoever opens it next.",
+              "items": [
+                {
+                  "name": "Whisper Vial"
+                }
+              ]
+            },
+            {
+              "description": "**Sanguine Lens**: Extracts blood from a target without their knowledge. A stolen drop placed on the eye reveals memories from the past day.",
+              "items": [
+                {
+                  "name": "Sanguine Lens"
+                }
+              ]
+            },
+            {
+              "description": "**Echo Leaf**: A blank parchment. Whomever unfurls it sees their actions of the day slowly revealed in a tight scrawl. _Petty_.",
+              "items": [
+                {
+                  "name": "Echo Leaf",
+                  "petty": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "keywords": [
+        "scholar"
+      ],
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "attribution": {
+        "title": "Scrivener",
+        "work": "Cairn Second Edition",
+        "authors": [
+          "Yochai Gal"
+        ],
+        "copyright": "© Yochai Gal",
+        "sourceUrl": "https://cairnrpg.com/second-edition/backgrounds/scrivener/",
+        "support": [
+          {
+            "label": "Cairn Store: Player's Guide, Second Edition",
+            "url": "https://store.cairnrpg.com/products/cairn-players-guide-second-edition"
+          },
+          {
+            "label": "Cairn Store: Warden's Guide, Second Edition",
+            "url": "https://store.cairnrpg.com/products/cairn-wardens-guide-second-edition"
+          },
+          {
+            "label": "Print copies and PDFs (all stores)",
+            "url": "https://cairnrpg.com/second-edition/print-copies/"
+          }
+        ],
+        "changes": "Transcribed from the cairnrpg.com text into structured data. Items, their stats, bonus gold and companions are recorded as fields; three-column tables are joined into one description per option; links are removed. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Scrivener\" from Cairn Second Edition by Yochai Gal (https://cairnrpg.com/second-edition/backgrounds/scrivener/), licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Adapted into structured data."
+      }
+    },
+    {
+      "id": "thief",
+      "name": "Thief",
+      "source": "backgrounds-for-cairn",
+      "description": "All property is theft, and you know how to redistribute worldly goods to the most deserving. You are often the most deserving.",
+      "names": [
+        "Greegan",
+        "Tasslehoff",
+        "Robin",
+        "The Scarlet Rose",
+        "Jack",
+        "Yamara",
+        "Snails",
+        "Sheila",
+        "Anton",
+        "Emilio"
+      ],
+      "startingGold": "3d6",
+      "startingGear": [
+        {
+          "name": "Rations",
+          "uses": 3
+        },
+        {
+          "name": "Torch",
+          "uses": 3
+        },
+        {
+          "name": "Dagger",
+          "damage": "d6"
+        },
+        {
+          "name": "Rope"
+        },
+        {
+          "name": "Sack",
+          "petty": true
+        },
+        {
+          "name": "Thieves Tools"
+        }
+      ],
+      "tables": [
+        {
+          "question": "What skills have you trained in?",
+          "die": "d6",
+          "options": [
+            {
+              "description": "Moving Silently: Take a pair of Quiet Boots.",
+              "items": [
+                {
+                  "name": "Quiet Boots"
+                }
+              ]
+            },
+            {
+              "description": "Finding and Removing Traps: Take a pair of serpent skin Anti-poison Gloves.",
+              "items": [
+                {
+                  "name": "Anti-poison Gloves"
+                }
+              ]
+            },
+            {
+              "description": "Climbing Walls: Take a Bag of Climbing Chalk.",
+              "items": [
+                {
+                  "name": "Bag of Climbing Chalk"
+                }
+              ]
+            },
+            {
+              "description": "Hiding in Shadows: Take a Cloak of Shadows.",
+              "items": [
+                {
+                  "name": "Cloak of Shadows"
+                }
+              ]
+            },
+            {
+              "description": "Hearing Noises: Take an Ear Horn.",
+              "items": [
+                {
+                  "name": "Ear Horn"
+                }
+              ]
+            },
+            {
+              "description": "Reading Languages: Take a battered Dictionary of Ancient Tongues.",
+              "items": [
+                {
+                  "name": "Dictionary of Ancient Tongues"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "question": "What sort of thief are you?",
+          "die": "d6",
+          "options": [
+            {
+              "description": "Apprentice: Take a Grappling Hook.",
+              "items": [
+                {
+                  "name": "Grappling Hook"
+                }
+              ]
+            },
+            {
+              "description": "Footpad: Take a Disguise Kit (facepaints and costume).",
+              "items": [
+                {
+                  "name": "Disguise Kit"
+                }
+              ]
+            },
+            {
+              "description": "Robber: Take a Cudgel (d6).",
+              "items": [
+                {
+                  "name": "Cudgel",
+                  "damage": "d6"
+                }
+              ]
+            },
+            {
+              "description": "Burglar: Take a Crowbar.",
+              "items": [
+                {
+                  "name": "Crowbar"
+                }
+              ]
+            },
+            {
+              "description": "Cutpurse: Take a Cutpurse Blade (petty). This can be easily hidden.",
+              "items": [
+                {
+                  "name": "Cutpurse Blade",
+                  "petty": true
+                }
+              ]
+            },
+            {
+              "description": "Sharper: Take a Trick Deck of Cards (petty).",
+              "items": [
+                {
+                  "name": "Trick Deck of Cards",
+                  "petty": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "keywords": [
+        "classic-class",
+        "rogue"
+      ],
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "attribution": {
+        "title": "Thief",
+        "work": "Backgrounds for Cairn",
+        "authors": [
+          "Gordon McCormick"
+        ],
+        "copyright": "© Gordon McCormick",
+        "sourceUrl": "https://magisterical.itch.io/backgrounds-for-cairn",
+        "support": [
+          {
+            "label": "itch.io: Backgrounds for Cairn (pay what you want)",
+            "url": "https://magisterical.itch.io/backgrounds-for-cairn"
+          }
+        ],
+        "changes": "Transcribed from the PDF into structured data. Items, their stats, bonus gold and companions are recorded as fields; text formatting is not kept. Wording is unchanged. Keywords are editorial additions by the database maintainers, not part of the source.",
+        "text": "\"Thief\" from Backgrounds for Cairn by Gordon McCormick (https://magisterical.itch.io/backgrounds-for-cairn), licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Adapted into structured data."
+      }
+    }
+  ]
+}
